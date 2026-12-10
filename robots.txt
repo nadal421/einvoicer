@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nadal421.github.io/einvoicer/sitemap.xml

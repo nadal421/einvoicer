@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impressum / Legal notice | Einvoicer</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">E<span>invoicer</span></a></div></header>
+<main class="wrap" style="padding:40px 20px 60px; max-width:760px">
+  <h1>Impressum / Legal notice</h1>
+  <p class="note">Angaben gemäß § 5 DDG · Information pursuant to § 5 DDG (German Digital Services Act)</p>
+  <div class="card" id="operator"><p>Loading…</p></div>
+  <h2>Haftung für Inhalte / Liability</h2>
+  <p>Einvoicer erzeugt Rechnungsdateien aus den Angaben der Nutzer. Für Richtigkeit und steuerliche Zulässigkeit der Rechnungsinhalte sind die Nutzer verantwortlich. Einvoicer bietet keine Steuer- oder Rechtsberatung.</p>
+  <p>Einvoicer creates invoice files from the data users enter. Users are responsible for the correctness and tax compliance of their invoices. Einvoicer does not provide tax or legal advice.</p>
+  <h2>Verbraucherstreitbeilegung / Consumer disputes</h2>
+  <p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+</main>
+<script type="module">
+  import { CONFIG } from './js/config.js';
+  const o = CONFIG.operator || {};
+  const esc = (s) => String(s || '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+  document.getElementById('operator').innerHTML = o.name && o.address
+    ? `<p><strong>${esc(o.name)}</strong><br>${esc(o.address)}</p><p>E-Mail: <a href="mailto:${esc(o.email)}">${esc(o.email)}</a>${o.vatId ? `<br>USt-IdNr. / VAT ID: ${esc(o.vatId)}` : ''}</p>`
+    : '<p><strong>Not yet completed.</strong> The operator details must be added in js/config.js before this site is used commercially.</p>';
+</script>
+</body>
+</html>
