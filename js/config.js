@@ -13,7 +13,7 @@ export const CONFIG = {
   // ---- E-invoice API (developers page) ----
   // Address of the deployed Cloudflare Worker, e.g. 'https://einvoicer-api.<name>.workers.dev'.
   // Empty = the page shows "early access" and hides the live examples.
-  apiBaseUrl: '',
+  apiBaseUrl: 'https://einvoicer-api.giwrgosantwniou4.workers.dev',
   // Payment links per API plan (Mollie payment links or any checkout URL). Empty = the
   // buttons open the early-access request instead.
   apiCheckout: { starter: '', pro: '', business: '' },
@@ -21,8 +21,8 @@ export const CONFIG = {
   apiEarlyAccessUrl: 'mailto:einoiverde@gmail.com?subject=Einvoicer%20API%20early%20access&body=Company%3A%0AWebsite%3A%0AWhat%20software%20will%20create%20e-invoices%3F%0AExpected%20invoices%20per%20month%3A%0AFormats%20needed%20(ZUGFeRD%2C%20XRechnung%2C%20Peppol)%3A',
   // Legal notice (Impressum, required in DE/AT for commercial sites): your real details.
   operator: {
-    name: '',
-    address: '', // street, postcode city, country
+    name: 'Giorgos Antoniou',
+    address: 'Marienburger Straße 30, 10405 Berlin, Deutschland', // street, postcode city, country
     email: 'einoiverde@gmail.com',
     phone: '+49 151 68537085',
     vatId: '', // if you have one
