@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Rechnung programmieren: ZUGFeRD und XRechnung mit PHP, Python und Node.js erzeugen | Einvoicer</title>
+<link rel="canonical" href="https://nadal421.github.io/einvoicer/de/e-rechnung-programmieren.html">
+<meta name="description" content="So erzeugt Ihre Software ZUGFeRD-PDFs und XRechnungen nach EN 16931: getestete Codebeispiele für PHP, Python, Node.js und curl, typische Validierungsfehler und wie man sie vermeidet.">
+<link rel="alternate" hreflang="de" href="e-rechnung-programmieren.html">
+<link rel="alternate" hreflang="en" href="../e-invoice-code-examples.html">
+<link rel="stylesheet" href="../styles.css">
+<style>pre{background:#0f172a;color:#e2e8f0;padding:16px;border-radius:8px;overflow:auto;font-size:13px;line-height:1.5}pre code{background:none;color:inherit;padding:0}</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Wie erzeuge ich eine XRechnung mit PHP?","acceptedAnswer":{"@type":"Answer","text":"Entweder Sie bauen das UBL- oder CII-XML selbst nach EN 16931 und prüfen es mit dem KoSIT-Validator, oder Sie senden die Rechnungsdaten als JSON an eine E-Rechnungs-API, die eine geprüfte XRechnung zurückgibt."}},
+{"@type":"Question","name":"Was ist der Unterschied zwischen ZUGFeRD und XRechnung für Entwickler?","acceptedAnswer":{"@type":"Answer","text":"ZUGFeRD ist eine PDF/A-3-Datei mit eingebettetem CII-XML, XRechnung ist reines XML (UBL oder CII) mit zusätzlichen deutschen Regeln wie Leitweg-ID und Kontaktdaten des Verkäufers."}},
+{"@type":"Question","name":"Welche Fehler führen am häufigsten zur Ablehnung einer XRechnung?","acceptedAnswer":{"@type":"Answer","text":"Fehlende Käuferreferenz (BR-DE-15), fehlende Kontaktdaten des Verkäufers (BR-DE-2/5/6/7), fehlende elektronische Adresse, falsche Rundung der Summen und fehlende Befreiungsgründe bei Steuerkategorie E oder AE."}}]}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">E<span>invoicer</span></a>
+  <nav class="main">
+    <a href="e-rechnung-api.html">API</a>
+    <a href="#php">PHP</a>
+    <a href="#python">Python</a>
+    <a href="#node">Node.js</a>
+    <a href="#fehler">Häufige Fehler</a>
+    <a href="../e-invoice-code-examples.html">EN</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <h1>E-Rechnung programmieren: ZUGFeRD und XRechnung aus Ihrer Software</h1>
+  <p class="lead">Ab 2027/2028 müssen fast alle Unternehmen in Deutschland E-Rechnungen ausstellen. Wenn Ihre Software Rechnungen schreibt, braucht sie einen Export nach EN 16931.
+    Diese Seite zeigt beide Wege: selbst bauen oder per API erzeugen. Alle Beispiele sind gegen die laufende API getestet.</p>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <h2>Selbst bauen oder API?</h2>
+  <table>
+    <thead><tr><th></th><th>Selbst bauen</th><th>Einvoicer API</th></tr></thead>
+    <tbody>
+      <tr><td>Aufwand</td><td>Wochen: XML-Schema, ca. 200 Geschäftsregeln (BR-, BR-CO-, BR-DE-), PDF/A-3 mit eingebettetem XML, XMP-Metadaten, Farbprofil</td><td>Ein HTTP-Aufruf pro Rechnung</td></tr>
+      <tr><td>Prüfung</td><td>KoSIT-Validator, veraPDF und Mustang selbst einrichten und aktuell halten</td><td>Bereits gegen KoSIT, veraPDF, Mustang und Peppol-Regeln getestet</td></tr>
+      <tr><td>Wartung</td><td>Neue XRechnung-Versionen selbst nachziehen</td><td>Übernehmen wir</td></tr>
+      <tr><td>Kosten</td><td>Entwicklerzeit</td><td>0 € bis 50 Dokumente/Monat, danach ab 19 €/Monat</td></tr>
+    </tbody>
+  </table>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <h2>Die Rechnungsdaten (für alle Beispiele)</h2>
+  <p>Gespeichert als <code>rechnung.json</code>. Felder, die Sie weglassen, bekommen sinnvolle Standardwerte (Steuerkategorie S, Einheit C62, SEPA-Überweisung).</p>
+<pre><code>{
+  "number": "RE-1001",
+  "issueDate": "2027-01-15",
+  "dueDate": "2027-01-29",
+  "buyerReference": "04011000-12345-34",
+  "seller": { "name": "Muster GmbH", "street": "Hauptstr. 1", "postcode": "10115", "city": "Berlin",
+              "country": "DE", "vatId": "DE123456789", "contactName": "Max Muster",
+              "phone": "+49 30 123456", "email": "rechnung@muster.de", "endpointId": "rechnung@muster.de" },
+  "buyer":  { "name": "Kunde AG", "street": "Ring 2", "postcode": "80331", "city": "München",
+              "country": "DE", "endpointId": "ap@kunde.de" },
+  "payment": { "iban": "DE89370400440532013000" },
+  "lines": [ { "name": "Beratung", "quantity": 2, "unitCode": "HUR", "unitPrice": 95, "vatRate": 19 } ]
+}</code></pre>
+</div></section>
+
+<section class="block" id="curl"><div class="wrap">
+  <h2>curl: ZUGFeRD-PDF in einer Zeile</h2>
+<pre><code>curl -X POST "<span data-api-base></span>/v1/invoices?format=facturx&amp;lang=de" \
+  -H "Content-Type: application/json" -d @rechnung.json -o RE-1001.pdf</code></pre>
+</div></section>
+
+<section class="block" id="php"><div class="wrap">
+  <h2>PHP: XRechnung oder ZUGFeRD erstellen</h2>
+<pre><code>&lt;?php
+$api = '<span data-api-base></span>';
+$invoice = file_get_contents('rechnung.json');
+
+$ch = curl_init("$api/v1/invoices?format=xrechnung-ubl");   // oder format=facturx für ZUGFeRD-PDF
+curl_setopt_array($ch, [
+    CURLOPT_POST           =&gt; true,
+    CURLOPT_RETURNTRANSFER =&gt; true,
+    CURLOPT_USERAGENT      =&gt; 'meine-rechnungssoftware/1.0',
+    CURLOPT_HTTPHEADER     =&gt; ['Content-Type: application/json', 'Authorization: Bearer ' . getenv('EINVOICER_KEY')],
+    CURLOPT_POSTFIELDS     =&gt; $invoice,
+]);
+$body = curl_exec($ch);
+$status = curl_getinfo($ch, CURLINFO_HTTP_CODE);
+
+if ($status === 422) {
+    foreach (json_decode($body, true)['error']['errors'] as $e) echo "{$e['rule']}: {$e['msg']}\n";
+} else {
+    file_put_contents('RE-1001.xml', $body);
+}</code></pre>
+</div></section>
+
+<section class="block" id="python"><div class="wrap">
+  <h2>Python: ohne Zusatzpakete</h2>
+<pre><code>import json, urllib.request
+
+API = "<span data-api-base></span>"
+invoice = json.load(open("rechnung.json", encoding="utf-8"))
+req = urllib.request.Request(f"{API}/v1/invoices?format=facturx&amp;lang=de",
+    data=json.dumps(invoice).encode(),
+    headers={"Content-Type": "application/json", "User-Agent": "my-invoicing-app/1.0"},
+    method="POST")
+try:
+    with urllib.request.urlopen(req) as r:
+        open("RE-1001.pdf", "wb").write(r.read())
+except urllib.error.HTTPError as e:
+    print(e.code, json.loads(e.read())["error"])</code></pre>
+  <p class="note">Setzen Sie immer einen eigenen <code>User-Agent</code>. Der Standardwert von Pythons urllib wird vom Netzwerk des Hosting-Anbieters blockiert (Fehler 1010).</p>
+</div></section>
+
+<section class="block" id="node"><div class="wrap">
+  <h2>Node.js (ab Version 18, ohne Pakete)</h2>
+<pre><code>import fs from 'node:fs';
+
+const API = '<span data-api-base></span>';
+const invoice = JSON.parse(fs.readFileSync('rechnung.json', 'utf8'));
+const res = await fetch(`${API}/v1/invoices?format=xrechnung-ubl`, {
+  method: 'POST',
+  headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${process.env.EINVOICER_KEY}` },
+  body: JSON.stringify(invoice),
+});
+if (!res.ok) console.error(res.status, (await res.json()).error);
+else fs.writeFileSync('RE-1001.xml', await res.text());</code></pre>
+</div></section>
+
+<section class="block" id="fehler"><div class="wrap">
+  <h2>Die häufigsten Gründe, warum eine XRechnung abgelehnt wird</h2>
+  <table>
+    <thead><tr><th>Regel</th><th>Problem</th><th>Lösung</th></tr></thead>
+    <tbody>
+      <tr><td>BR-DE-15</td><td>Käuferreferenz fehlt</td><td>Leitweg-ID (Behörden) oder die Bestell-/Referenznummer des Kunden in <code>buyerReference</code></td></tr>
+      <tr><td>BR-DE-2, -5, -6, -7</td><td>Kontaktdaten des Verkäufers fehlen</td><td><code>contactName</code>, <code>phone</code>, <code>email</code> beim Verkäufer angeben</td></tr>
+      <tr><td>BR-DE-1 / BR-DE-23</td><td>Zahlungsangaben fehlen</td><td>Bei Überweisung (Code 58) die IBAN angeben</td></tr>
+      <tr><td>PEPPOL-EN16931-R010/R020</td><td>Elektronische Adresse fehlt</td><td><code>endpointId</code> bei Käufer und Verkäufer (z. B. E-Mail-Adresse)</td></tr>
+      <tr><td>BR-CO-10/13/15</td><td>Summen passen nicht</td><td>Zeilenbeträge zuerst runden, Steuer pro Steuersatz-Gruppe berechnen (macht die API automatisch)</td></tr>
+      <tr><td>BR-E-10 / BR-AE-10</td><td>Befreiungsgrund fehlt</td><td>Bei Kategorie E (z. B. § 19 UStG) oder AE (Reverse Charge) <code>exemptionReason</code> angeben</td></tr>
+      <tr><td>BR-CO-26</td><td>Verkäufer ohne Kennung</td><td>USt-IdNr., Steuernummer oder Registernummer angeben</td></tr>
+    </tbody>
+  </table>
+  <p>Mit <code>POST /v1/validate</code> prüfen Sie Rechnungsdaten kostenlos gegen genau diese Regeln, bevor Sie etwas erzeugen.</p>
+  <p><a class="btn primary" href="e-rechnung-api.html#preise">Preise und API-Schlüssel</a> <a class="btn" href="../developers.html#reference">Vollständige Referenz</a></p>
+</div></section>
+</main>
+
+<footer class="bottom"><div class="wrap">
+  © Einvoicer · <a href="index.html">Web-App</a> · <a href="e-rechnung-api.html">API</a> · <a href="../imprint.html">Impressum</a> · <a href="../privacy.html">Datenschutz</a>
+</div></footer>
+<script type="module" src="../js/landing.js"></script>
+</body>
+</html>
