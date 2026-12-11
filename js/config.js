@@ -9,7 +9,7 @@ export const CONFIG = {
   licenseValidateUrl: 'https://api.lemonsqueezy.com/v1/licenses/validate',
   // Line printed on free-plan PDFs. Doubles as word-of-mouth marketing.
   freeWatermark: 'Created with Einvoicer – free EU e-invoice generator (Factur-X / ZUGFeRD / XRechnung)',
-  supportEmail: '',
+  supportEmail: 'einoiverde@gmail.com',
   // ---- E-invoice API (developers page) ----
   // Address of the deployed Cloudflare Worker, e.g. 'https://einvoicer-api.<name>.workers.dev'.
   // Empty = the page shows "early access" and hides the live examples.
@@ -18,12 +18,13 @@ export const CONFIG = {
   // buttons open the early-access request instead.
   apiCheckout: { starter: '', pro: '', business: '' },
   // Where early-access requests go while sales are not open yet.
-  apiEarlyAccessUrl: 'https://github.com/nadal421/einvoicer/issues/new?title=API+early+access&body=Company%3A%0AWebsite%3A%0AWhat+software+will+create+e-invoices%3F%0AExpected+invoices+per+month%3A%0AFormats+needed+(ZUGFeRD%2C+XRechnung%2C+Peppol)%3A',
+  apiEarlyAccessUrl: 'mailto:einoiverde@gmail.com?subject=Einvoicer%20API%20early%20access&body=Company%3A%0AWebsite%3A%0AWhat%20software%20will%20create%20e-invoices%3F%0AExpected%20invoices%20per%20month%3A%0AFormats%20needed%20(ZUGFeRD%2C%20XRechnung%2C%20Peppol)%3A',
   // Legal notice (Impressum, required in DE/AT for commercial sites): your real details.
   operator: {
     name: '',
     address: '', // street, postcode city, country
-    email: '',
+    email: 'einoiverde@gmail.com',
+    phone: '+49 151 68537085',
     vatId: '', // if you have one
   },
 };
