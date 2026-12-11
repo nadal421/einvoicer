@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-invoices for WooCommerce: ZUGFeRD, Factur-X and XRechnung plugin | Einvoicer</title>
+<link rel="canonical" href="https://nadal421.github.io/einvoicer/woocommerce.html">
+<meta name="description" content="Free WooCommerce plugin that turns every order into an EN 16931 e-invoice (ZUGFeRD / Factur-X PDF or XRechnung) and attaches it to the order email. Checked with the official KoSIT validator.">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Einvoicer for WooCommerce","applicationCategory":"BusinessApplication","operatingSystem":"WordPress","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which format should I choose?","acceptedAnswer":{"@type":"Answer","text":"ZUGFeRD / Factur-X suits almost every customer because it looks like a normal PDF. Use XRechnung for German public authorities."}},{"@type":"Question","name":"What data is sent?","acceptedAnswer":{"@type":"Answer","text":"To create the file, the order's invoice data is sent to the Einvoicer API, processed in memory and not stored. See the <a href=\"privacy.html\">privacy policy</a>."}}]}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">E<span>invoicer</span></a>
+  <nav class="main">
+    <a href="developers.html">API</a>
+    <a href="de/woocommerce-e-rechnung.html">DE</a>
+    <a class="btn primary" href="downloads/einvoicer-for-woocommerce.zip" download>Download the plugin (free)</a>
+  </nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <h1>E-invoices for WooCommerce</h1>
+  <p class="lead">Germany requires e-invoices between businesses from 2027/2028, France from 2026/2027. This plugin turns every WooCommerce order into a valid ZUGFeRD / Factur-X or XRechnung file and attaches it to your order emails. Free up to 50 invoices a month.</p>
+  <p><a class="btn primary" href="downloads/einvoicer-for-woocommerce.zip" download>Download the plugin (free)</a></p>
+</div></section>
+<section class="block"><div class="wrap">
+  <ul>
+      <li><strong>ZUGFeRD / Factur-X</strong>: a normal PDF with the XML inside (PDF/A-3b)</li>
+      <li><strong>XRechnung 3.0</strong> (CII or UBL) for German public authorities</li>
+      <li>Mixed VAT rates, shipping and fees, EU reverse charge, exports, small-business exemption</li>
+      <li>Attached to the emails you choose; a "Download e-invoice" button on every order</li>
+      <li>Errors never block an email: they become an order note</li>
+      <li>Every test file accepted by the official KoSIT validator and veraPDF; HPOS compatible</li>
+  </ul>
+</div></section>
+<section class="block"><div class="wrap">
+  <h2>Set up in 3 minutes</h2>
+  <ol>
+      <li>Download the ZIP, then <em>Plugins → Add New → Upload Plugin</em> and activate.</li>
+      <li>Check your business details, VAT ID and IBAN under <em>WooCommerce → Settings → E-Rechnung</em>.</li>
+      <li>Done. For more than 50 invoices a month add an <a href="developers.html#pricing">API key from €19/month</a>.</li>
+  </ol>
+</div></section>
+<section class="block"><div class="wrap">
+  <h2>FAQ</h2>
+  <h3>Which format should I choose?</h3>
+  <p>ZUGFeRD / Factur-X suits almost every customer because it looks like a normal PDF. Use XRechnung for German public authorities.</p>
+  <h3>What data is sent?</h3>
+  <p>To create the file, the order's invoice data is sent to the Einvoicer API, processed in memory and not stored. See the <a href="privacy.html">privacy policy</a>.</p>
+</div></section>
+</main>
+<footer class="bottom"><div class="wrap">© Einvoicer · <a href="index.html">Web app</a> · <a href="developers.html">API</a> · <a href="imprint.html">Legal notice</a> · <a href="privacy.html">Privacy</a></div></footer>
+<script type="module" src="js/landing.js"></script>
+</body>
+</html>
