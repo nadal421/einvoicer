@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Generate ZUGFeRD, Factur-X and XRechnung in PHP, Python and Node.js: code examples | Einvoicer</title>
+<link rel="canonical" href="https://nadal421.github.io/einvoicer/e-invoice-code-examples.html">
+<meta name="description" content="Tested code examples to create EN 16931 e-invoices (ZUGFeRD / Factur-X PDF, XRechnung, Peppol BIS) from PHP, Python, Node.js and curl, plus the validation errors that get e-invoices rejected.">
+<link rel="alternate" hreflang="en" href="e-invoice-code-examples.html">
+<link rel="alternate" hreflang="de" href="de/e-rechnung-programmieren.html">
+<link rel="stylesheet" href="styles.css">
+<style>pre{background:#0f172a;color:#e2e8f0;padding:16px;border-radius:8px;overflow:auto;font-size:13px;line-height:1.5}pre code{background:none;color:inherit;padding:0}</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">E<span>invoicer</span></a>
+  <nav class="main">
+    <a href="developers.html">API</a>
+    <a href="#php">PHP</a>
+    <a href="#python">Python</a>
+    <a href="#node">Node.js</a>
+    <a href="#errors">Common errors</a>
+    <a href="de/e-rechnung-programmieren.html">DE</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <h1>Generate ZUGFeRD, Factur-X and XRechnung from your code</h1>
+  <p class="lead">Germany requires e-invoices from 2027/2028, France from 2026/2027, Belgium since 2026. If your software writes invoices, it needs an EN 16931 export.
+    These examples are tested against the live API. The free plan needs no key.</p>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <h2>The invoice data</h2>
+  <p>Save as <code>invoice.json</code>. Omitted fields get sensible defaults.</p>
+<pre><code>{
+  "number": "RE-1001", "issueDate": "2027-01-15", "dueDate": "2027-01-29",
+  "buyerReference": "04011000-12345-34",
+  "seller": { "name": "Muster GmbH", "street": "Hauptstr. 1", "postcode": "10115", "city": "Berlin",
+              "country": "DE", "vatId": "DE123456789", "contactName": "Max Muster",
+              "phone": "+49 30 123456", "email": "rechnung@muster.de", "endpointId": "rechnung@muster.de" },
+  "buyer":  { "name": "Kunde AG", "street": "Ring 2", "postcode": "80331", "city": "München",
+              "country": "DE", "endpointId": "ap@kunde.de" },
+  "payment": { "iban": "DE89370400440532013000" },
+  "lines": [ { "name": "Consulting", "quantity": 2, "unitCode": "HUR", "unitPrice": 95, "vatRate": 19 } ]
+}</code></pre>
+  <h3>curl</h3>
+<pre><code>curl -X POST "<span data-api-base></span>/v1/invoices?format=facturx&amp;lang=en" \
+  -H "Content-Type: application/json" -d @invoice.json -o RE-1001.pdf</code></pre>
+</div></section>
+
+<section class="block" id="php"><div class="wrap">
+  <h2>PHP</h2>
+<pre><code>&lt;?php
+$api = '<span data-api-base></span>';
+$ch = curl_init("$api/v1/invoices?format=xrechnung-ubl");   // or format=facturx for a ZUGFeRD PDF
+curl_setopt_array($ch, [
+    CURLOPT_POST =&gt; true, CURLOPT_RETURNTRANSFER =&gt; true,
+    CURLOPT_USERAGENT =&gt; 'my-invoicing-app/1.0',
+    CURLOPT_HTTPHEADER =&gt; ['Content-Type: application/json', 'Authorization: Bearer ' . getenv('EINVOICER_KEY')],
+    CURLOPT_POSTFIELDS =&gt; file_get_contents('invoice.json'),
+]);
+$body = curl_exec($ch);
+if (curl_getinfo($ch, CURLINFO_HTTP_CODE) === 422) {
+    foreach (json_decode($body, true)['error']['errors'] as $e) echo "{$e['rule']}: {$e['msg']}\n";
+} else {
+    file_put_contents('RE-1001.xml', $body);
+}</code></pre>
+</div></section>
+
+<section class="block" id="python"><div class="wrap">
+  <h2>Python (standard library only)</h2>
+<pre><code>import json, urllib.request
+
+API = "<span data-api-base></span>"
+invoice = json.load(open("invoice.json", encoding="utf-8"))
+req = urllib.request.Request(f"{API}/v1/invoices?format=facturx&amp;lang=en",
+    data=json.dumps(invoice).encode(),
+    headers={"Content-Type": "application/json", "User-Agent": "my-invoicing-app/1.0"},
+    method="POST")
+try:
+    with urllib.request.urlopen(req) as r:
+        open("RE-1001.pdf", "wb").write(r.read())
+except urllib.error.HTTPError as e:
+    print(e.code, json.loads(e.read())["error"])</code></pre>
+  <p class="note">Always send your own <code>User-Agent</code>: the default one of Python's urllib is blocked by the hosting network (error 1010).</p>
+</div></section>
+
+<section class="block" id="node"><div class="wrap">
+  <h2>Node.js 18+</h2>
+<pre><code>import fs from 'node:fs';
+const API = '<span data-api-base></span>';
+const res = await fetch(`${API}/v1/invoices?format=peppol`, {
+  method: 'POST',
+  headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${process.env.EINVOICER_KEY}` },
+  body: fs.readFileSync('invoice.json', 'utf8'),
+});
+if (!res.ok) console.error(res.status, (await res.json()).error);
+else fs.writeFileSync('RE-1001.xml', await res.text());</code></pre>
+</div></section>
+
+<section class="block" id="errors"><div class="wrap">
+  <h2>Why e-invoices get rejected</h2>
+  <table>
+    <thead><tr><th>Rule</th><th>Problem</th><th>Fix</th></tr></thead>
+    <tbody>
+      <tr><td>BR-DE-15</td><td>Missing buyer reference (XRechnung)</td><td>Leitweg-ID or the customer's reference in <code>buyerReference</code></td></tr>
+      <tr><td>BR-DE-2/5/6/7</td><td>Missing seller contact</td><td><code>contactName</code>, <code>phone</code>, <code>email</code></td></tr>
+      <tr><td>PEPPOL-EN16931-R010/R020</td><td>Missing electronic address</td><td><code>endpointId</code> for buyer and seller</td></tr>
+      <tr><td>BR-CO-10/13/15</td><td>Totals don't add up</td><td>Round line totals first, VAT per rate group (the API does this)</td></tr>
+      <tr><td>BR-E-10 / BR-AE-10</td><td>Missing exemption reason</td><td><code>exemptionReason</code> for category E or AE (reverse charge)</td></tr>
+      <tr><td>PEPPOL-COMMON-R043</td><td>Invalid Belgian enterprise number</td><td>Check the mod-97 check digits</td></tr>
+    </tbody>
+  </table>
+  <p>Check data for free with <code>POST /v1/validate</code> before generating.</p>
+  <p><a class="btn primary" href="developers.html#pricing">Pricing and API keys</a> <a class="btn" href="developers.html#reference">Full reference</a></p>
+</div></section>
+</main>
+
+<footer class="bottom"><div class="wrap">
+  © Einvoicer · <a href="index.html">Web app</a> · <a href="developers.html">API</a> · <a href="imprint.html">Legal notice</a> · <a href="privacy.html">Privacy</a>
+</div></footer>
+<script type="module" src="js/landing.js"></script>
+</body>
+</html>

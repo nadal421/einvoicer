@@ -24,6 +24,7 @@
     <a href="#reference">Reference</a>
     <a href="#pricing">Pricing</a>
     <a href="#faq">FAQ</a>
+    <a href="e-invoice-code-examples.html">Code examples</a>
     <a href="de/e-rechnung-api.html">DE</a>
     <a class="btn primary" href="#pricing">Get an API key</a>
   </nav>
@@ -127,7 +128,7 @@ file_put_contents("invoice.pdf", curl_exec($ch));</code></pre>
       <tr><td><code>400</code> / <code>413</code></td><td>Unknown format, invalid JSON, or body over 5 MB.</td></tr>
     </tbody>
   </table>
-  <p>Every response carries <code>X-Plan</code> and <code>X-Quota-Remaining</code> headers. CORS is open, but keep paid keys on your server.</p>
+  <p>Send your own <code>User-Agent</code> header (some HTTP libraries' defaults are blocked by the hosting network). Every response carries <code>X-Plan</code> and <code>X-Quota-Remaining</code> headers. CORS is open, but keep paid keys on your server.</p>
 </div></section>
 
 <section class="block" id="pricing"><div class="wrap">
