@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Rechnung für WooCommerce: ZUGFeRD und XRechnung automatisch per Plugin | Einvoicer</title>
+<link rel="canonical" href="https://nadal421.github.io/einvoicer/de/woocommerce-e-rechnung.html">
+<meta name="description" content="Kostenloses WooCommerce-Plugin: erstellt zu jeder Bestellung eine E-Rechnung nach EN 16931 (ZUGFeRD-PDF oder XRechnung) und hängt sie an die Bestell-E-Mail an. Geprüft mit dem KoSIT-Validator.">
+<link rel="stylesheet" href="../styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Einvoicer for WooCommerce","applicationCategory":"BusinessApplication","operatingSystem":"WordPress","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Muss ich als WooCommerce-Shop E-Rechnungen ausstellen?","acceptedAnswer":{"@type":"Answer","text":"Für Rechnungen an Unternehmen in Deutschland: ja, ab 1.1.2027 bei mehr als 800.000 € Vorjahresumsatz, ab 1.1.2028 für alle. Rechnungen an Privatkunden sind nicht betroffen. Kleinunternehmer sind von der Pflicht zum Ausstellen befreit."}},{"@type":"Question","name":"Welches Format soll ich wählen?","acceptedAnswer":{"@type":"Answer","text":"ZUGFeRD passt für fast alle Kunden, weil es wie ein normales PDF aussieht. XRechnung brauchen Sie für öffentliche Auftraggeber."}},{"@type":"Question","name":"Welche Daten werden übertragen?","acceptedAnswer":{"@type":"Answer","text":"Zum Erstellen der Datei werden die Rechnungsdaten der Bestellung an die Einvoicer API gesendet, dort im Speicher verarbeitet und nicht gespeichert. Details in der <a href=\"../privacy.html\">Datenschutzerklärung</a>."}},{"@type":"Question","name":"Woher kommt die USt-IdNr. des Kunden?","acceptedAnswer":{"@type":"Answer","text":"Aus den Bestellfeldern gängiger EU-VAT-Plugins, zum Beispiel _billing_vat_number oder _billing_eu_vat_number."}}]}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">E<span>invoicer</span></a>
+  <nav class="main">
+    <a href="e-rechnung-api.html">API</a>
+    <a href="../woocommerce.html">EN</a>
+    <a class="btn primary" href="../downloads/einvoicer-for-woocommerce.zip" download>Plugin herunterladen (kostenlos)</a>
+  </nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <h1>E-Rechnung für WooCommerce</h1>
+  <p class="lead">Ab 2027/2028 müssen Sie Geschäftskunden E-Rechnungen schicken. Dieses Plugin macht aus jeder WooCommerce-Bestellung automatisch eine gültige ZUGFeRD- oder XRechnung-Datei und hängt sie an die E-Mail an. Kostenlos bis 50 Rechnungen im Monat.</p>
+  <p><a class="btn primary" href="../downloads/einvoicer-for-woocommerce.zip" download>Plugin herunterladen (kostenlos)</a></p>
+</div></section>
+<section class="block"><div class="wrap">
+  <ul>
+      <li><strong>ZUGFeRD / Factur-X</strong>: ein normales PDF mit eingebettetem XML (PDF/A-3b), das jeder Kunde öffnen kann</li>
+      <li><strong>XRechnung 3.0</strong> (CII oder UBL) für Behörden, Leitweg-ID aus dem Bestellfeld <code>_einvoicer_buyer_reference</code></li>
+      <li>19 % und 7 % in einer Bestellung, Versand und Gebühren, Reverse Charge für EU-Firmenkunden mit USt-IdNr., Ausfuhr ins Nicht-EU-Ausland, Kleinunternehmer nach § 19 UStG</li>
+      <li>Automatisch an die E-Mails Ihrer Wahl angehängt, zum Beispiel „Bestellung abgeschlossen" und „Rechnung"</li>
+      <li>Button „E-Rechnung herunterladen" in jeder Bestellung</li>
+      <li>Fehler blockieren nie eine E-Mail: Sie stehen als Notiz in der Bestellung</li>
+      <li>Jede Testdatei vom offiziellen KoSIT-Validator und von veraPDF akzeptiert; kompatibel mit HPOS</li>
+  </ul>
+</div></section>
+<section class="block"><div class="wrap">
+  <h2>In 3 Minuten eingerichtet</h2>
+  <ol>
+      <li>ZIP herunterladen und unter <em>Plugins → Installieren → Plugin hochladen</em> installieren und aktivieren.</li>
+      <li>Unter <em>WooCommerce → Einstellungen → E-Rechnung</em> Firmendaten, USt-IdNr. und IBAN prüfen.</li>
+      <li>Fertig. Ab mehr als 50 Rechnungen im Monat einen <a href="e-rechnung-api.html#preise">API-Schlüssel ab 19 €/Monat</a> eintragen.</li>
+  </ol>
+</div></section>
+<section class="block"><div class="wrap">
+  <h2>Häufige Fragen</h2>
+  <h3>Muss ich als WooCommerce-Shop E-Rechnungen ausstellen?</h3>
+  <p>Für Rechnungen an Unternehmen in Deutschland: ja, ab 1.1.2027 bei mehr als 800.000 € Vorjahresumsatz, ab 1.1.2028 für alle. Rechnungen an Privatkunden sind nicht betroffen. Kleinunternehmer sind von der Pflicht zum Ausstellen befreit.</p>
+  <h3>Welches Format soll ich wählen?</h3>
+  <p>ZUGFeRD passt für fast alle Kunden, weil es wie ein normales PDF aussieht. XRechnung brauchen Sie für öffentliche Auftraggeber.</p>
+  <h3>Welche Daten werden übertragen?</h3>
+  <p>Zum Erstellen der Datei werden die Rechnungsdaten der Bestellung an die Einvoicer API gesendet, dort im Speicher verarbeitet und nicht gespeichert. Details in der <a href="../privacy.html">Datenschutzerklärung</a>.</p>
+  <h3>Woher kommt die USt-IdNr. des Kunden?</h3>
+  <p>Aus den Bestellfeldern gängiger EU-VAT-Plugins, zum Beispiel <code>_billing_vat_number</code> oder <code>_billing_eu_vat_number</code>.</p>
+</div></section>
+</main>
+<footer class="bottom"><div class="wrap">© Einvoicer · <a href="index.html">Web-App</a> · <a href="e-rechnung-api.html">API</a> · <a href="../imprint.html">Impressum</a> · <a href="../privacy.html">Datenschutz</a></div></footer>
+<script type="module" src="../js/landing.js"></script>
+</body>
+</html>
