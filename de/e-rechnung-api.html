@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Rechnung API: ZUGFeRD, XRechnung und Peppol per REST aus JSON | Einvoicer</title>
+<link rel="canonical" href="https://nadal421.github.io/einvoicer/de/e-rechnung-api.html">
+<meta name="description" content="E-Rechnungs-API für Softwarehersteller: Rechnungsdaten als JSON senden, geprüfte ZUGFeRD-PDF/A-3, XRechnung oder Peppol-Datei zurückbekommen. Ab 0 €, ohne Einrichtungsgebühr.">
+<link rel="alternate" hreflang="de" href="e-rechnung-api.html">
+<link rel="alternate" hreflang="en" href="../developers.html">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  pre{background:#0f172a;color:#e2e8f0;padding:16px;border-radius:8px;overflow:auto;font-size:13px;line-height:1.5}
+  pre code{background:none;color:inherit;padding:0}
+  .grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Speichert die API unsere Rechnungen?","acceptedAnswer":{"@type":"Answer","text":"Nein. Jede Anfrage wird im Arbeitsspeicher verarbeitet und das Ergebnis direkt zurückgegeben. Gespeichert wird nur ein Nutzungszähler pro Schlüssel für die Abrechnung."}},
+{"@type":"Question","name":"Reicht das für die E-Rechnungspflicht ab 2027/2028?","acceptedAnswer":{"@type":"Answer","text":"Verlangt wird eine Rechnung in einem strukturierten Format nach EN 16931. ZUGFeRD (Profil EN 16931) und XRechnung erfüllen das. Für den Inhalt der Rechnung bleiben Sie verantwortlich."}},
+{"@type":"Question","name":"Versendet die API die Rechnung?","acceptedAnswer":{"@type":"Answer","text":"Nein. Sie erzeugt und liest die Dateien. Den Versand per E-Mail, Portal oder Peppol-Zugangspunkt übernimmt Ihre Software."}}]}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">E<span>invoicer</span></a>
+  <nav class="main">
+    <a href="#schnellstart">Schnellstart</a>
+    <a href="#preise">Preise</a>
+    <a href="#faq">FAQ</a>
+    <a href="../developers.html">EN</a>
+    <a class="btn primary" href="#preise">API-Schlüssel</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <h1>E-Rechnungen aus Ihrer Software mit einem API-Aufruf.</h1>
+  <p class="lead">Rechnungsdaten als JSON senden, eine ZUGFeRD-/Factur-X-PDF/A-3, XRechnung oder Peppol-Datei zurückbekommen, die die offiziellen Prüfwerkzeuge besteht.
+    Empfangene E-Rechnungen wieder in JSON umwandeln. Für kleine Softwarehersteller, die ihre Kunden bis zur Pflicht 2027/2028 E-Rechnungs-fähig machen müssen.</p>
+  <div class="cta">
+    <a class="btn primary" href="#preise">Preise ansehen</a>
+    <a class="btn" href="../developers.html#reference">Vollständige Dokumentation (EN)</a>
+  </div>
+  <div class="badges">
+    <span class="badge">EN 16931</span><span class="badge">ZUGFeRD 2.x</span><span class="badge">XRechnung 3.0</span><span class="badge">Peppol BIS 3.0</span><span class="badge">PDF/A-3b</span>
+  </div>
+  <p class="note" data-api-soon>Früher Zugang: Die API ist fertig und getestet. Die öffentliche Anmeldung startet in Kürze. Fragen Sie jetzt einen Schlüssel an, Sie erhalten ihn zuerst.</p>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <h2>Warum diese API</h2>
+  <div class="grid3">
+    <div class="card"><h3>Offiziell geprüft</h3><p>Alle Formate werden mit dem KoSIT-Validator (Referenz der öffentlichen Verwaltung), veraPDF (PDF/A-3b), dem Mustang-Validator für ZUGFeRD und den OpenPEPPOL-Regeln getestet.</p></div>
+    <div class="card"><h3>Klare Fehler statt abgelehnter Rechnungen</h3><p>Ungültige Rechnungen werden mit der genauen Regel (BR-…, BR-DE-…, PEPPOL-…) und verständlichem Text abgelehnt, bevor etwas erzeugt wird.</p></div>
+    <div class="card"><h3>Faire Preise</h3><p>Ab 0 €. Keine Einrichtungsgebühr, kein Vertriebsgespräch, monatlich kündbar. Ungültige Anfragen und Prüfaufrufe werden nie berechnet.</p></div>
+  </div>
+</div></section>
+
+<section class="block" id="schnellstart"><div class="wrap">
+  <h2>Schnellstart</h2>
+<pre><code>curl -X POST "<span data-api-base></span>/v1/invoices?format=xrechnung-ubl" \
+  -H "Authorization: Bearer $EINVOICER_KEY" \
+  -H "Content-Type: application/json" \
+  -o RE-1001.xml \
+  -d @rechnung.json</code></pre>
+  <p><code>format</code>: <code>facturx</code> (ZUGFeRD-PDF), <code>xrechnung-ubl</code>, <code>xrechnung-cii</code>, <code>peppol</code>, <code>cii</code>. Weitere Endpunkte: <code>/v1/validate</code> (kostenlos) und <code>/v1/parse</code> (empfangene Rechnung → JSON).
+  Gutschrift: <code>"typeCode": "381"</code>. Kleinunternehmer: <code>"vatCategory": "E"</code> mit <code>exemptionReason</code>. Leitweg-ID: <code>buyerReference</code>.</p>
+  <p>Alle Felder, Fehlercodes und Beispiele in JavaScript und PHP: <a href="../developers.html#quickstart">Dokumentation</a>.</p>
+</div></section>
+
+<section class="block" id="preise"><div class="wrap">
+  <h2>Preise</h2>
+  <div class="grid4">
+    <div class="card"><h3>Free</h3><div class="price">0 €</div><ul><li>50 Dokumente / Monat</li><li>Alle Formate und Auslesen</li><li>Kleiner Hinweis „Created with the Einvoicer API“ im PDF</li></ul><a class="btn" href="#schnellstart">Ohne Schlüssel starten</a></div>
+    <div class="card"><h3>Starter</h3><div class="price">19 € <small>/ Monat</small></div><ul><li>1.000 Dokumente / Monat</li><li>Ohne Hinweis im PDF</li><li>E-Mail-Support</li></ul><a class="btn" data-api-plan="starter" data-soon-label="Frühen Zugang anfragen" href="#">Starter kaufen</a></div>
+    <div class="card featured"><h3>Pro</h3><div class="price">49 € <small>/ Monat</small></div><ul><li>10.000 Dokumente / Monat</li><li>Ohne Hinweis im PDF</li><li>Bevorzugter Support</li></ul><a class="btn primary" data-api-plan="pro" data-soon-label="Frühen Zugang anfragen" href="#">Pro kaufen</a></div>
+    <div class="card"><h3>Business</h3><div class="price">149 € <small>/ Monat</small></div><ul><li>100.000 Dokumente / Monat</li><li>Hilfe bei der Integration</li></ul><a class="btn" data-api-plan="business" data-soon-label="Frühen Zugang anfragen" href="#">Business kaufen</a></div>
+  </div>
+  <p class="note">Jährliche Zahlung: 12 Monate zum Preis von 10. Nettopreise zzgl. USt., wo sie anfällt.</p>
+</div></section>
+
+<section class="block faq" id="faq"><div class="wrap">
+  <h2>FAQ</h2>
+  <details><summary>Speichert die API unsere Rechnungen?</summary><p>Nein. Jede Anfrage wird im Arbeitsspeicher verarbeitet und das Ergebnis direkt zurückgegeben. Gespeichert wird nur ein Nutzungszähler pro Schlüssel für die Abrechnung.</p></details>
+  <details><summary>Reicht das für die E-Rechnungspflicht ab 2027/2028?</summary><p>Verlangt wird eine Rechnung in einem strukturierten Format nach EN 16931. ZUGFeRD (Profil EN 16931) und XRechnung erfüllen das. Für den Inhalt der Rechnung bleiben Sie verantwortlich.</p></details>
+  <details><summary>Versendet die API die Rechnung?</summary><p>Nein. Sie erzeugt und liest die Dateien. Den Versand per E-Mail, Portal oder Peppol-Zugangspunkt übernimmt Ihre Software.</p></details>
+</div></section>
+</main>
+
+<footer class="bottom"><div class="wrap">
+  © Einvoicer · <a href="index.html">Web-App</a> · <a href="e-rechnung-api.html">API</a> · <a href="../imprint.html">Impressum</a> · <a href="../privacy.html">Datenschutz</a>
+</div></footer>
+<script type="module" src="../js/landing.js"></script>
+</body>
+</html>
