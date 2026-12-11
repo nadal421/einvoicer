@@ -24,7 +24,7 @@
   const o = CONFIG.operator || {};
   const esc = (s) => String(s || '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
   document.getElementById('operator').innerHTML = o.name && o.address
-    ? `<p><strong>${esc(o.name)}</strong><br>${esc(o.address)}</p><p>E-Mail: <a href="mailto:${esc(o.email)}">${esc(o.email)}</a>${o.vatId ? `<br>USt-IdNr. / VAT ID: ${esc(o.vatId)}` : ''}</p>`
+    ? `<p><strong>${esc(o.name)}</strong><br>${esc(o.address)}</p><p>E-Mail: <a href="mailto:${esc(o.email)}">${esc(o.email)}</a>${o.phone ? `<br>Telefon / Phone: ${esc(o.phone)}` : ''}${o.vatId ? `<br>USt-IdNr. / VAT ID: ${esc(o.vatId)}` : ''}</p>`
     : '<p><strong>Not yet completed.</strong> The operator details must be added in js/config.js before this site is used commercially.</p>';
 </script>
 </body>
