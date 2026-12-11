@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-invoice API: ZUGFeRD, Factur-X, XRechnung and Peppol from JSON | Einvoicer</title>
+<link rel="canonical" href="https://nadal421.github.io/einvoicer/developers.html">
+<meta name="description" content="One REST call turns invoice JSON into a validated ZUGFeRD / Factur-X PDF/A-3, XRechnung or Peppol BIS file. Parse received e-invoices to JSON. Transparent pricing from €0.">
+<link rel="alternate" hreflang="en" href="developers.html">
+<link rel="alternate" hreflang="de" href="de/e-rechnung-api.html">
+<link rel="stylesheet" href="styles.css">
+<style>
+  pre{background:#0f172a;color:#e2e8f0;padding:16px;border-radius:8px;overflow:auto;font-size:13px;line-height:1.5}
+  pre code{background:none;color:inherit;padding:0}
+  .grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+  table.api td,table.api th{vertical-align:top}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">E<span>invoicer</span></a>
+  <nav class="main">
+    <a href="#quickstart">Quickstart</a>
+    <a href="#reference">Reference</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
+    <a href="de/e-rechnung-api.html">DE</a>
+    <a class="btn primary" href="#pricing">Get an API key</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <h1>E-invoices from your software with one API call.</h1>
+  <p class="lead">Send invoice JSON, get back a ZUGFeRD / Factur-X PDF/A-3, an XRechnung or a Peppol BIS file that passes the official validators.
+    Parse the e-invoices your users receive back into JSON. Built for small software vendors that must support e-invoicing before the German 2027/2028 deadlines.</p>
+  <div class="cta">
+    <a class="btn primary" href="#pricing">See pricing</a>
+    <a class="btn" href="#quickstart">Read the quickstart</a>
+  </div>
+  <div class="badges">
+    <span class="badge">EN 16931</span><span class="badge">ZUGFeRD 2.x / Factur-X 1.0</span><span class="badge">XRechnung 3.0</span><span class="badge">Peppol BIS 3.0</span><span class="badge">PDF/A-3b</span>
+  </div>
+  <p class="note" data-api-soon>Early access: the API is ready and tested. Public sign-up opens shortly. Request a key below and we will send it to you first.</p>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <h2>Why this API</h2>
+  <div class="grid3">
+    <div class="card"><h3>Officially validated</h3><p>Every output format is tested against the KoSIT validator (the reference used by German public authorities), veraPDF for PDF/A-3b, the Mustang ZUGFeRD validator and the OpenPEPPOL BIS 3.0 rules.</p></div>
+    <div class="card"><h3>Clear errors before anything is generated</h3><p>Invalid invoices are rejected with the exact EN 16931 rule (BR-…, BR-DE-…, PEPPOL-…) and a readable message, so your users fix their data instead of getting a rejected invoice back from a customer.</p></div>
+    <div class="card"><h3>Honest pricing</h3><p>Plans from €0. No setup fee, no sales call, no per-seat pricing. Cancel any month. Invalid requests and validation calls are never counted.</p></div>
+  </div>
+</div></section>
+
+<section class="block" id="quickstart"><div class="wrap">
+  <h2>Quickstart</h2>
+  <p>Create a ZUGFeRD PDF (German layout) from a minimal invoice. Without a key you are on the free plan.</p>
+<pre><code>curl -X POST "<span data-api-base></span>/v1/invoices?format=facturx&amp;lang=de" \
+  -H "Authorization: Bearer $EINVOICER_KEY" \
+  -H "Content-Type: application/json" \
+  -o RE-1001.pdf \
+  -d '{
+  "number": "RE-1001",
+  "issueDate": "2027-01-15",
+  "dueDate": "2027-01-29",
+  "buyerReference": "04011000-12345-34",
+  "seller": { "name": "Muster GmbH", "street": "Hauptstr. 1", "postcode": "10115", "city": "Berlin",
+              "country": "DE", "vatId": "DE123456789", "contactName": "Max Muster",
+              "phone": "+49 30 123456", "email": "rechnung@muster.de", "endpointId": "rechnung@muster.de" },
+  "buyer":  { "name": "Kunde AG", "street": "Ring 2", "postcode": "80331", "city": "München",
+              "country": "DE", "endpointId": "ap@kunde.de" },
+  "payment": { "iban": "DE89370400440532013000" },
+  "lines": [ { "name": "Beratung", "quantity": 2, "unitCode": "HUR", "unitPrice": 95, "vatRate": 19 } ]
+}'</code></pre>
+  <p>Change <code>format=facturx</code> to <code>xrechnung-ubl</code>, <code>xrechnung-cii</code>, <code>peppol</code> or <code>cii</code> to get XML instead. Fields you leave out use sensible defaults (VAT category S, unit C62, payment by SEPA transfer).</p>
+  <h3>JavaScript</h3>
+<pre><code>const res = await fetch(`${API}/v1/invoices?format=xrechnung-ubl`, {
+  method: 'POST',
+  headers: { Authorization: `Bearer ${process.env.EINVOICER_KEY}`, 'Content-Type': 'application/json' },
+  body: JSON.stringify(invoice),
+});
+if (res.status === 422) console.log((await res.json()).error.errors); // [{ rule: 'BR-DE-15', msg: '…' }]
+else fs.writeFileSync('invoice.xml', await res.text());</code></pre>
+  <h3>PHP</h3>
+<pre><code>$ch = curl_init("$api/v1/invoices?format=facturx&amp;lang=de");
+curl_setopt_array($ch, [CURLOPT_POST =&gt; true, CURLOPT_RETURNTRANSFER =&gt; true,
+  CURLOPT_HTTPHEADER =&gt; ["Authorization: Bearer $key", "Content-Type: application/json"],
+  CURLOPT_POSTFIELDS =&gt; json_encode($invoice)]);
+file_put_contents("invoice.pdf", curl_exec($ch));</code></pre>
+</div></section>
+
+<section class="block" id="reference"><div class="wrap">
+  <h2>Reference</h2>
+  <table class="api">
+    <thead><tr><th>Endpoint</th><th>What it does</th><th>Counted?</th></tr></thead>
+    <tbody>
+      <tr><td><code>POST /v1/invoices?format=…&amp;lang=de|en|fr</code></td><td>Invoice JSON in, e-invoice out. <code>facturx</code> (= <code>zugferd</code>) returns <code>application/pdf</code>: a PDF/A-3b with embedded EN 16931 CII XML. The other formats return <code>application/xml</code>.</td><td>Yes, when a file is produced</td></tr>
+      <tr><td><code>POST /v1/validate?format=…</code></td><td>Checks invoice JSON against EN 16931 and the profile rules (XRechnung BR-DE, Peppol). Returns <code>{ valid, errors, warnings, totals }</code>.</td><td>No, always free</td></tr>
+      <tr><td><code>POST /v1/parse</code></td><td>Send a received XRechnung, ZUGFeRD / Factur-X PDF, CII or UBL / Peppol file as the raw body. Returns structured JSON plus arithmetic checks (line sums, VAT, totals).</td><td>Yes</td></tr>
+      <tr><td><code>GET /v1/health</code></td><td>Status and version.</td><td>No</td></tr>
+    </tbody>
+  </table>
+  <h3>Formats</h3>
+  <table class="api">
+    <thead><tr><th><code>format</code></th><th>Output</th><th>Typical use</th></tr></thead>
+    <tbody>
+      <tr><td><code>facturx</code></td><td>ZUGFeRD 2.x / Factur-X 1.0, EN 16931 profile, PDF/A-3b</td><td>Germany and France B2B, readable by humans and machines</td></tr>
+      <tr><td><code>xrechnung-ubl</code> / <code>xrechnung-cii</code></td><td>XRechnung 3.0 (UBL 2.1 or UN/CEFACT CII)</td><td>German public sector (Leitweg-ID in <code>buyerReference</code>) and B2B</td></tr>
+      <tr><td><code>peppol</code></td><td>Peppol BIS Billing 3.0 (UBL)</td><td>Belgium, Netherlands, Nordics, cross-border</td></tr>
+      <tr><td><code>cii</code></td><td>Plain EN 16931 CII XML</td><td>Systems that want the XML only</td></tr>
+    </tbody>
+  </table>
+  <p>Credit notes: set <code>"typeCode": "381"</code> and <code>precedingInvoiceNumber</code>. Reverse charge: <code>"vatCategory": "AE"</code>. Kleinunternehmer (§ 19 UStG): <code>"vatCategory": "E"</code> with <code>exemptionReason</code>.</p>
+  <h3>Invoice JSON fields</h3>
+  <p><code>number, issueDate, dueDate, deliveryDate, typeCode, currency, buyerReference, orderReference, note, exemptionReason, precedingInvoiceNumber, precedingInvoiceDate</code><br>
+  <code>seller{ name, street, postcode, city, country, vatId, taxNumber, registrationId, contactName, phone, email, endpointScheme, endpointId }</code><br>
+  <code>buyer{ name, street, postcode, city, country, vatId, contactName, email, endpointScheme, endpointId }</code><br>
+  <code>payment{ meansCode, iban, bic, accountName, terms, reference }</code><br>
+  <code>lines[]{ name, description, quantity, unitCode, unitPrice, vatCategory, vatRate }</code></p>
+  <h3>Errors</h3>
+  <table class="api">
+    <tbody>
+      <tr><td><code>422 invalid_invoice</code></td><td>Rule violations in <code>error.errors[]</code>, each with <code>rule</code> and <code>msg</code>. Nothing is generated or counted.</td></tr>
+      <tr><td><code>401 invalid_key</code> / <code>402 expired_key</code></td><td>Key wrong, revoked or past its paid period.</td></tr>
+      <tr><td><code>429 quota_exceeded</code> / <code>rate_limited</code></td><td>Monthly plan quota used up, or free daily limit reached.</td></tr>
+      <tr><td><code>400</code> / <code>413</code></td><td>Unknown format, invalid JSON, or body over 5 MB.</td></tr>
+    </tbody>
+  </table>
+  <p>Every response carries <code>X-Plan</code> and <code>X-Quota-Remaining</code> headers. CORS is open, but keep paid keys on your server.</p>
+</div></section>
+
+<section class="block" id="pricing"><div class="wrap">
+  <h2>Pricing</h2>
+  <div class="grid4">
+    <div class="card">
+      <h3>Free</h3>
+      <div class="price">€0</div>
+      <ul><li>50 documents / month</li><li>20 per day per IP</li><li>All formats and parsing</li><li>Small "Created with the Einvoicer API" line on PDFs</li></ul>
+      <a class="btn" href="#quickstart">Start without a key</a>
+    </div>
+    <div class="card">
+      <h3>Starter</h3>
+      <div class="price">€19 <small>/ month</small></div>
+      <ul><li>1,000 documents / month</li><li>No footer line</li><li>Email support</li></ul>
+      <a class="btn" data-api-plan="starter" href="#">Buy Starter</a>
+    </div>
+    <div class="card featured">
+      <h3>Pro</h3>
+      <div class="price">€49 <small>/ month</small></div>
+      <ul><li>10,000 documents / month</li><li>No footer line</li><li>Priority email support</li></ul>
+      <a class="btn primary" data-api-plan="pro" href="#">Buy Pro</a>
+    </div>
+    <div class="card">
+      <h3>Business</h3>
+      <div class="price">€149 <small>/ month</small></div>
+      <ul><li>100,000 documents / month</li><li>No footer line</li><li>Help with your integration</li></ul>
+      <a class="btn" data-api-plan="business" href="#">Buy Business</a>
+    </div>
+  </div>
+  <p class="note">Yearly payment: 12 months for the price of 10. Prices are net; VAT is added where it applies. Documents = generated or parsed files; validation calls are free.</p>
+</div></section>
+
+<section class="block faq" id="faq"><div class="wrap">
+  <h2>FAQ</h2>
+  <details><summary>Do you store our invoices?</summary><p>No. Each request is processed in memory and the result is returned directly. Nothing is written to disk or kept after the response. Only a usage counter per key is stored for billing.</p></details>
+  <details><summary>Where does it run?</summary><p>On Cloudflare's edge network, so requests are served from a data centre close to your server.</p></details>
+  <details><summary>Does the API send invoices to my customers?</summary><p>No. It creates and reads the files. You send them by email, upload them to a portal, or pass them to your Peppol access point. Most small vendors already have an email flow; this API makes the attachment compliant.</p></details>
+  <details><summary>Is this enough for the German 2027/2028 obligation?</summary><p>The obligation is to issue invoices in a structured EN 16931 format, and ZUGFeRD (EN 16931 profile) and XRechnung both meet it. You remain responsible for the invoice content.</p></details>
+  <details><summary>Can I try it before paying?</summary><p>Yes, the free plan needs no key and no sign-up. Use <code>/v1/validate</code> as much as you like.</p></details>
+</div></section>
+</main>
+
+<footer class="bottom"><div class="wrap">
+  © Einvoicer · <a href="index.html">Web app</a> · <a href="developers.html">API</a> · <a href="imprint.html">Legal notice</a> · <a href="privacy.html">Privacy</a>
+</div></footer>
+<script type="module" src="js/landing.js"></script>
+</body>
+</html>
