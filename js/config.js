@@ -13,7 +13,7 @@ export const CONFIG = {
   // ---- E-invoice API (developers page) ----
   // Address of the deployed Cloudflare Worker, e.g. 'https://einvoicer-api.<name>.workers.dev'.
   // Empty = the page shows "early access" and hides the live examples.
-  apiBaseUrl: 'https://einvoicer-api.giwrgosantwniou4.workers.dev',
+  apiBaseUrl: 'https://einvoicer-api.einvoicer.workers.dev',
   // Payment links per API plan (Mollie payment links or any checkout URL). Empty = the
   // buttons open the early-access request instead.
   apiCheckout: { starter: '', pro: '', business: '' },
