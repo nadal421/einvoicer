@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thank you | Einvoicer API</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">E<span>invoicer</span></a></div></header>
+<main class="wrap" style="padding:40px 20px 60px; max-width:760px">
+  <h1>Thank you for your order</h1>
+  <p>Plan: <strong id="plan">Einvoicer API</strong></p>
+  <p>Card payments are confirmed right away. Bank transfers take 1–2 business days; your key is sent once the money arrives.</p>
+
+  <h2>One step left: send us your billing details</h2>
+  <p>We send your API key and your invoice by email, normally within one business day. Please reply with:</p>
+  <ul>
+    <li>Company name and billing address</li>
+    <li>VAT ID (for EU businesses outside Germany)</li>
+    <li>The name or email used for the payment, so we can match it</li>
+  </ul>
+  <p><a class="btn primary" id="mail" href="mailto:einoiverde@gmail.com">Email your billing details</a></p>
+  <p class="note">Each payment covers one month (31 days) from the day the key is issued. To continue, pay the same link again; we send a key with a later end date. There is no automatic renewal. Terms: <a href="terms.html">terms of sale</a>.</p>
+
+  <hr style="margin:40px 0">
+  <h2 lang="de">Danke für Ihre Bestellung</h2>
+  <p lang="de">Kartenzahlungen sind sofort bestätigt, Überweisungen nach 1–2 Werktagen. Bitte schicken Sie uns per E-Mail Firmenname, Rechnungsadresse, ggf. USt-IdNr. und den Namen bzw. die E-Mail der Zahlung. Ihren API-Schlüssel und die Rechnung erhalten Sie in der Regel innerhalb eines Werktags. Jede Zahlung gilt für einen Monat (31 Tage); keine automatische Verlängerung.</p>
+</main>
+<script type="module">
+  import { CONFIG } from './js/config.js';
+  const names = { starter: 'Starter (€19 / month, 1,000 documents)', pro: 'Pro (€49 / month, 10,000 documents)', business: 'Business (€149 / month, 100,000 documents)' };
+  const plan = new URLSearchParams(location.search).get('plan');
+  if (names[plan]) document.getElementById('plan').textContent = 'Einvoicer API ' + names[plan];
+  const email = CONFIG.supportEmail || 'einoiverde@gmail.com';
+  const subject = 'Einvoicer API order' + (names[plan] ? ' - ' + plan : '');
+  const body = 'Plan: ' + (plan || '') + '\nCompany name:\nBilling address:\nVAT ID:\nName or email used for the payment:\n';
+  document.getElementById('mail').href = 'mailto:' + email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+</script>
+</body>
+</html>
