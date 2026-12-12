@@ -16,7 +16,11 @@ export const CONFIG = {
   apiBaseUrl: 'https://einvoicer-api.einvoicer.workers.dev',
   // Payment links per API plan (Mollie payment links or any checkout URL). Empty = the
   // buttons open the early-access request instead.
-  apiCheckout: { starter: '', pro: '', business: '' },
+  apiCheckout: {
+    starter: 'https://payment-links.mollie.com/payment/hmfbSvSzocGvX5uKwdYsv',
+    pro: 'https://payment-links.mollie.com/payment/3GKCGTbR8Na4r9XaCp7th',
+    business: 'https://payment-links.mollie.com/payment/2zobtbZYpP7ajV7ZWbtSy',
+  },
   // Where early-access requests go while sales are not open yet.
   apiEarlyAccessUrl: 'mailto:einoiverde@gmail.com?subject=Einvoicer%20API%20early%20access&body=Company%3A%0AWebsite%3A%0AWhat%20software%20will%20create%20e-invoices%3F%0AExpected%20invoices%20per%20month%3A%0AFormats%20needed%20(ZUGFeRD%2C%20XRechnung%2C%20Peppol)%3A',
   // Legal notice (Impressum, required in DE/AT for commercial sites): your real details.
