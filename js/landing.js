@@ -9,8 +9,10 @@ for (const el of document.querySelectorAll('[data-api-base]')) el.textContent = 
 for (const el of document.querySelectorAll('[data-api-live]')) el.hidden = !apiBase;
 for (const el of document.querySelectorAll('[data-api-soon]')) el.hidden = !!apiBase;
 for (const a of document.querySelectorAll('a[data-api-plan]')) {
-  const url = (CONFIG.apiCheckout || {})[a.dataset.apiPlan];
+  const url = CONFIG.salesOpen ? (CONFIG.apiCheckout || {})[a.dataset.apiPlan] : '';
   a.href = url || CONFIG.apiEarlyAccessUrl;
   if (!url) a.textContent = a.dataset.soonLabel || 'Request early access';
 }
+for (const el of document.querySelectorAll('[data-sales-open]')) el.hidden = !CONFIG.salesOpen;
+for (const el of document.querySelectorAll('[data-sales-closed]')) el.hidden = !!CONFIG.salesOpen;
 for (const a of document.querySelectorAll('a[data-early-access]')) a.href = CONFIG.apiEarlyAccessUrl;

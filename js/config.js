@@ -14,6 +14,9 @@ export const CONFIG = {
   // Address of the deployed Cloudflare Worker, e.g. 'https://einvoicer-api.<name>.workers.dev'.
   // Empty = the page shows "early access" and hides the live examples.
   apiBaseUrl: 'https://einvoicer-api.einvoicer.workers.dev',
+  // Sales switch. false = Buy buttons open the early-access request and pricing notes say
+  // "paid plans open soon". Flip with `npm run sales -- open` once the AGB and AVV are in place.
+  salesOpen: false,
   // Payment links per API plan (Mollie payment links or any checkout URL). Empty = the
   // buttons open the early-access request instead.
   apiCheckout: {
