@@ -1,0 +1,878 @@
+{
+ "openapi": "3.0.3",
+ "info": {
+  "title": "Einvoicer – EU E-Invoice API (ZUGFeRD, Factur-X, XRechnung, Peppol)",
+  "version": "1.0.0",
+  "description": "Send invoice data as JSON, get back an EN 16931 e-invoice: ZUGFeRD / Factur-X PDF/A-3b with embedded XML, XRechnung 3.0 (CII or UBL), or Peppol BIS Billing 3.0. Every output is checked against the official KoSIT validator, veraPDF and the Peppol schematron. Invalid data returns 422 with the exact EN 16931 rule that failed. Also parses incoming ZUGFeRD/XRechnung files back to JSON.",
+  "contact": {
+   "email": "einoiverde@gmail.com",
+   "url": "https://nadal421.github.io/einvoicer/developers.html"
+  },
+  "license": {
+   "name": "Proprietary",
+   "url": "https://nadal421.github.io/einvoicer/imprint.html"
+  }
+ },
+ "servers": [
+  {
+   "url": "https://einvoicer-api.einvoicer.workers.dev"
+  }
+ ],
+ "paths": {
+  "/v1/invoices": {
+   "post": {
+    "operationId": "createInvoice",
+    "summary": "Create an e-invoice",
+    "parameters": [
+     {
+      "name": "format",
+      "in": "query",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "facturx",
+        "zugferd",
+        "xrechnung-cii",
+        "xrechnung-ubl",
+        "peppol",
+        "cii"
+       ],
+       "default": "facturx"
+      }
+     },
+     {
+      "name": "lang",
+      "in": "query",
+      "schema": {
+       "type": "string",
+       "enum": [
+        "de",
+        "en",
+        "fr"
+       ],
+       "default": "de"
+      },
+      "description": "Language of the PDF"
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "required": [
+         "number",
+         "seller",
+         "buyer",
+         "lines"
+        ],
+        "example": {
+         "number": "RE-1001",
+         "issueDate": "2027-01-15",
+         "dueDate": "2027-01-29",
+         "buyerReference": "04011000-12345-34",
+         "seller": {
+          "name": "Muster GmbH",
+          "street": "Hauptstr. 1",
+          "postcode": "10115",
+          "city": "Berlin",
+          "country": "DE",
+          "vatId": "DE123456789",
+          "contactName": "Max Muster",
+          "phone": "+49 30 123456",
+          "email": "rechnung@muster.de",
+          "endpointId": "rechnung@muster.de"
+         },
+         "buyer": {
+          "name": "Kunde AG",
+          "street": "Ring 2",
+          "postcode": "80331",
+          "city": "München",
+          "country": "DE",
+          "endpointId": "ap@kunde.de"
+         },
+         "payment": {
+          "iban": "DE89370400440532013000"
+         },
+         "lines": [
+          {
+           "name": "Beratung",
+           "quantity": 2,
+           "unitCode": "HUR",
+           "unitPrice": 95,
+           "vatRate": 19
+          }
+         ]
+        },
+        "properties": {
+         "number": {
+          "type": "string"
+         },
+         "issueDate": {
+          "type": "string",
+          "format": "date"
+         },
+         "dueDate": {
+          "type": "string",
+          "format": "date"
+         },
+         "deliveryDate": {
+          "type": "string",
+          "format": "date"
+         },
+         "typeCode": {
+          "type": "string",
+          "default": "380",
+          "description": "380 invoice, 381 credit note"
+         },
+         "precedingInvoiceNumber": {
+          "type": "string"
+         },
+         "currency": {
+          "type": "string",
+          "default": "EUR"
+         },
+         "buyerReference": {
+          "type": "string",
+          "description": "Leitweg-ID or buyer reference (required for XRechnung)"
+         },
+         "orderReference": {
+          "type": "string"
+         },
+         "note": {
+          "type": "string"
+         },
+         "exemptionReason": {
+          "type": "string"
+         },
+         "prepaid": {
+          "type": "number"
+         },
+         "seller": {
+          "type": "object",
+          "required": [
+           "name",
+           "country"
+          ],
+          "properties": {
+           "name": {
+            "type": "string"
+           },
+           "street": {
+            "type": "string"
+           },
+           "postcode": {
+            "type": "string"
+           },
+           "city": {
+            "type": "string"
+           },
+           "vatId": {
+            "type": "string"
+           },
+           "contactName": {
+            "type": "string"
+           },
+           "email": {
+            "type": "string"
+           },
+           "endpointId": {
+            "type": "string"
+           },
+           "country": {
+            "type": "string",
+            "example": "DE",
+            "description": "ISO 3166-1 alpha-2"
+           },
+           "endpointScheme": {
+            "type": "string",
+            "default": "EM",
+            "description": "EAS code of endpointId, e.g. EM (email), 0208 (BE), 9930 (DE VAT)"
+           },
+           "taxNumber": {
+            "type": "string"
+           },
+           "registrationId": {
+            "type": "string"
+           },
+           "phone": {
+            "type": "string"
+           }
+          }
+         },
+         "buyer": {
+          "type": "object",
+          "required": [
+           "name",
+           "country"
+          ],
+          "properties": {
+           "name": {
+            "type": "string"
+           },
+           "street": {
+            "type": "string"
+           },
+           "postcode": {
+            "type": "string"
+           },
+           "city": {
+            "type": "string"
+           },
+           "vatId": {
+            "type": "string"
+           },
+           "contactName": {
+            "type": "string"
+           },
+           "email": {
+            "type": "string"
+           },
+           "endpointId": {
+            "type": "string"
+           },
+           "country": {
+            "type": "string",
+            "example": "DE",
+            "description": "ISO 3166-1 alpha-2"
+           },
+           "endpointScheme": {
+            "type": "string",
+            "default": "EM",
+            "description": "EAS code of endpointId, e.g. EM (email), 0208 (BE), 9930 (DE VAT)"
+           }
+          }
+         },
+         "payment": {
+          "type": "object",
+          "properties": {
+           "meansCode": {
+            "type": "string",
+            "default": "58"
+           },
+           "iban": {
+            "type": "string"
+           },
+           "bic": {
+            "type": "string"
+           },
+           "accountName": {
+            "type": "string"
+           },
+           "terms": {
+            "type": "string"
+           },
+           "reference": {
+            "type": "string"
+           }
+          }
+         },
+         "lines": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+           "type": "object",
+           "required": [
+            "name",
+            "quantity",
+            "unitPrice"
+           ],
+           "properties": {
+            "name": {
+             "type": "string"
+            },
+            "description": {
+             "type": "string"
+            },
+            "quantity": {
+             "type": "number"
+            },
+            "unitCode": {
+             "type": "string",
+             "default": "C62"
+            },
+            "unitPrice": {
+             "type": "number"
+            },
+            "vatCategory": {
+             "type": "string",
+             "enum": [
+              "S",
+              "Z",
+              "E",
+              "AE",
+              "K",
+              "G",
+              "O"
+             ],
+             "default": "S"
+            },
+            "vatRate": {
+             "type": "number",
+             "default": 19
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The e-invoice file",
+      "content": {
+       "application/pdf": {
+        "schema": {
+         "type": "string",
+         "format": "binary"
+        }
+       },
+       "application/xml": {
+        "schema": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "error": {
+           "type": "object",
+           "properties": {
+            "code": {
+             "type": "string"
+            },
+            "message": {
+             "type": "string"
+            },
+            "errors": {
+             "type": "array",
+             "items": {
+              "type": "object",
+              "properties": {
+               "rule": {
+                "type": "string"
+               },
+               "msg": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "error": {
+           "type": "object",
+           "properties": {
+            "code": {
+             "type": "string"
+            },
+            "message": {
+             "type": "string"
+            },
+            "errors": {
+             "type": "array",
+             "items": {
+              "type": "object",
+              "properties": {
+               "rule": {
+                "type": "string"
+               },
+               "msg": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "error": {
+           "type": "object",
+           "properties": {
+            "code": {
+             "type": "string"
+            },
+            "message": {
+             "type": "string"
+            },
+            "errors": {
+             "type": "array",
+             "items": {
+              "type": "object",
+              "properties": {
+               "rule": {
+                "type": "string"
+               },
+               "msg": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/validate": {
+   "post": {
+    "operationId": "validateInvoice",
+    "summary": "Check invoice data against EN 16931 / XRechnung / Peppol rules without creating a file",
+    "parameters": [
+     {
+      "name": "format",
+      "in": "query",
+      "schema": {
+       "type": "string",
+       "default": "xrechnung"
+      }
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "required": [
+         "number",
+         "seller",
+         "buyer",
+         "lines"
+        ],
+        "example": {
+         "number": "RE-1001",
+         "issueDate": "2027-01-15",
+         "dueDate": "2027-01-29",
+         "buyerReference": "04011000-12345-34",
+         "seller": {
+          "name": "Muster GmbH",
+          "street": "Hauptstr. 1",
+          "postcode": "10115",
+          "city": "Berlin",
+          "country": "DE",
+          "vatId": "DE123456789",
+          "contactName": "Max Muster",
+          "phone": "+49 30 123456",
+          "email": "rechnung@muster.de",
+          "endpointId": "rechnung@muster.de"
+         },
+         "buyer": {
+          "name": "Kunde AG",
+          "street": "Ring 2",
+          "postcode": "80331",
+          "city": "München",
+          "country": "DE",
+          "endpointId": "ap@kunde.de"
+         },
+         "payment": {
+          "iban": "DE89370400440532013000"
+         },
+         "lines": [
+          {
+           "name": "Beratung",
+           "quantity": 2,
+           "unitCode": "HUR",
+           "unitPrice": 95,
+           "vatRate": 19
+          }
+         ]
+        },
+        "properties": {
+         "number": {
+          "type": "string"
+         },
+         "issueDate": {
+          "type": "string",
+          "format": "date"
+         },
+         "dueDate": {
+          "type": "string",
+          "format": "date"
+         },
+         "deliveryDate": {
+          "type": "string",
+          "format": "date"
+         },
+         "typeCode": {
+          "type": "string",
+          "default": "380",
+          "description": "380 invoice, 381 credit note"
+         },
+         "precedingInvoiceNumber": {
+          "type": "string"
+         },
+         "currency": {
+          "type": "string",
+          "default": "EUR"
+         },
+         "buyerReference": {
+          "type": "string",
+          "description": "Leitweg-ID or buyer reference (required for XRechnung)"
+         },
+         "orderReference": {
+          "type": "string"
+         },
+         "note": {
+          "type": "string"
+         },
+         "exemptionReason": {
+          "type": "string"
+         },
+         "prepaid": {
+          "type": "number"
+         },
+         "seller": {
+          "type": "object",
+          "required": [
+           "name",
+           "country"
+          ],
+          "properties": {
+           "name": {
+            "type": "string"
+           },
+           "street": {
+            "type": "string"
+           },
+           "postcode": {
+            "type": "string"
+           },
+           "city": {
+            "type": "string"
+           },
+           "vatId": {
+            "type": "string"
+           },
+           "contactName": {
+            "type": "string"
+           },
+           "email": {
+            "type": "string"
+           },
+           "endpointId": {
+            "type": "string"
+           },
+           "country": {
+            "type": "string",
+            "example": "DE",
+            "description": "ISO 3166-1 alpha-2"
+           },
+           "endpointScheme": {
+            "type": "string",
+            "default": "EM",
+            "description": "EAS code of endpointId, e.g. EM (email), 0208 (BE), 9930 (DE VAT)"
+           },
+           "taxNumber": {
+            "type": "string"
+           },
+           "registrationId": {
+            "type": "string"
+           },
+           "phone": {
+            "type": "string"
+           }
+          }
+         },
+         "buyer": {
+          "type": "object",
+          "required": [
+           "name",
+           "country"
+          ],
+          "properties": {
+           "name": {
+            "type": "string"
+           },
+           "street": {
+            "type": "string"
+           },
+           "postcode": {
+            "type": "string"
+           },
+           "city": {
+            "type": "string"
+           },
+           "vatId": {
+            "type": "string"
+           },
+           "contactName": {
+            "type": "string"
+           },
+           "email": {
+            "type": "string"
+           },
+           "endpointId": {
+            "type": "string"
+           },
+           "country": {
+            "type": "string",
+            "example": "DE",
+            "description": "ISO 3166-1 alpha-2"
+           },
+           "endpointScheme": {
+            "type": "string",
+            "default": "EM",
+            "description": "EAS code of endpointId, e.g. EM (email), 0208 (BE), 9930 (DE VAT)"
+           }
+          }
+         },
+         "payment": {
+          "type": "object",
+          "properties": {
+           "meansCode": {
+            "type": "string",
+            "default": "58"
+           },
+           "iban": {
+            "type": "string"
+           },
+           "bic": {
+            "type": "string"
+           },
+           "accountName": {
+            "type": "string"
+           },
+           "terms": {
+            "type": "string"
+           },
+           "reference": {
+            "type": "string"
+           }
+          }
+         },
+         "lines": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+           "type": "object",
+           "required": [
+            "name",
+            "quantity",
+            "unitPrice"
+           ],
+           "properties": {
+            "name": {
+             "type": "string"
+            },
+            "description": {
+             "type": "string"
+            },
+            "quantity": {
+             "type": "number"
+            },
+            "unitCode": {
+             "type": "string",
+             "default": "C62"
+            },
+            "unitPrice": {
+             "type": "number"
+            },
+            "vatCategory": {
+             "type": "string",
+             "enum": [
+              "S",
+              "Z",
+              "E",
+              "AE",
+              "K",
+              "G",
+              "O"
+             ],
+             "default": "S"
+            },
+            "vatRate": {
+             "type": "number",
+             "default": 19
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "Result",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "valid": {
+           "type": "boolean"
+          },
+          "errors": {
+           "type": "array",
+           "items": {
+            "type": "object"
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "Bad JSON"
+     }
+    }
+   }
+  },
+  "/v1/parse": {
+   "post": {
+    "operationId": "parseInvoice",
+    "summary": "Read a ZUGFeRD/Factur-X PDF or XRechnung/UBL/CII XML and return the invoice as JSON",
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/pdf": {
+       "schema": {
+        "type": "string",
+        "format": "binary"
+       }
+      },
+      "application/xml": {
+       "schema": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "Invoice as JSON",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "error": {
+           "type": "object",
+           "properties": {
+            "code": {
+             "type": "string"
+            },
+            "message": {
+             "type": "string"
+            },
+            "errors": {
+             "type": "array",
+             "items": {
+              "type": "object",
+              "properties": {
+               "rule": {
+                "type": "string"
+               },
+               "msg": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/health": {
+   "get": {
+    "operationId": "health",
+    "summary": "Service status",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "ok": {
+           "type": "boolean"
+          },
+          "version": {
+           "type": "string"
+          }
+         }
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "Not found"
+     }
+    }
+   }
+  }
+ },
+ "components": {
+  "securitySchemes": {
+   "apiKey": {
+    "type": "http",
+    "scheme": "bearer",
+    "description": "Optional. Without a key the free plan applies (50 documents/month, watermark)."
+   }
+  }
+ },
+ "security": [
+  {},
+  {
+   "apiKey": []
+  }
+ ]
+}
