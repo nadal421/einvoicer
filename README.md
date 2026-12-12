@@ -32,4 +32,4 @@ OpenAPI: [openapi.json](https://nadal421.github.io/einvoicer/openapi.json) · Ex
 | Pro | 10,000 | €49 / month |
 | Business | 100,000 | €149 / month |
 
-No invoice data is stored. [Buy a plan](https://nadal421.github.io/einvoicer/developers.html#pricing) · Questions: einoiverde@gmail.com
+No invoice data is stored. Paid plans open in early 2027; the free plan works now. [Request early access](https://nadal421.github.io/einvoicer/developers.html#pricing) · Questions: einoiverde@gmail.com
