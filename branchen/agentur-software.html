@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Rechnung für Werbe-, Web- und Marketingagenturen: Leitfaden für Hersteller von Agentur- und Projektsoftware | Einvoicer</title>
+<link rel="canonical" href="https://nadal421.github.io/einvoicer/branchen/agentur-software.html">
+<meta name="description" content="E-Rechnung für Werbe-, Web- und Marketingagenturen: Fristen 2027/2028, betroffene Rechnungen, XRechnung und ZUGFeRD, Umsetzung per API. Leitfaden für Hersteller von Agentur- und Projektsoftware.">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../de/index.html">E<span>invoicer</span></a>
+  <nav class="main"><a href="index.html">E-Rechnung nach Branche</a><a href="../developers.html">API</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <h1>E-Rechnung für Werbe-, Web- und Marketingagenturen</h1>
+  <p class="lead">Ein Leitfaden für Hersteller von Agentur- und Projektsoftware: welche Rechnungen betroffen sind, welche Fristen gelten und was die Software können muss.</p>
+</div></section>
+<section class="block"><div class="wrap" style="max-width:820px">
+<h2>Warum das Thema jetzt wichtig ist</h2>
+
+<p>Seit dem 1. Januar 2025 gilt in Deutschland die Pflicht zum Empfang von E-Rechnungen im B2B-Bereich. Jede unternehmerische Einrichtung – unabhängig von ihrer Größe – muss in der Lage sein, strukturierte elektronische Rechnungen zu empfen und zu verarbeiten. Auch Kleinunternehmer sind von dieser Empfangspflicht nicht befreit. Ein bloßes E-Mail-Postfach genügt dabei als Mindestanforderung, sofern die eingehende E-Rechnung in einem geeigneten Format vorliegt.</p>
+
+<p>Für Werbe-, Web- und Marketingagenturen ergibt sich daraus eine doppelte Betroffenheit: Zum einen müssen die Agenturen eingehende E-Rechnungen korrekt verarbeiten können, etwa von Hosting-Anbietern, Software-Dienstleistern oder Freelancern. Zum anderen stellt sich die Frage, wann und wie die Agenturen selbst E-Rechnungen an ihre Kunden versenden müssen. Die gesetzlich vorgeschriebenen Fristen sehen dabei eine gestaffelte Einführung vor:</p>
+
+<ul>
+<li><strong>Bis 31. Dezember 2026:</strong> Alle Unternehmen dürfen noch Papier- oder PDF-Rechnungen versenden (PDF nur mit Zustimmung des Empfängers).</li>
+<li><strong>Bis 31. Dezember 2027:</strong> Unternehmen mit einem Vorjahresumsatz von bis zu 800.000 Euro dürfen weiterhin Papier- oder PDF-Rechnungen ausstellen. Auch das EDI-Verfahren nach alter Regelung bleibt bis Ende 2027 zulässig.</li>
+<li><strong>Ab 1. Januar 2027:</strong> Unternehmen mit einem Vorjahresumsatz über 800.000 Euro müssen E-Rechnungen versenden.</li>
+<li><strong>Ab 1. Januar 2028:</strong> Sämtliche Unternehmen – unabhängig von der Umsatzgröße – müssen im B2B-Bereich E-Rechnungen versenden.</li>
+</ul>
+
+<p>Für Agentursoftware-Hersteller bedeutet das: Die Anforderungen an die Rechnungsfunktionalität werden ab 2027 schrittweise verpflichtend. Wer seine Kunden frühzeitig unterstützt, schafft Vertrauen und vermeidet nachgelagerte Supportbelastung.</p>
+
+<h2>Welche Rechnungen sind betroffen – und welche nicht</h2>
+
+<p>Die E-Rechnungspflicht betrifft ausschließlich Rechnungen zwischen Unternehmen (B2B), wenn beide Parteien in Deutschland ansässig sind. Rechnungen an Verbraucher (B2C) sind von der Pflicht nicht betroffen. Für Werbeagenturen, die auch an Privatpersonen fakturieren – etwa bei domainbezogenen Einzelprojekten oder privaten Marketingleistungen –, ändert sich daher zunächst nichts.</p>
+
+<p>Im laufenden Betrieb einer Agentur entstehen typischerweise folgende Rechnungsarten:</p>
+
+<ul>
+<li><strong>Projektrechnungen</strong> an gewerbliche Kunden – betroffen, sofern der Kunde ein Unternehmen ist.</li>
+<li><strong>Retainer- und Monatspauschalen</strong> an Firmenkunden – betroffen.</li>
+<li><strong>Stundenabrechnungen</strong> an Unternehmenskunden – betroffen.</li>
+<li><strong>Kleinbetragsrechnungen bis 250 Euro brutto</strong> – von der Versendepflicht ausgenommen.</li>
+<li><strong>Rechnungen von Kleinunternehmern (§ 19 UStG)</strong> – von der Versendepflicht ausgenommen.</li>
+<li><strong>Rechnungen an Verbraucher</strong> – nicht betroffen.</li>
+</ul>
+
+<p>Software-Hersteller sollten ihre Kunden über diese Abgrenzungen informieren, damit diese die Pflicht korrekt einordnen können.</p>
+
+<h2>Was die Software können muss</h2>
+
+<p>Eine E-Rechnung im rechtlich anerkannten Sinne ist kein einfaches PDF-Dokument, sondern eine strukturierte elektronische Rechnung, die dem europäischen Standard EN 16931 entspricht. Zulässige Formate sind unter anderem XRechnung (in XML, UBL oder CII-Syntax) sowie ZUGFeRD ab Version 2.0.1 bzw. Factur-X (PDF/A-3 mit eingebetteter XML-Struktur). Die Profile EN 16931 oder EXTENDED sind anerkannt; die Profile MINIMUM und BASIC WL genügen nicht. Ein herkömmliches PDF ohne strukturierte Daten ist ausdrücklich keine E-Rechnung.</p>
+
+<p>Aus Sicht der Softwarearchitektur ergeben sich folgende Anforderungen:</p>
+
+<ul>
+<li><strong>Erzeugung:</strong> Die Software muss E-Rechnungen im korrekten Format generieren können – idealerweise als XML-basierte Struktur, die den validationsrelevanten Feldern der EN 16931 folgt.</li>
+<li><strong>Validierung:</strong> Vor dem Versand sollte jede erzeugte E-Rechnung gegen den offiziellen Validator geprüft werden, um sicherzustellen, dass sie den Standard vollständig erfüllt.</li>
+<li><strong>Empfang und Verarbeitung:</strong> Die Software sollte eingehende E-Rechnungen parsen, die wesentlichen Rechnungsdaten extrahieren und verbuchen können.</li>
+<li><strong>Aufbewahrung:</strong> Gemäß den goBD-Anforderungen muss das Original-XML eight Jahre lang unveränderbar aufbewahrt werden. Eine bloße PDF-Ausdrucksgenerierung reicht für die Archivierungspflicht nicht aus.</li>
+</ul>
+
+<h2>Umsetzung: Eigenentwicklung oder API-Anbindung</h2>
+
+<p>Software-Hersteller stehen vor der Entscheidung, ob sie die E-Rechnungsfunktionalität vollständig selbst implementieren oder auf eine spezialisierte Schnittstelle zurückgreifen. Beide Ansätze haben Berechtigungen:</p>
+
+<p><strong>Eigenentwicklung</strong> bietet maximale Kontrolle über Datenflüsse und Formatierung. Allerdings erfordert die korrekte Umsetzung des EN-16931-Standards tiefes Fachwissen über die zugrunde liegenden XML-Schemata, die regelmäßigen Aktualisierungen der Validierungsregeln und die Sicherstellung der langfristigen GoBD-konformen Archivierung. Der Wartungsaufwand ist nicht zu unterschätzen, da sich Normen und Behördenanforderungen ändern können.</p>
+
+<p><strong>API-Anbindung</strong> ermöglicht den schnellen Einstieg ohne tiefes XML-Verständnis. Eine REST-API übernimmt die Generierung validierter E-Rechnungen auf Basis übergebener Rechnungsdaten. Anbieter stellen in der Regel unterschiedliche Volumenstufen bereit – von einem kostenlosen Grundkontingent bis zu hochvolumigen Tarifen für tausende Dokumente monatlich. Die erzeugten Dokumente bestehen typischerweise die offiziellen Standard-Validatoren, sodass die Compliance-Gewährleistung beim API-Anbieter liegt. Für Software-Hersteller, die ihr Kerngeschäft auf Agenturprozesse legen und keine eigene XML-Expertise aufbauen möchten, ist dieser Weg oft der pragmatischere.</p>
+
+<h2>Checkliste für Software-Hersteller</h2>
+
+<ol>
+<li><strong>Betroffenheit der Kunden analysieren:</strong> Prüfen Sie, welche Ihrer Kunden Unternehmenskunden sind (betroffen) und welche Umsatzgrößen aufweisen, um die geltenden Fristen korrekt kommunizieren zu können.</li>
+<li><strong>Empfangsfunktion sicherstellen:</strong> Stellen Sie sicher, dass Ihre Software eingehende E-Rechnungen verarbeiten kann – dies ist seit Januar 2025 für alle Pflicht.</li>
+<li><strong>Versandfähigkeit vorbereiten:</strong> Integrieren Sie die Generierung validierter E-Rechnungen (XRechnung oder ZUGFeRD/Factur-X im Profil EN 16931 oder EXTENDED) rechtzeitig vor der jeweiligen Frist.</li>
+<li><strong>Archivierung nach GoBD einrichten:</strong> Implementieren Sie eine unveränderbare Aufbewahrung des Original-XML über acht Jahre – nicht nur des PDF-Ausdrucks.</li>
+<li><strong>Validierung einbauen:</strong> Nutzen Sie offizielle Validator-Tools oder API-gestützte Prüfungen, um sicherzustellen, dass jede ausgehende E-Rechnung den Standard konform erfüllt, bevor sie den Kunden erreicht.</li>
+</ol>
+</div></section>
+<section class="block"><div class="wrap" style="max-width:820px">
+<div class="card"><h2>E-Rechnungen per API erzeugen</h2><p>Ein REST-Aufruf mit Rechnungsdaten als JSON, zurück kommt eine ZUGFeRD-PDF oder XRechnung (UBL/CII), geprüft gegen KoSIT-Validator und veraPDF. Kostenloser Tarif mit 50 Rechnungen im Monat.</p><p><a class="btn primary" href="../de/e-rechnung-api.html">Zur E-Rechnungs-API</a> <a class="btn" href="../app.html?lang=de">Einzelne Rechnung kostenlos erstellen</a></p></div>
+<p class="note">Allgemeine Informationen ohne Gewähr, keine Steuer- oder Rechtsberatung. Stand: Dezember 2026.</p>
+</div></section>
+</main>
+<footer class="bottom"><div class="wrap">© Einvoicer · <a href="../de/index.html">Start</a> · <a href="index.html">E-Rechnung nach Branche</a> · <a href="../de/e-rechnungspflicht.html">E-Rechnungspflicht</a> · <a href="../germany-e-invoicing-mandate.html">Germany mandate</a> · <a href="../imprint.html">Impressum</a> · <a href="../privacy.html">Datenschutz</a></div></footer>
+</body>
+</html>

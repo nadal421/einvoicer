@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Rechnung für Caterer und Gastronomiebetriebe: Leitfaden für Hersteller von Kassen- und Cateringsoftware | Einvoicer</title>
+<link rel="canonical" href="https://nadal421.github.io/einvoicer/branchen/gastronomie-catering.html">
+<meta name="description" content="E-Rechnung für Caterer und Gastronomiebetriebe: Fristen 2027/2028, betroffene Rechnungen, XRechnung und ZUGFeRD, Umsetzung per API. Leitfaden für Hersteller von Kassen- und Cateringsoftware.">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../de/index.html">E<span>invoicer</span></a>
+  <nav class="main"><a href="index.html">E-Rechnung nach Branche</a><a href="../developers.html">API</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <h1>E-Rechnung für Caterer und Gastronomiebetriebe</h1>
+  <p class="lead">Ein Leitfaden für Hersteller von Kassen- und Cateringsoftware: welche Rechnungen betroffen sind, welche Fristen gelten und was die Software können muss.</p>
+</div></section>
+<section class="block"><div class="wrap" style="max-width:820px">
+<h2>Warum das Thema jetzt wichtig ist</h2>
+
+<p>Die gesetzlichen Fristen zur E-Rechnung laufen bereits. Seit dem 1. Januar 2025 muss jedes Unternehmen in Deutschland empfangsfähig für E-Rechnungen sein – unabhängig von der Größe des Betriebs. Für Caterer und Gastronomiebetriebe bedeutet das: Sobald ein Firmenkund eine strukturierte E-Rechnung sendet, muss der Betrieb in der Lage sein, diese zu verarbeiten. Ein bloßes E-Mail-Postfach reicht dafür grundsätzlich aus, doch die praktische Weiterverarbeitung erfordert in der Regel eine softwareseitige Anbindung.</p>
+
+<p>Beim Senden von Rechnungen gelten gestaffelte Übergangsfristen. Bis zum 31. Dezember 2026 dürfen Unternehmen weiterhin Papier- oder PDF-Rechnungen ausstellen, wobei das PDF nur mit Zustimmung des Empfängers als Ersatz akzeptiert wird. Betriebe mit einem Vorjahresumsatz von bis zu 800.000 Euro haben zudem bis zum 31. Dezember 2027 die Möglichkeit, Papier- oder PDF-Rechnungen zu versenden. Ab dem 1. Januar 2027 sind Unternehmen mit einem Vorjahresumsatz über 800.000 Euro verpflichtet, E-Rechnungen zu senden. Ab dem 1. Januar 2028 gilt die Sendepflicht für alle Unternehmen im B2B-Bereich.</p>
+
+<p>Für Hersteller von Kassen- und Cateringsoftware ergibt sich daraus die Aufgabe, ihre Produkte frühzeitig vorzubereiten. Die Kunden dieser Software werden zunehmend mit E-Rechnungen konfrontiert – sowohl beim Empfang als auch beim Versand. Wer die Fristen verpasst, riskiert, dass seine Kunden gezwungen sind auf alternative Lösungen auszuweichen.</p>
+
+<h2>Welche Rechnungen betroffen sind – und welche nicht</h2>
+
+<p>Die E-Rechnungspflicht im B2B-Bereich betrifft Rechnungen zwischen Unternehmen, die beide in Deutschland ansässig sind. Für Caterer und Gastronomiebetriebe sind das insbesondere Rechnungen an Firmenkunden für Cateringleistungen, Betriebsfeiern, Messen und Tagungen. Jede Rechnung, die an ein anderes Unternehmen gerichtet ist, fällt unter die Pflicht.</p>
+
+<p>Nicht betroffen sind Rechnungen an Endverbraucher (B2C). Wenn ein Caterer direkt an eine Privatperson fakturiert – etwa bei einer privaten Feier –, bleibt das bisherige Rechnungsformat unverändert zulässig. Auch Kleinunternehmer nach § 19 UStG sind von der Sendepflicht befreit, müssen aber weiterhin empfangsfähig sein. Kleinbetragsrechnungen bis 250 Euro brutto und Tickets sind ebenfalls von der Sendepflicht ausgenommen.</p>
+
+<p>In der Praxis bedeutet das: Die Software muss zwischen B2B- und B2C-Geschäften unterscheiden können und den Rechnungsoutput entsprechend steuern. Gerade im Catering-Geschäft, wo häufig eine Mischung aus privaten und gewerblichen Aufträgen vorliegt, ist eine intelligente Klassifizierung der Rechnungsempfänger essenziell.</p>
+
+<h2>Was die Software können muss</h2>
+
+<h3>Unterstützte Formate</h3>
+
+<p>Eine E-Rechnung ist kein einfaches PDF. Gefordert ist ein strukturiertes elektronisches Format gemäß der europäischen Norm EN 16931. In der Praxis sind das zwei Hauptformate: XRechnung (verfügbar in XML-, UBL- oder CII-Syntax) und ZUGFeRD ab Version 2.0.1, auch bekannt als Factur-X, bei dem eine XML-Struktur in eine PDF/A-3-Datei eingebettet wird. Die Profile EN 16931 oder EXTENDED werden benötigt; die Profile MINIMUM und BASIC WL genügen nicht den Anforderungen. Ein herkömmliches PDF ohne strukturierte Daten ist keine E-Rechnung.</p>
+
+<h3>Validierung</h3>
+
+<p>Jede erzeugte E-Rechnung muss technisch korrekt sein. Die Software sollte sicherstellen, dass die ausgegebenen Dateien die offiziellen Validierungsanforderungen bestehen. Ohne eine geprüfte Validierung riskiert der Nutzer, dass empfangene E-Rechnungen abgelehnt werden oder vom Empfänger nicht ordnungsgemäß verarbeitet werden können.</p>
+
+<h3>Aufbewahrung</h3>
+
+<p>Die GoBD verlangt die Aufbewahrung der Original-XML-Datei für acht Jahre. Die Software muss daher eine revisionssichere Ablage gewährleisten, die das Originalformat bewahrt und nicht lediglich einen konvertierten Ausdruck oder eine Visualisierung speichert.</p>
+
+<h2>Umsetzung: Eigenentwicklung oder API-Anbindung</h2>
+
+<p>Softwarehersteller stehen vor der Entscheidung, die E-Rechnungsfunktionalität selbst zu entwickeln oder auf eine bestehende Schnittstelle zurückzugreifen. Die Eigenentwicklung erfordert tiefes Wissen über die EN 16931, die korrekte Umsetzung der Formate XRechnung und ZUGFeRD/Factur-X sowie eine robuste Validierungslogik. Dieser Aufwand ist erheblich und bindet kontinuierliche Entwicklungsressourcen, da sich Normen und technische Anforderungen weiterentwickeln können.</p>
+
+<p>Alternativ bieten spezialisierte Anbieter REST-APIs an, die den Rechnungs-Output in die gewünschten Formate konvertieren. Eine solche API-Anbindung kann die Entwicklungszeit deutlich reduzieren und die Fehleranfälligkeit senken. Typische Modelle umfassen kostenlose Grundpakete mit einem begrenzten Dokumentenvolumen sowie gestaffelte Bezahlmodelle, die es jedem Entwickler ermöglichen, E-Rechnungsfunktionalität in bestehende Kassen- und Cateringsysteme zu integrieren. Gerade für kleinere Softwareanbieter kann der Einstieg über eine API den difference maker sein, um wettbewerbsfähig zu bleiben, ohne ein eigenes Format-Engine zu warten.</p>
+
+<h2>Checkliste für Softwarehersteller</h2>
+
+<ol>
+<li>Empfangsfähigkeit sicherstellen: Die Software muss mindestens eine Möglichkeit bieten, eingehende E-Rechnungen zu öffnen, zu lesen und zu verarbeiten – spätestens seit dem 1. Januar 2025.</li>
+<li>Format-Unterstützung implementieren: XRechnung und ZUGFeRD/Factur-X (Profil EN 16931 oder EXTENDED) als Ausgangsformate für ausgehende Rechnungen unterstützen.</li>
+<li>Empfängertyp automatisch klassifizieren: Zwischen B2B-Empfängern (E-Rechnungspflicht) und B2C-Empfängern (kein Zwang) unterscheiden und den Rechnungsoutput entsprechend anpassen.</li>
+<li>Validierungsmechanismus einbauen: Sicherstellen, dass jede generierte E-Rechnung die offiziellen Prüfstandards besteht, bevor sie versendet wird.</li>
+<li>Aufbewahrung nach GoBD gewährleisten: Original-XML-Dateien acht Jahre revisionssicher speichern und durchsuchbar machen.</li>
+</ol>
+</div></section>
+<section class="block"><div class="wrap" style="max-width:820px">
+<div class="card"><h2>E-Rechnungen per API erzeugen</h2><p>Ein REST-Aufruf mit Rechnungsdaten als JSON, zurück kommt eine ZUGFeRD-PDF oder XRechnung (UBL/CII), geprüft gegen KoSIT-Validator und veraPDF. Kostenloser Tarif mit 50 Rechnungen im Monat.</p><p><a class="btn primary" href="../de/e-rechnung-api.html">Zur E-Rechnungs-API</a> <a class="btn" href="../app.html?lang=de">Einzelne Rechnung kostenlos erstellen</a></p></div>
+<p class="note">Allgemeine Informationen ohne Gewähr, keine Steuer- oder Rechtsberatung. Stand: Dezember 2026.</p>
+</div></section>
+</main>
+<footer class="bottom"><div class="wrap">© Einvoicer · <a href="../de/index.html">Start</a> · <a href="index.html">E-Rechnung nach Branche</a> · <a href="../de/e-rechnungspflicht.html">E-Rechnungspflicht</a> · <a href="../germany-e-invoicing-mandate.html">Germany mandate</a> · <a href="../imprint.html">Impressum</a> · <a href="../privacy.html">Datenschutz</a></div></footer>
+</body>
+</html>

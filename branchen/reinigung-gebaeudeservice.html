@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Rechnung für Reinigungsfirmen und Gebäudedienstleister: Leitfaden für Hersteller von Software für Gebäudedienstleister | Einvoicer</title>
+<link rel="canonical" href="https://nadal421.github.io/einvoicer/branchen/reinigung-gebaeudeservice.html">
+<meta name="description" content="E-Rechnung für Reinigungsfirmen und Gebäudedienstleister: Fristen 2027/2028, betroffene Rechnungen, XRechnung und ZUGFeRD, Umsetzung per API. Leitfaden für Hersteller von Software für Gebäudedienstleister.">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../de/index.html">E<span>invoicer</span></a>
+  <nav class="main"><a href="index.html">E-Rechnung nach Branche</a><a href="../developers.html">API</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <h1>E-Rechnung für Reinigungsfirmen und Gebäudedienstleister</h1>
+  <p class="lead">Ein Leitfaden für Hersteller von Software für Gebäudedienstleister: welche Rechnungen betroffen sind, welche Fristen gelten und was die Software können muss.</p>
+</div></section>
+<section class="block"><div class="wrap" style="max-width:820px">
+<h2>Warum das Thema jetzt wichtig ist</h2>
+
+<p>Seit dem 1. Januar 2025 gilt in Deutschland die Pflicht zum Empfang von E-Rechnungen im B2B-Bereich. Jede Unternehmung, die gewerbliche Rechnungen ausstellt oder erhält, muss heute in der Lage sein, strukturierte elektronische Rechnungen zu empfangen – ein einfacher E-Mail-Postfach-Inbox genügt als Empfangsweg. Auch Kleinunternehmer sind von dieser Empfangspflicht nicht befreit.</p>
+
+<p>Für Softwarehersteller, die Lösungen für Gebäudedienstleister und Reinigungsfirmen anbieten, ergeben sich daraus konkrete Fristen, die bei der Produktentwicklung beachtet werden müssen:</p>
+
+<ul>
+<li><strong>Bis 31. Dezember 2026:</strong> Unternehmen dürfen weiterhin Papier- oder PDF-Rechnungen versenden (PDF nur mit Zustimmung des Empfängers).</li>
+<li><strong>Bis 31. Dezember 2027:</strong> Unternehmen mit einem Vorjahresumsatz von bis zu 800.000 Euro dürfen noch Papier- oder PDF-Rechnungen versenden. Auch das EDI-Verfahren nach alter Regelung ist bis Ende 2027 zulässig.</li>
+<li><strong>Ab 1. Januar 2027:</strong> Unternehmen mit einem Vorjahresumsatz über 800.000 Euro müssen E-Rechnungen versenden.</li>
+<li><strong>Ab 1. Januar 2028:</strong> Alle Unternehmen müssen im B2B-Bereich E-Rechnungen versenden – unabhängig von der Umsatzgröße.</li>
+</ul>
+
+<p>Die gesetzliche Grundlage bildet das Wachstumschancengesetz in Verbindung mit § 14 UStG. Die Fristen sind verbindlich; wer sie versäumt, riskiert dass die Ausgangsrechnung kein korrekter Beleg für den Vorsteuerabzug ist.</p>
+
+<h2>Welche Rechnungen in dieser Branche betroffen sind – und welche nicht</h2>
+
+<p>Gebäudedienstleister und Reinigungsfirmen stellen in der Regel monatliche oder vierteljährliche Rechnungen an gewerbliche Auftraggeber aus: Bürogebäude, Einzelhandelsflächen, Produktionsstätten, Logistikzentren. Diese Auftragsgeber sind Unternehmen, die ihre Rechnungen im B2B-Bereich erhalten. Sie sind somit vollständig von der E-Rechnungspflicht erfasst.</p>
+
+<p>Nicht betroffen sind Rechnungen an Endverbraucher (B2C). Wer als Reinigungsfirma auch an Privathaushalte liefert, muss für diesen Bereich keine E-Rechnung im Rahmen dieser Pflicht erstellen.</p>
+
+<p>Folgende Ausnahmen von der Versendepflicht gelten zusätzlich:</p>
+
+<ul>
+<li>Kleinunternehmer gemäß § 19 UStG sind von der Versendepflicht ausgenommen.</li>
+<li>Kleinbetragsrechnungen bis 250 Euro brutto sind nicht betroffen.</li>
+<li>Tickets fallen nicht unter die Pflicht.</li>
+</ul>
+
+<p>In der Praxis werden diese Ausnahmen im Geschäftsbereich Gebäudedienstleistung selten greifen, da die Auftragsvolumina in der Regel über den Kleinbetragsgrenzen liegen und die Auftraggeber gewerblicher Natur sind.</p>
+
+<h2>Was die Software können muss</h2>
+
+<p>Eine Softwarelösung für Gebäudedienstleister, die den E-Rechnungspflichten gerecht werden soll, muss mehrere Anforderungen abdecken:</p>
+
+<h3>Unterstützte Formate</h3>
+
+<p>Als E-Rechnung gilt ausschließlich ein strukturiertes elektronisches Format, das der Norm EN 16931 entspricht. In der Praxis sind das:</p>
+
+<ul>
+<li><strong>XRechnung:</strong> XML-basiertes Format in UBL- oder CII-Syntax, vorgeschrieben für Rechnungen an Behörden (B2G).</li>
+<li><strong>ZUGFeRD ab Version 2.0.1 / Factur-X:</strong> PDF/A-3 mit eingebetteter XML-Struktur, Profil EN 16931 oder EXTENDED. Die Profile MINIMUM oder BASIC WL reichen nicht aus.</li>
+</ul>
+
+<p>Ein einfaches PDF ist keine E-Rechnung. Die Software muss also in der Lage sein, aus einer strukturierten Datenquelle ein valides XML-Fragment zu erzeugen und dieses entweder als eigenständige XRechnung oder als eingebettetes Format in eine PDF/A-3-Datei zu integrieren.</p>
+
+<h3>Validierung</h3>
+
+<p>Jede erzeugte E-Rechnung muss die offiziellen validator-Konformitätsprüfungen bestehen. Für XRechnung ist dies der KoSIT-Validator, für das eingebettete XML in ZUGFeRD/Factur-X zusätzlich veraPDF. Ohne geprüfte Konformität ist die Rechnung nicht rechtssicher.</p>
+
+<h3>Aufbewahrung</h3>
+
+<p>Die GoBD verlangt die Aufbewahrung des Original-XML für acht Jahre. Die Softwarelösung muss sicherstellen, dass die erzeugten XML-Dateien revisionssicher gespeichert, durchsuchbar und nicht manipulierbar archiviert werden.</p>
+
+<h2>Umsetzung: Selbst entwickeln oder auf eine API zurückgreifen</h2>
+
+<p>Softwarehersteller stehen vor der Entscheidung, die E-Rechnungsfunktionalität eigenständig zu implementieren oder auf eine bestehende Schnittstelle zurückzugreifen.</p>
+
+<p><strong>Eigenentwicklung</strong> erfordert Kenntnis der EN-16931-Norm, der konkreten XML-Schemata (UBL, CII), der ZUGFeRD-Struktur und der jeweiligen Validierungswerkzeuge. Der Aufwand ist erheblich, aber die Kontrolle über den gesamten Prozess bleibt vollständig in-house.</p>
+
+<p><strong>API-Anbindung</strong> bedeutet, dass ein externer Dienst die Konvertierung und Validierung übernimmt. Die Software sendet Rechnungsdaten über eine Schnittstelle und erhält die fertige E-Rechnung zurück. Anbieter solcher Dienste unterscheiden sich in der Verfügbarkeit von kostenlosen Grundfunktionen, in der Preisgestaltung nach Dokumentenvolumen und in der Art der angebotenen Schnittstellen. Ein freier Browser-Generator für XRechnung und ZUGFeRD kann als erster Schritt dienen, um Konformität zu testen, bevor eine tiefere Integration erfolgt.</p>
+
+<p>Unabhängig vom Weg sollte die Lösung so gestaltet sein, dass sie sowohl den Versand von E-Rechnungen als auch deren Empfang verarbeitet – denn die Empfangspflicht gilt bereits seit Januar 2025 für alle.</p>
+
+<h2>Checkliste für Softwarehersteller</h2>
+
+<ol>
+<li>Alle Ausgangsrechnungen an gewerbliche Kunden ab 2027 (bzw. 2028 für Unternehmen bis 800.000 Euro Vorjahresumsatz) als E-Rechnung im Format XRechnung oder ZUGFeRD/Factur-X erzeugen.</li>
+<li>Eingangsrechnungen empfangen und auslesen können – mindestens als strukturierte XML-Datei, die die eigenen Datenmodelle befüllt.</li>
+<li>Validierung der erzeugten Dokumente sicherstellen (KoKosIT-Validator für XRechnung, veraPDF für ZUGFeRD/Factur-X).</li>
+<li>Revisionssichere Aufbewahrung des Original-XML für acht Jahre gemäß GoBD implementieren.</li>
+<li>Übergangsfristen in der Software abbilden: Papier/PDF-Versand nur noch bis 31.12.2026 bzw. 31.12.2027 je nach Umsatzgröße – danach ausschließlich E-Rechnung.</li>
+</ol>
+</div></section>
+<section class="block"><div class="wrap" style="max-width:820px">
+<div class="card"><h2>E-Rechnungen per API erzeugen</h2><p>Ein REST-Aufruf mit Rechnungsdaten als JSON, zurück kommt eine ZUGFeRD-PDF oder XRechnung (UBL/CII), geprüft gegen KoSIT-Validator und veraPDF. Kostenloser Tarif mit 50 Rechnungen im Monat.</p><p><a class="btn primary" href="../de/e-rechnung-api.html">Zur E-Rechnungs-API</a> <a class="btn" href="../app.html?lang=de">Einzelne Rechnung kostenlos erstellen</a></p></div>
+<p class="note">Allgemeine Informationen ohne Gewähr, keine Steuer- oder Rechtsberatung. Stand: Dezember 2026.</p>
+</div></section>
+</main>
+<footer class="bottom"><div class="wrap">© Einvoicer · <a href="../de/index.html">Start</a> · <a href="index.html">E-Rechnung nach Branche</a> · <a href="../de/e-rechnungspflicht.html">E-Rechnungspflicht</a> · <a href="../germany-e-invoicing-mandate.html">Germany mandate</a> · <a href="../imprint.html">Impressum</a> · <a href="../privacy.html">Datenschutz</a></div></footer>
+</body>
+</html>
