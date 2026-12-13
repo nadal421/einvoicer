@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-invoicing for event organisers selling to German businesses: a guide for event and ticketing software companies | Einvoicer</title>
+<link rel="canonical" href="https://nadal421.github.io/einvoicer/branchen/event-software.html">
+<meta name="description" content="German B2B e-invoicing for event organisers selling to German businesses: 2027/2028 deadlines, affected invoices, XRechnung and ZUGFeRD, API integration. A guide for event and ticketing software companies.">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html">E<span>invoicer</span></a>
+  <nav class="main"><a href="index.html">E-invoicing by industry</a><a href="../developers.html">API</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <h1>German e-invoicing for event organisers selling to German businesses</h1>
+  <p class="lead">A guide for event and ticketing software companies: which invoices are affected, the deadlines, and what the software must support.</p>
+</div></section>
+<section class="block"><div class="wrap" style="max-width:820px">
+<h2>Why It Matters Now</h2>
+
+<p>Germany's Wachstumschancengesetz, implemented under § 14 UStG, mandates electronic invoicing for all B2B transactions between businesses based in Germany. For event and ticketing software companies, this means the invoices your customers issue — corporate tickets, sponsoring packages, booth space — will be affected by a phased rollout that is already underway.</p>
+
+<p>Since 1 January 2025, every business in Germany must be able to <strong>receive</strong> e-invoices. There is no exception for Kleinunternehmer when receiving. An email inbox technically suffices as a receiving capability, but the practical implication is that businesses must now process structured electronic formats, and many will expect their suppliers to send them in those formats.</p>
+
+<p>The <strong>sending</strong> obligation follows a different timeline depending on turnover:</p>
+
+<ul>
+<li><strong>Until 31 December 2026:</strong> All businesses may still send paper or plain PDF invoices (PDF requires the receiver's consent).</li>
+<li><strong>Until 31 December 2027:</strong> Businesses with prior-year turnover up to 800,000 euro may still send paper or PDF. EDI under the old procedure is also allowed until end of 2027.</li>
+<li><strong>From 1 January 2027:</strong> Businesses with prior-year turnover above 800,000 euro must send e-invoices.</li>
+<li><strong>From 1 January 2028:</strong> All businesses must send e-invoices B2B, regardless of turnover.</li>
+</ul>
+
+<p>For event organisers selling to corporate clients — many of which exceed the 800,000 euro threshold — the 2027 deadline is the one that will hit first. Software companies serving these clients should prepare now so their platforms support compliant invoicing well ahead of the mandate.</p>
+
+<h2>Which Invoices Are Affected and Which Are Not</h2>
+
+<p>The obligation applies to B2B invoices where both parties are based in Germany. Invoices issued to consumers (B2C) are not affected by this mandate.</p>
+
+<p>Several exceptions exist from the <strong>sending</strong> obligation:</p>
+
+<ul>
+<li>Kleinunternehmer (small businesses under § 19 UStG) are exempt from sending e-invoices.</li>
+<li>Small-amount invoices up to 250 euro gross are exempt.</li>
+<li>Tickets are exempt from the sending requirement.</li>
+</ul>
+
+<p>The ticket exemption is worth examining carefully. If your customers sell individual event tickets to businesses, those specific invoices may fall under the ticket exception. However, invoices for sponsoring packages, booth space, or bundled corporate deals that include tickets alongside other services may not qualify. The safest approach for software companies is to treat all B2B invoices as in-scope and build compliance into the platform rather than relying on edge-case exemptions.</p>
+
+<h2>What the Software Must Support</h2>
+
+<p>A plain PDF is not an e-invoice. The law requires a structured electronic format following the European standard EN 16931. Accepted formats include:</p>
+
+<ul>
+<li><strong>XRechnung</strong> — available in XML, UBL, or CII syntax. This is the standard for invoices to public authorities (B2G), which already require it, often with a Leitweg-ID.</li>
+<li><strong>ZUGFeRD</strong> from version 2.0.1 / Factur-X — a PDF/A-3 file with embedded XML, using EN 16931 or EXTENDED profiles. The MINIMUM and BASIC WL profiles do not meet the requirement.</li>
+</ul>
+
+<p>Software platforms need to generate these formats correctly, validate them against the official schemas, and store the original XML for eight years in accordance with GoBD requirements. Validation is not optional — an invalid e-invoice does not meet the legal requirement and may be rejected by the recipient.</p>
+
+<p>Storage is a separate concern. The original XML must be retained for eight years. This has implications for data architecture: your customers need a system that preserves the unaltered source file, not just a rendered PDF or a database entry.</p>
+
+<h2>Build In-House or Use an API</h2>
+
+<p>Event and ticketing software companies face a build-versus-integrate decision. Building e-invoice generation in-house means implementing EN 16931-compliant XML output, maintaining schema validation, and keeping pace with regulatory changes. This is non-trivial engineering work that competes with core product development.</p>
+
+<p>Alternatively, a REST API designed for software makers can handle format generation and validation as a service. Such APIs typically offer tiered pricing based on monthly document volume — from a free tier for testing through to plans supporting tens of thousands of documents per month. The key evaluation criteria are:</p>
+
+<ul>
+<li>Whether the output passes official validators (such as the KoSIT validator for XRechnung and veraPDF for ZUGFeRD/Factur-X).</li>
+<li>Whether the API supports both XRechnung and ZUGFeRD profiles your customers need.</li>
+<li>Whether there is a free tier or plugin available for initial integration and testing.</li>
+</ul>
+
+<p>Some providers also offer browser-based tools for creating and reading e-invoices where data stays on the user's device, which can serve as a quick way to test output before committing to a full integration.</p>
+
+<h2>Checklist for Software Companies</h2>
+
+<ol>
+<li><strong>Identify affected customers.</strong> Determine which of your customers issue B2B invoices to other German businesses and which have prior-year turnover above 800,000 euro (sending mandate from January 2027).</li>
+<li><strong>Confirm receiving capability.</strong> Since January 2025, all businesses must be able to receive e-invoices. Ensure your platform does not block or fail on incoming structured formats.</li>
+<li><strong>Choose a generation approach.</strong> Decide between in-house EN 16931 implementation and an API-based solution. Evaluate validation capabilities and supported formats (XRechnung, ZUGFeRD/Factur-X with EN 16931 or EXTENDED profiles).</li>
+<li><strong>Plan for storage compliance.</strong> Ensure the original XML is preserved for eight years per GoBD requirements — not just a rendered PDF or database record.</li>
+<li><strong>Test before the deadlines.</strong> Use free tools or free API tiers to validate output against official schemas. The January 2027 deadline for larger businesses will arrive sooner than expected.</li>
+</ol>
+</div></section>
+<section class="block"><div class="wrap" style="max-width:820px">
+<div class="card"><h2>Generate e-invoices with one API call</h2><p>Send invoice data as JSON, get back a ZUGFeRD PDF or XRechnung (UBL/CII), tested against the KoSIT validator and veraPDF. Free plan with 50 invoices a month.</p><p><a class="btn primary" href="../developers.html">See the API</a> <a class="btn" href="../app.html">Create one invoice free</a></p></div>
+<p class="note">General information, not tax or legal advice. As of December 2026.</p>
+</div></section>
+</main>
+<footer class="bottom"><div class="wrap">© Einvoicer · <a href="../index.html">Start</a> · <a href="index.html">E-invoicing by industry</a> · <a href="../de/e-rechnungspflicht.html">E-Rechnungspflicht</a> · <a href="../germany-e-invoicing-mandate.html">Germany mandate</a> · <a href="../imprint.html">Impressum</a> · <a href="../privacy.html">Datenschutz</a></div></footer>
+</body>
+</html>

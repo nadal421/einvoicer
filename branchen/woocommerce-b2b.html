@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Rechnung für Online-Händler: Leitfaden für WooCommerce-Shops mit Geschäftskunden | Einvoicer</title>
+<link rel="canonical" href="https://nadal421.github.io/einvoicer/branchen/woocommerce-b2b.html">
+<meta name="description" content="E-Rechnung für Online-Händler: Fristen 2027/2028, betroffene Rechnungen, XRechnung und ZUGFeRD, Umsetzung per API. Leitfaden für WooCommerce-Shops mit Geschäftskunden.">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../de/index.html">E<span>invoicer</span></a>
+  <nav class="main"><a href="index.html">E-Rechnung nach Branche</a><a href="../developers.html">API</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <h1>E-Rechnung für Online-Händler</h1>
+  <p class="lead">Ein Leitfaden für WooCommerce-Shops mit Geschäftskunden: welche Rechnungen betroffen sind, welche Fristen gelten und was die Software können muss.</p>
+</div></section>
+<section class="block"><div class="wrap" style="max-width:820px">
+<h2>Warum das Thema jetzt wichtig ist</h2>
+
+<p>Seit dem 1. Januar 2025 gilt in Deutschland die Pflicht zum Empfang elektronischer Rechnungen im Geschäftsverkehr. Jedes Unternehmen, das geschäftlich tätig ist, muss empfangsfähig sein – eine E-Mail-Postfach-Adresse reicht dafür bereits aus. Diese Pflicht kennt keine Ausnahme, auch Kleinunternehmer nach § 19 UStG sind vom Empfang nicht befreit. Die rechtliche Grundlage bildet das Wachstumschancengesetz in Verbindung mit § 14 UStG.</p>
+
+<p>Für Online-Händler, die WooCommerce-Shops betreiben und Geschäftskunden bedienen, stellt sich damit zunächst eine Empfangspflicht. Doch die Pflicht zum Versand elektronischer Rechnungen folgt in Stufen: Ab dem 1. Januar 2027 müssen Unternehmen mit einem Vorjahresumsatz von über 800.000 Euro E-Rechnungen im B2B-Bereich versenden. Bis zum 31. Dezember 2026 dürfen alle Unternehmen weiterhin Papier- oder schlichte PDF-Rechnungen ausstellen, wobei das PDF nur mit Zustimmung des Empfängers zulässig ist. Unternehmen mit einem Vorjahresumsatz von bis zu 800.000 Euro haben zusätzlich bis zum 31. Dezember 2027 Zeit, um Papier- oder PDF-Rechnungen zu versenden. Ab dem 1. Januar 2028 gilt dann für sämtliche Unternehmen die vollständige Versandpflicht im B2B-Bereich.</p>
+
+<h2>Welche Rechnungen betroffen sind – und welche nicht</h2>
+
+<p>Die E-Rechnungspflicht im Rahmen der genannten Fristen betrifft ausschließlich Rechnungen zwischen Unternehmen (B2B), wenn beide Parteien in Deutschland ansässig sind. Rechnungen an Endverbraucher (B2C) bleiben von der Pflicht unberührt. Das bedeutet: Ein WooCommerce-Shop, der überwiegend an Privatkunden verkauft, ist vom Versand nicht betroffen, muss aber dennoch in der Lage sein, eingehende E-Rechnungen zu verarbeiten.</p>
+
+<p>Bestimmte Ausnahmen von der Versandpflicht bestehen weiterhin: Kleinunternehmer nach § 19 UStG, Rechnungen über Beträge bis 250 Euro brutto sowie Ticketrechnungen sind von der Pflicht ausgenommen. Online-Händler sollten prüfen, ob sie die Kleinunternehmerregelung nutzen – in diesem Fall entfällt die Versandverpflichtung dauerhaft. Wer jedoch über diese Grenzen hinauswächst oder an Geschäftskunden liefert, muss sich frühzeitig mit der Umstellung befassen.</p>
+
+<h2>Was die Software können muss</h2>
+
+<h3>Format und Struktur</h3>
+
+<p>Eine E-Rechnung ist keine einfache PDF-Datei. Sie erfordert ein strukturiertes elektronisches Format, der europäischen Norm EN 16931 corresponding. In der Praxis sind zwei Formate dominant: XRechnung (verfügbar in XML-, UBL- oder CII-Syntax) und ZUGFeRD ab Version 2.0.1 bzw. Factur-X, bei dem eine XML-Struktur in eine PDF/A-3-Datei eingebettet wird. Die Profile EN 16931 oder EXTENDED werden benötigt; die Profile MINIMUM oder BASIC WL reichen für die gesetzliche Pflicht nicht aus. Ein schlichtes PDF erfüllt diese Anforderungen nicht.</p>
+
+<h3>Validierung</h3>
+
+<p>Damit eine erzeugte E-Rechnung als konform gilt, muss sie die offiziellen Prüfprozesse bestehen. Für XRechnung ist der offizielle Validator des KoSIT (Kommunikations- und Standardisierungsinstitut) maßgeblich. Für ZUGFeRD-Dateien wird veraPDF als Prüfwerkzeug herangezogen. Eine Softwarelösung, die E-Rechnungen erzeugt, sollte sicherstellen, dass die Ausgaben diese Validatoren passieren, um rechtssichere Rechnungen zu gewährleisten.</p>
+
+<h3>Aufbewahrung</h3>
+
+<p>Die original XML-Datei einer E-Rechnung muss gemäß den Grundsätzen ordnungsmäßiger Datenverarbeitung (GoBD) für acht Jahre aufbewahrt werden. Das betrifft sowohl ausgehende als auch eingehende Rechnungen. WooCommerce-Shops, die bisherige Buchhaltungsprozesse auf Papier- oder PDF-Basis gefahren sind, müssen hier ihre Aufbewahrungsstrukturen überprüfen und erweitern.</p>
+
+<h2>Umsetzung: Selbst entwickeln oder auf eine API zurückgreifen</h2>
+
+<p>Online-Händler stehen vor der Entscheidung, ob sie die E-Rechnungsfunktionalität selbst in den Shop integrieren oder auf eine bestehende Lösung setzen. Beide Wege haben Berechtigungen.</p>
+
+<p>Die eigenständige Entwicklung erfordert fundierte Kenntnisse über EN 16931, die korrekte Implementierung der XML-Strukturen sowie Anbindung an Validierungswerkzeuge. Dieser Aufwand kann gerechtfertigt sein, wenn ein Unternehmen über eigene Entwicklerkapazitäten verfügt und die Funktionalität tief in den bestehenden Bestellprozess integriert werden soll.</p>
+
+<p>Alternativ bieten spezialisierte Anbieter REST-APIs an, mit denen Rechnungen in den gewünschten Formaten erzeugt werden können. Solche Dienste unterscheiden sich in der Volumenstaffelung: Ein kostenloser Grundriss erlaubt typischerweise eine begrenzte Anzahl von Dokumenten pro Monat, während gestufte Bezahlmodelle höhere Volumina ermöglichen. Browserbasierte Tools ermöglichen es zudem, E-Rechnungen manuell zu erstellen oder zu öffnen, wobei die Daten lokal auf dem Gerät verarbeitet werden und nicht an externe Server übertragen werden. Für WooCommerce-Shops existieren darüber hinaus fertige Plugins, die die E-Rechnungsfunktionalität ohne tiefgreifende Codeänderungen bereitstellen.</p>
+
+<p>Unabhängig vom gewählten Weg sollte jedes Unternehmen sicherstellen, dass die erzeugten Rechnungen die genannten Validatoren bestehen und die Aufbewahrungspflichten erfüllt.</p>
+
+<h2>Checkliste für WooCommerce-Händler</h2>
+
+<ol>
+<li>Empfangsfähigkeit prüfen: Stellen Sie sicher, dass eingehende E-Rechnungen verarbeitet werden können – eine E-Mail-Adresse als Empfangskanal genügt, die Pflicht besteht unabhängig von der Unternehmensgröße.</li>
+<li>Versandpflicht einordnen: Bestimmen Sie den Vorjahresumsatz, um die relevante Frist festzulegen – bis Ende 2027 bei Umsätzen unter 800.000 Euro, ab 2027 bei höheren Umsätzen, vollständig ab 2028.</li>
+<li>Ausnahmen dokumentieren: Prüfen Sie, ob die Kleinunternehmerregelung greift oder ob Beträge unter 250 Euro brutto die Versandpflicht ausschließen.</li>
+<li>Format und Validierung klären: Wählen Sie XRechnung oder ZUGFeRD (Profil EN 16931 oder EXTENDED) und testen Sie die erzeugten Dateien gegen die offiziellen Validatoren.</li>
+<li>Aufbewahrungsprozess einrichten: Implementieren Sie eine achtjährige Speicherung der Original-XML-Dateien konform mit den GoBD-Grundsätzen.</li>
+</ol>
+</div></section>
+<section class="block"><div class="wrap" style="max-width:820px">
+<div class="card"><h2>E-Rechnungen per API erzeugen</h2><p>Ein REST-Aufruf mit Rechnungsdaten als JSON, zurück kommt eine ZUGFeRD-PDF oder XRechnung (UBL/CII), geprüft gegen KoSIT-Validator und veraPDF. Kostenloser Tarif mit 50 Rechnungen im Monat.</p><p><a class="btn primary" href="../de/e-rechnung-api.html">Zur E-Rechnungs-API</a> <a class="btn" href="../app.html?lang=de">Einzelne Rechnung kostenlos erstellen</a></p></div>
+<p class="note">Allgemeine Informationen ohne Gewähr, keine Steuer- oder Rechtsberatung. Stand: Dezember 2026.</p>
+</div></section>
+</main>
+<footer class="bottom"><div class="wrap">© Einvoicer · <a href="../de/index.html">Start</a> · <a href="index.html">E-Rechnung nach Branche</a> · <a href="../de/e-rechnungspflicht.html">E-Rechnungspflicht</a> · <a href="../germany-e-invoicing-mandate.html">Germany mandate</a> · <a href="../imprint.html">Impressum</a> · <a href="../privacy.html">Datenschutz</a></div></footer>
+</body>
+</html>

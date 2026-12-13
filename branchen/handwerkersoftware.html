@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Rechnung für Handwerksbetriebe: Leitfaden für Hersteller von Handwerkersoftware | Einvoicer</title>
+<link rel="canonical" href="https://nadal421.github.io/einvoicer/branchen/handwerkersoftware.html">
+<meta name="description" content="E-Rechnung für Handwerksbetriebe: Fristen 2027/2028, betroffene Rechnungen, XRechnung und ZUGFeRD, Umsetzung per API. Leitfaden für Hersteller von Handwerkersoftware.">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../de/index.html">E<span>invoicer</span></a>
+  <nav class="main"><a href="index.html">E-Rechnung nach Branche</a><a href="../developers.html">API</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <h1>E-Rechnung für Handwerksbetriebe</h1>
+  <p class="lead">Ein Leitfaden für Hersteller von Handwerkersoftware: welche Rechnungen betroffen sind, welche Fristen gelten und was die Software können muss.</p>
+</div></section>
+<section class="block"><div class="wrap" style="max-width:820px">
+<h2>Warum das Thema jetzt wichtig ist</h2>
+
+<p>Seit dem 1. Januar 2025 gilt in Deutschland die Pflicht zum Empfang elektronischer Rechnungen im B2B-Bereich. Jeder Gewerbetreibende, auch der Kleinunternehmer, muss in der Lage sein, eine strukturierte E-Rechnung zu empfangen. Eine E-Mail-Adresse reicht als Empfangskanal aus. Für Handwerksbetriebe, die an Bauträger, Hausverwaltungen und gewerbliche Auftraggeber fakturieren, bedeutet das: Die Rechnungsempfänger sind ab sofort auf E-Rechnung eingerichtet.</p>
+
+<p>Die Pflicht zum <strong>Senden</strong> von E-Rechnungen greift gestaffelt. Bis zum 31. Dezember 2026 dürfen Betriebe weiterhin Papier- oder PDF-Rechnungen ausstellen, wobei das PDF die Zustimmung des Empfängers erfordert. Ab dem 1. Januar 2027 müssen Betriebe mit einem Vorjahresumsatz von mehr als 800.000 Euro E-Rechnungen senden. Bis zum 31. Dezember 2027 gilt eine Übergangsfrist für Betriebe mit einem Vorjahresumsatz von bis zu 800.000 Euro. Ab dem 1. Januar 2028 sind alle Gewerbetreibenden verpflichtet, E-Rechnungen zu senden. Die gesetzliche Grundlage bildet das Wachstumschancengesetz in Verbindung mit § 14 UStG.</p>
+
+<h2>Welche Rechnungen sind betroffen – und welche nicht</h2>
+
+<p>Die E-Rechnungspflicht betrifft ausschließlich Umsätze zwischen Unternehmen (B2B), wenn beide Parteien in Deutschland ansässig sind. Rechnungen an Endverbraucher (B2C) sind von der Pflicht nicht betroffen. Für Handwerksbetriebe, die regelmäßig an Bauträger, Wohnungsgesellschaften, Hausverwaltungen oder gewerbliche Auftraggeber liefern, sind damit alle relevanten Geschäftskunden von der Umstellung betroffen.</p>
+
+<p>Von der Sendepflicht ausgenommen sind Kleinunternehmer gemäß § 19 UStG, Rechnungen über Beträge bis 250 Euro brutto sowie Tickets. Handwerksbetriebe, die unter der Kleinunternehmerregelung fallen, müssen E-Rechnungen empfangen können, sind aber von der eigenen Sendepflicht befreit.</p>
+
+<h2>Was die Handwerkersoftware können muss</h2>
+
+<h3>Unterstützte Formate</h3>
+
+<p>Eine E-Rechnung ist kein einfaches PDF mit Anhang. Gefordert ist ein strukturiertes elektronisches Format, das der europäischen Norm EN 16931 entspricht. In der Praxis sind zwei Formate maßgeblich:</p>
+
+<ul>
+<li><strong>XRechnung:</strong> Basiert auf XML und wird in den Varianten UBL oder CII erzeugt. Dieses Format ist der Standard für Rechnungen an öffentliche Hand (B2G). Behörden verlangen in der Regel bereits heute XRechnung, häufig in Kombination mit einer Leitweg-ID. Handwerksbetriebe, die an Kommunen oder öffentliche Bauherrn liefern, werden dieses Format zwangsläufig benötigen.</li>
+<li><strong>ZUGFeRD 2.0.1 / Factur-X:</strong> Hier wird eine strukturierte XML-Rechnung in eine PDF/A-3-Datei eingebettet. Das Format unterstützt die Profile EN 16931 und EXTENDED. Die Profile MINIMUM und BASIC WL erfüllen die Anforderungen nicht. Ein reines PDF ohne eingebettete XML-Struktur ist keine E-Rechnung.</li>
+</ul>
+
+<h3>Validierung</h3>
+
+<p>Jede erzeugte E-Rechnung muss vor dem Versand validiert werden. Die offizielle Validierung erfolgt über den KoSIT-Validator für XRechnung und über veraPDF für ZUGFeRD/Factur-X. Nur so lässt sich sicherstellen, dass die Rechnung die Norm EN 16931 vollständig erfüllt und beim Empfänger ohne Rückfragen verarbeitet werden kann.</p>
+
+<h3>Aufbewahrung</h3>
+
+<p>Die erzeugte XML-Datei muss gemäß GoBD acht Jahre aufbewahrt werden. Die Softwarelösung sollte daher eine revisionssichere Ablage der Originaldateien ermöglichen – nicht nur des PDF-Ansiehts, sondern der strukturierten XML-Quelle.</p>
+
+<h2>Umsetzung: Eigenentwicklung oder Schnittstelle?</h2>
+
+<p>Softwarehersteller stehen vor der Entscheidung, die E-Rechnungsfunktionalität selbst zu implementieren oder auf eine externe Schnittstelle zurückzugreifen. Eine Eigenentwicklung erfordert tiefes Wissen über die Norm EN 16931, die korrekte XML-Struktur in UBL- oder CII-Syntax, die Verarbeitung von ZUGFeRD/Factur-X-Dateien sowie die Anbindung an offizielle Validierungswerkzeuge. Der Wartungsaufwand ist erheblich, da sich Normen und behördliche Anforderungen ändern können.</p>
+
+<p>Alternativ bieten Anbieter eine REST-API an, über die Rechnungen in XRechnung oder ZUGFeRD konvertiert und validiert werden. Solche Schnittstellen sind typischerweise nach Dokumentenvolumen gestaffelt: Ein kostenloser Grundkontingent ermöglicht eine erste Einbindung, gefolgt von bezahlten Stufen mit steigendem monatlichem Volumen. Der Vorteil liegt auf der Hand: Die Konvertierung und Validierung wird extern sichergestellt, die Ausgabe erfüllt ab Werk die offiziellen Standards. Für Softwarehersteller, die ihre Kunden schnell und normkonform ausstatten wollen, ist der Einstieg über eine API in der Regel der schnellere und risikoärmere Weg.</p>
+
+<h2>Checkliste für Softwarehersteller</h2>
+
+<ol>
+<li><strong>Empfangsfähigkeit prüfen:</strong> Stellen Sie sicher, dass Ihre Software eingehende E-Rechnungen empfangen, parsen und in eine für den Betrieb lesbare Form bringen kann – unabhängig davon, ob der Nutzer Kleinunternehmer ist oder nicht.</li>
+<li><strong>Beide Formate unterstützen:</strong> Bieten Sie die Erzeugung von XRechnung (XML, UBL/CII) und ZUGFeRD/Factur-X (PDF/A-3 mit eingebetteter XML) an, da Kunden je nach Auftraggeber unterschiedliche Formate benötigen.</li>
+<li><strong>Validierung integrieren:</strong> Binden Sie eine Validierung ein, die den KoSIT-Validator und veraPDF nutzt, damit jede ausgehende Rechnung die Norm EN 16931 nachweislich erfüllt.</li>
+<li><strong>Aufbewahrung sicherstellen:</strong> Implementieren Sie eine achtjährige, GoBD-konforme Aufbewahrung der Original-XML-Dateien, getrennt von der Darstellungsebene.</li>
+<li><strong>Fristen kommunizieren:</strong> Informieren Sie Ihre Nutzer aktiv über die relevanten Termine – 2027 für Betriebe über 800.000 Euro Vorjahresumsatz, 2028 für alle – und unterstützen Sie bei der Vorbereitung auf die Sendepflicht.</li>
+</ol>
+</div></section>
+<section class="block"><div class="wrap" style="max-width:820px">
+<div class="card"><h2>E-Rechnungen per API erzeugen</h2><p>Ein REST-Aufruf mit Rechnungsdaten als JSON, zurück kommt eine ZUGFeRD-PDF oder XRechnung (UBL/CII), geprüft gegen KoSIT-Validator und veraPDF. Kostenloser Tarif mit 50 Rechnungen im Monat.</p><p><a class="btn primary" href="../de/e-rechnung-api.html">Zur E-Rechnungs-API</a> <a class="btn" href="../app.html?lang=de">Einzelne Rechnung kostenlos erstellen</a></p></div>
+<p class="note">Allgemeine Informationen ohne Gewähr, keine Steuer- oder Rechtsberatung. Stand: Dezember 2026.</p>
+</div></section>
+</main>
+<footer class="bottom"><div class="wrap">© Einvoicer · <a href="../de/index.html">Start</a> · <a href="index.html">E-Rechnung nach Branche</a> · <a href="../de/e-rechnungspflicht.html">E-Rechnungspflicht</a> · <a href="../germany-e-invoicing-mandate.html">Germany mandate</a> · <a href="../imprint.html">Impressum</a> · <a href="../privacy.html">Datenschutz</a></div></footer>
+</body>
+</html>
