@@ -2,9 +2,8 @@
 export const CONFIG = {
   // Working name. Check the name and domain are free (EUIPO trademark search) before launch.
   brand: 'Einvoicer',
-  // Lemon Squeezy checkout link for the Pro plan (merchant of record: it collects
-  // and remits EU VAT / worldwide sales tax for you). Leave empty until the account exists.
-  checkoutUrl: '',
+  // Mollie checkout link for the web-app Pro plan (€39/year).
+  checkoutUrl: 'https://payment-links.mollie.com/payment/3GKCGTbR8Na4r9XaCp7th',
   // Lemon Squeezy public license API. Keys are created automatically on purchase.
   licenseValidateUrl: 'https://api.lemonsqueezy.com/v1/licenses/validate',
   // Line printed on free-plan PDFs. Doubles as word-of-mouth marketing.
@@ -16,7 +15,7 @@ export const CONFIG = {
   apiBaseUrl: 'https://einvoicer-api.einvoicer.workers.dev',
   // Sales switch. false = Buy buttons open the early-access request and pricing notes say
   // "paid plans open soon". Flip with `npm run sales -- open` once the AGB and AVV are in place.
-  salesOpen: false,
+  salesOpen: true,
   // Payment links per API plan (Mollie payment links or any checkout URL). Empty = the
   // buttons open the early-access request instead.
   apiCheckout: {

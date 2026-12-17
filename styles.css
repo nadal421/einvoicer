@@ -47,6 +47,7 @@ table.deadlines th { background: #fafbfc; font-size: 13px; color: var(--muted); 
 .faq summary { font-weight: 600; cursor: pointer; }
 footer.bottom { padding: 32px 0 48px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); }
 .note { font-size: 13px; color: var(--muted); }
+.note.ok { color: var(--ok); }
 
 /* App */
 .app { display: grid; grid-template-columns: 1fr 340px; gap: 20px; padding: 24px 0 60px; align-items: start; }
