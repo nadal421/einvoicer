@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>XRechnung öffnen und lesen – kostenlos im Browser | Einvoicer</title>
-<link rel="canonical" href="https://nadal421.github.io/einvoicer/de/xrechnung-oeffnen.html">
+<link rel="canonical" href="https://einvoicers.de/de/xrechnung-oeffnen.html">
 <meta name="description" content="XRechnung (XML) oder ZUGFeRD-PDF öffnen, lesbar anzeigen, prüfen und drucken. Kostenlos, ohne Anmeldung, die Datei bleibt auf Ihrem Gerät.">
 <link rel="stylesheet" href="../styles.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wird meine Rechnung hochgeladen?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Die Datei wird ausschließlich in Ihrem Browser gelesen und nicht übertragen."}}, {"@type": "Question", "name": "Welche Formate werden unterstützt?", "acceptedAnswer": {"@type": "Answer", "text": "XRechnung in UBL- und CII-Syntax, ZUGFeRD 2.x und Factur-X (PDF mit eingebettetem XML) sowie Peppol BIS 3.0."}}, {"@type": "Question", "name": "Was, wenn das PDF keine XML-Daten enthält?", "acceptedAnswer": {"@type": "Answer", "text": "Dann ist es ein normales PDF und keine E-Rechnung. Der Viewer zeigt das an."}}]}</script>
@@ -20,8 +20,18 @@
   <p class="lead">Sie haben eine XRechnung als XML-Datei bekommen und sehen nur Code? Ziehen Sie die Datei in den Viewer: Sie sehen die Rechnung lesbar, mit automatischer Rechenprüfung, und können sie drucken.</p>
   <div class="cta"><a class="btn primary" href="../app.html?lang=de#open">XRechnung jetzt öffnen</a><a class="btn" href="index.html#preise">Preise</a></div>
 </div></section>
+
+<section class="block" id="vertrauen"><div class="wrap">
+  <h2>Vertrauen &amp; Sicherheit</h2>
+  <div class="grid3">
+    <div class="card"><h3>DSGVO-konform</h3><p>Ihre Daten werden nach der EU-Datenschutz-Grundverordnung verarbeitet. Keine Weitergabe an Dritte.</p></div>
+    <div class="card"><h3>Kein Upload</h3><p>Die Rechnung wird lokal in Ihrem Browser erstellt. Nichts wird auf einen Server hochgeladen.</p></div>
+    <div class="card"><h3>Geprüfte Qualität</h3><p>Validiert mit dem offiziellen KoSIT-Validator, veraPDF und den Peppol-Regeln.</p></div>
+  </div>
+</div></section>
+
 <section class="block"><div class="wrap" style="max-width:820px">
-  <h2>Warum sich eine XRechnung nicht einfach öffnen lässt</h2>
+<h2>Warum sich eine XRechnung nicht einfach öffnen lässt</h2>
   <p>Eine XRechnung ist eine reine XML-Datei nach der europäischen Norm EN 16931. Sie ist für Buchhaltungsprogramme gemacht, nicht für Menschen. Im Browser oder Editor sehen Sie nur verschachtelte Datenfelder. Seit dem 1. Januar 2025 müssen alle Unternehmen in Deutschland E-Rechnungen empfangen können, auch ohne Buchhaltungssoftware.</p>
   <h2>So funktioniert es</h2>
   <ol><li>Öffnen Sie den <a href="../app.html?lang=de#open">Viewer</a>.</li><li>Ziehen Sie die XML-Datei (UBL oder CII) oder ein ZUGFeRD-/Factur-X-PDF hinein.</li><li>Die Rechnung erscheint lesbar: Absender, Empfänger, Positionen, Umsatzsteuer, Bankverbindung.</li><li>Summen, Steuerbeträge und Zahlbetrag werden automatisch nachgerechnet.</li><li>Mit „Drucken / als PDF speichern" erhalten Sie eine Sichtkopie.</li></ol>
@@ -34,6 +44,16 @@
   <details><summary>Welche Formate werden unterstützt?</summary><p>XRechnung in UBL- und CII-Syntax, ZUGFeRD 2.x und Factur-X (PDF mit eingebettetem XML) sowie Peppol BIS 3.0.</p></details>
   <details><summary>Was, wenn das PDF keine XML-Daten enthält?</summary><p>Dann ist es ein normales PDF und keine E-Rechnung. Der Viewer zeigt das an.</p></details>
   <p class="note">Allgemeine Informationen ohne Gewähr, keine Steuerberatung.</p>
+</div></section>
+
+<section class="block" id="newsletter"><div class="wrap" style="max-width:640px">
+  <h2>E-Rechnung-Newsletter</h2>
+  <p>Erinnerungen an die E-Rechnungsfristen, Tipps für Steuerberater und Updates zu ZUGFeRD &amp; XRechnung.</p>
+  <form id="newsletterForm" class="inline">
+    <input type="email" name="email" placeholder="Ihre E-Mail-Adresse" required style="flex:1; min-width:220px;">
+    <button type="submit" class="btn primary">Anmelden</button>
+  </form>
+  <p class="note">Sie können sich jederzeit abmelden. <a href="../privacy.html">Datenschutz</a></p>
 </div></section>
 </main>
 <footer class="bottom"><div class="wrap">© Einvoicer · <a href="index.html">Start</a> · <a href="../app.html?lang=de">App</a> · <a href="e-rechnungspflicht.html">E-Rechnungspflicht</a> · <a href="../branchen/index.html">Nach Branche</a> · <a href="../imprint.html">Impressum</a> · <a href="../privacy.html">Datenschutz</a></div></footer>
