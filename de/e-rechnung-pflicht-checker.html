@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Rechnung-Pflicht-Checker: Sind Sie betroffen?</title>
+<link rel="canonical" href="https://einvoicers.de/de/e-rechnung-pflicht-checker.html">
+<meta name="description" content="E-Rechnung-Pflicht-Checker: 3 Fragen, ob und ab wann Sie E-Rechnungen empfangen oder versenden müssen. B2B, B2G, B2C, Umsatzgrenze 800.000 €. Sofortiges Ergebnis.">
+<link rel="alternate" hreflang="en" href="https://einvoicers.de/">
+<link rel="alternate" hreflang="de" href="https://einvoicers.de/de/e-rechnung-pflicht-checker.html">
+<link rel="alternate" hreflang="fr" href="https://einvoicers.de/fr/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://einvoicers.de/de/e-rechnung-pflicht-checker.html">
+<meta property="og:title" content="E-Rechnung-Pflicht-Checker: Sind Sie betroffen? | Einvoicer">
+<meta property="og:description" content="E-Rechnung-Pflicht-Checker: 3 Fragen, ob und ab wann Sie E-Rechnungen empfangen oder versenden müssen.">
+<meta property="og:image" content="https://einvoicers.de/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Einvoicer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="E-Rechnung-Pflicht-Checker: Sind Sie betroffen? | Einvoicer">
+<meta property="og:description" content="E-Rechnung-Pflicht-Checker: 3 Fragen, ob und ab wann Sie E-Rechnungen empfangen oder versenden müssen.">
+<meta name="twitter:image" content="https://einvoicers.de/og-default.png">
+<link rel="stylesheet" href="../styles.css">
+<style>
+#checker { max-width: 640px; margin: 0 auto; }
+.step { display: none; margin: 24px 0; padding: 24px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+.step.active { display: block; }
+.option-group { display: flex; flex-direction: column; gap: 12px; margin-top: 16px; }
+.option { display: flex; align-items: center; gap: 12px; padding: 12px 16px; border: 2px solid var(--line); border-radius: 8px; cursor: pointer; }
+.option input { margin: 0; }
+.option.selected { border-color: var(--accent); background: #f0f6ff; }
+.result { padding: 24px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); margin-top: 24px; display: none; }
+.result.show { display: block; }
+.result h3 { margin-top: 0; }
+.badge-large { display: inline-block; padding: 8px 16px; border-radius: 99px; font-weight: 700; font-size: 16px; margin-bottom: 12px; }
+.badge-none { background: #e6f4ea; color: var(--ok); }
+.badge-receive { background: #e3f2fd; color: #1a5fb4; }
+.badge-send { background: #fff4e0; color: var(--warn); }
+.btn.next { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn.next:hover { filter: brightness(1.08); }
+.btn.next:disabled { opacity: .5; cursor: not-allowed; }
+.progress { height: 4px; background: var(--line); border-radius: 2px; margin: 20px 0; overflow: hidden; }
+.progress-bar { height: 100%; background: var(--accent); width: 0%; transition: width 0.3s; }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">E<span>invoicer</span></a>
+  <nav class="main"><a href="e-rechnungspflicht-2025-2026-2027-2028.html">Zeitplan</a><a href="../app.html?lang=de">E-Rechnung erstellen</a><a class="btn primary" href="../app.html?lang=de">Jetzt starten</a></nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <h1>E-Rechnung-Pflicht-Checker</h1>
+  <p class="lead">Drei Fragen, um sofort zu wissen: Müssen Sie E-Rechnungen empfangen? Müssen Sie E-Rechnungen versenden? Und ab wann?</p>
+</div></section>
+
+<section class="block" id="vertrauen"><div class="wrap">
+  <h2>Vertrauen &amp; Sicherheit</h2>
+  <div class="grid3">
+    <div class="card"><h3>Keine Eingabe gespeichert</h3><p>Ihre Antworten werden nur lokal im Browser verarbeitet, nichts wird versendet.</p></div>
+    <div class="card"><h3>DSGVO-konform</h3><p>Keine personenbezogenen Daten werden erfasst oder gespeichert.</p></div>
+    <div class="card"><h3>Kein Upload</h3><p>Der Checker läuft vollständig in Ihrem Browser.</p></div>
+  </div>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+  <div id="checker">
+    <!-- Schritt 1 -->
+    <div class="step active" id="step1">
+      <h2>Schritt 1 von 3</h2>
+      <p>An wen stellen Sie Rechnungen aus?</p>
+      <div class="option-group">
+        <label class="option"><input type="radio" name="q1" value="b2b"> <strong>B2B</strong> — An andere Unternehmen</label>
+        <label class="option"><input type="radio" name="q1" value="b2g"> <strong>B2G</strong> — An Behörden / öffentliche Verwaltung</label>
+        <label class="option"><input type="radio" name="q1" value="b2c"> <strong>B2C</strong> — An Privatpersonen</label>
+      </div>
+      <button class="btn next" id="btn1" disabled>Weiter</button>
+    </div>
+
+    <!-- Schritt 2 -->
+    <div class="step" id="step2">
+      <h2>Schritt 2 von 3</h2>
+      <p>Wie hoch war Ihr Vorjahresumsatz?</p>
+      <div class="option-group">
+        <label class="option"><input type="radio" name="q2" value="over"> <strong>Über 800.000 €</strong></label>
+        <label class="option"><input type="radio" name="q2" value="under"> <strong>Bis 800.000 €</strong></label>
+        <label class="option"><input type="radio" name="q2" value="kleinunternehmer"> <strong>Kleinunternehmer (§ 19 UStG)</strong></label>
+      </div>
+      <button class="btn next" id="btn2" disabled>Weiter</button>
+    </div>
+
+    <!-- Schritt 3 -->
+    <div class="step" id="step3">
+      <h2>Schritt 3 von 3</h2>
+      <p>Was möchten Sie wissen?</p>
+      <div class="option-group">
+        <label class="option"><input type="radio" name="q3" value="receive"> <strong>Empfang</strong> — Dürfen/müssen E-Rechnungen empfangen?</label>
+        <label class="option"><input type="radio" name="q3" value="send"> <strong>Versand</strong> — Dürfen/müssen E-Rechnungen versendet?</label>
+        <label class="option"><input type="radio" name="q3" value="both"> <strong>Beides</strong> — Empfang und Versand</label>
+      </div>
+      <button class="btn next" id="btn3" disabled>Ergebnis anzeigen</button>
+    </div>
+  </div>
+
+  <div class="result show" id="result">
+    <h2 id="resultTitle">Ihr Ergebnis</h2>
+    <div id="resultContent"></div>
+    <div class="cta" style="margin-top:20px">
+      <a class="btn primary" href="../app.html?lang=de">E-Rechnung erstellen</a>
+      <a class="btn" href="e-rechnungspflicht-2025-2026-2027-2028.html">Detaillierter Zeitplan</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="block" id="newsletter"><div class="wrap" style="max-width:640px">
+  <h2>E-Rechnung-Newsletter</h2>
+  <p>Erinnerungen an die E-Rechnungsfristen und Updates zu ZUGFeRD &amp; XRechnung.</p>
+  <form id="newsletterForm" class="inline">
+    <input type="email" name="email" placeholder="Ihre E-Mail-Adresse" required style="flex:1; min-width:220px;">
+    <button type="submit" class="btn primary">Anmelden</button>
+  </form>
+  <p class="note">Sie können sich jederzeit abmelden. <a href="../privacy.html">Datenschutz</a></p>
+</div></section>
+
+</main>
+<footer class="bottom"><div class="wrap">© Einvoicer · <a href="index.html">Start</a> · <a href="e-rechnungspflicht-2025-2026-2027-2028.html">E-Rechnungspflicht Zeitplan</a> · <a href="../app.html?lang=de">E-Rechnung erstellen</a> · <a href="../imprint.html">Impressum</a> · <a href="../privacy.html">Datenschutz</a></div></footer>
+<script>
+const steps = document.querySelectorAll('.step');
+const result = document.getElementById('result');
+const resultContent = document.getElementById('resultContent');
+const resultTitle = document.getElementById('resultTitle');
+const progressBar = document.getElementById('progressBar');
+let answers = {};
+
+function updateProgress() {
+  const active = document.querySelector('.step.active');
+  const idx = Array.from(steps).indexOf(active);
+  progressBar.style.width = ((idx + 1) / steps.length * 100) + '%';
+}
+
+function enableNext(btnId) {
+  document.getElementById(btnId).disabled = false;
+}
+
+document.querySelectorAll('.option').forEach(opt => {
+  opt.addEventListener('click', function() {
+    const group = this.parentElement;
+    const input = this.querySelector('input');
+    group.querySelectorAll('.option').forEach(o => o.classList.remove('selected'));
+    this.classList.add('selected');
+    input.checked = true;
+    const btn = document.getElementById('btn' + Array.from(steps).findIndex(s => s.contains(this)));
+    if (btn) btn.disabled = false;
+  });
+});
+
+function goNext(currentStepId, nextStepId, answerKey) {
+  const current = document.getElementById(currentStepId);
+  const selected = current.querySelector('.option.selected');
+  if (!selected) return;
+  const input = selected.querySelector('input');
+  answers[answerKey] = input.value;
+  current.classList.remove('active');
+  document.getElementById(nextStepId).classList.add('active');
+  updateProgress();
+}
+
+document.getElementById('btn1').addEventListener('click', () => goNext('step1', 'step2', 'q1'));
+document.getElementById('btn2').addEventListener('click', () => goNext('step2', 'step3', 'q2'));
+document.getElementById('btn3').addEventListener('click', () => {
+  answers['q3'] = document.getElementById('step3').querySelector('.option.selected').querySelector('input').value;
+  document.getElementById('checker').style.display = 'none';
+  result.classList.add('show');
+  updateProgress();
+  showResult();
+});
+
+function showResult() {
+  const q1 = answers.q1;
+  const q2 = answers.q2;
+  const q3 = answers.q3;
+
+  let mustReceive = false;
+  let mustSend = false;
+  let sendFrom = '';
+  let note = '';
+
+  // Empfangspflicht seit 2025 für alle
+  mustReceive = true;
+
+  // Ausstellungspflicht
+  if (q1 === 'b2c') {
+    mustSend = false;
+    note = 'Rechnungen an Privatpersonen (B2C) sind von der E-Rechnungspflicht ausgenommen. Sie können weiterhin normale PDF-Rechnungen verwenden.';
+  } else if (q1 === 'b2g') {
+    mustSend = true;
+    sendFrom = 'sofort';
+    note = 'Rechnungen an Behörden (B2G) müssen als XRechnung mit Leitweg-ID gesendet werden – das ist bereits heute Pflicht.';
+  } else if (q1 === 'b2b') {
+    if (q2 === 'kleinunternehmer') {
+      mustSend = false;
+      note = 'Als Kleinunternehmer (§ 19 UStG) sind Sie von der Ausstellungspflicht ausgenommen. Sie können freiwillig E-Rechnungen erstellen.';
+    } else if (q2 === 'over') {
+      mustSend = true;
+      sendFrom = '1. Januar 2027';
+      note = 'Mit mehr als 800.000 € Vorjahresumsatz müssen Sie E-Rechnungen im B2B ab 1. Januar 2027 versenden.';
+    } else if (q2 === 'under') {
+      mustSend = true;
+      sendFrom = '1. Januar 2028';
+      note = 'Mit bis zu 800.000 € Vorjahresumsatz müssen Sie E-Rechnungen im B2B ab 1. Januar 2028 versenden.';
+    }
+  }
+
+  let badgeClass = 'badge-none';
+  let badgeText = 'Keine Ausstellungspflicht';
+  if (mustSend && mustReceive) {
+    badgeClass = 'badge-send';
+    badgeText = 'Empfang + Versand Pflicht';
+  } else if (mustSend) {
+    badgeClass = 'badge-send';
+    badgeText = 'Versandpflicht ab ' + sendFrom;
+  } else if (mustReceive) {
+    badgeClass = 'badge-receive';
+    badgeText = 'Empfangspflicht (seit 2025)';
+  }
+
+  resultTitle.textContent = badgeText;
+  let html = `<span class="badge-large ${badgeClass}">${badgeText}</span>`;
+  html += `<p><strong>Empfang:</strong> ${mustReceive ? 'Ja, seit 1. Januar 2025 müssen Sie E-Rechnungen empfangen können.' : 'Nein.'}</p>`;
+  if (mustSend) {
+    html += `<p><strong>Versand:</strong> Ja, ab ${sendFrom}.</p>`;
+  } else {
+    html += `<p><strong>Versand:</strong> Nicht verpflichtend.</p>`;
+  }
+  html += `<p>${note}</p>`;
+  resultContent.innerHTML = html;
+}
+
+updateProgress();
+</script>
+<script type="module" src="../js/landing.js"></script>
+</body>
+</html>

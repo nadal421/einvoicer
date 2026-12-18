@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leitweg-ID erklärt – Prüfung, Format &amp; XRechnung für Behörden</title>
+<link rel="canonical" href="https://einvoicers.de/de/leitweg-id-erklaerung.html">
+<meta name="description" content="Was ist eine Leitweg-ID? Format, Prüfung und Validierung der Leitweg-ID für XRechnungen an deutsche Behörden. Leitweg-ID-Nummernstruktur und häufige Fehler.">
+<link rel="alternate" hreflang="en" href="https://einvoicers.de/">
+<link rel="alternate" hreflang="de" href="https://einvoicers.de/de/leitweg-id-erklaerung.html">
+<link rel="alternate" hreflang="fr" href="https://einvoicers.de/fr/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://einvoicers.de/de/leitweg-id-erklaerung.html">
+<meta property="og:title" content="Leitweg-ID erklärt – Prüfung, Format &amp; XRechnung für Behörden | Einvoicer">
+<meta property="og:description" content="Was ist eine Leitweg-ID? Format, Prüfung und Validierung der Leitweg-ID für XRechnungen an deutsche Behörden.">
+<meta property="og:image" content="https://einvoicers.de/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Einvoicer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Leitweg-ID erklärt – Prüfung, Format &amp; XRechnung für Behörden | Einvoicer">
+<meta name="twitter:description" content="Was ist eine Leitweg-ID? Format, Prüfung und Validierung der Leitweg-ID für XRechnungen an deutsche Behörden.">
+<meta name="twitter:image" content="https://einvoicers.de/og-default.png">
+<link rel="stylesheet" href="../styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Was ist eine Leitweg-ID?","acceptedAnswer":{"@type":"Answer","text":"Die Leitweg-ID ist eine eindeutige Kennzeichnung, die Rechnungen an öffentliche Behörden in Deutschland zuordnet. Sie sorgt dafür, dass die Rechnung an die richtige Stelle innerhalb der Verwaltung geleitet wird."}},{"@type":"Question","name":"Wie ist die Leitweg-ID aufgebaut?","acceptedAnswer":{"@type":"Answer","text":"Die Leitweg-ID besteht aus bis zu 20 alphanumerischen Zeichen und folgt einem spezifischen Schema der jeweiligen Behörde (z. B. Bund, Land, Kommune)."}},{"@type":"Question","name":"Ist die Leitweg-ID für alle XRechnungen Pflicht?","acceptedAnswer":{"@type":"Answer","text":"Nein. Die Leitweg-ID ist nur für Rechnungen an öffentliche Behörden (B2G) erforderlich. Für reine B2B-Rechnungen wird sie nicht benötigt."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://einvoicers.de/"},{"@type":"ListItem","position":2,"name":"Leitweg-ID","item":"https://einvoicers.de/de/leitweg-id-erklaerung.html"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">E<span>invoicer</span></a>
+  <nav class="main"><a href="xrechnung-oeffnen.html">XRechnung öffnen</a><a href="zugferd-erstellen.html">ZUGFeRD erstellen</a><a href="e-rechnung-api.html">API</a><a class="btn primary" href="../app.html?lang=de">Kostenlos starten</a></nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <h1>Leitweg-ID erklärt</h1>
+  <p class="lead">Die Leitweg-ID leitet XRechnungen an die richtige Stelle innerhalb öffentlicher Behörden. Alles zum Format, zur Prüfung und zur Validierung für B2G-Rechnungen.</p>
+  <div class="cta"><a class="btn primary" href="../app.html?lang=de">XRechnung mit Leitweg-ID erstellen</a><a class="btn" href="xrechnung-oeffnen.html">XRechnung öffnen &amp; prüfen</a></div>
+</div></section>
+
+<section class="block" id="vertrauen"><div class="wrap">
+  <h2>Vertrauen &amp; Sicherheit</h2>
+  <div class="grid3">
+    <div class="card"><h3>DSGVO-konform</h3><p>Ihre Daten werden nach der EU-Datenschutz-Grundverordnung verarbeitet. Keine Weitergabe an Dritte.</p></div>
+    <div class="card"><h3>Kein Upload</h3><p>Die Rechnung wird lokal in Ihrem Browser erstellt. Nichts wird auf einen Server hochgeladen.</p></div>
+    <div class="card"><h3>Gepr&uuml;fte Qualit&auml;t</h3><p>Validiert mit dem offiziellen KoSIT-Validator, veraPDF und den Peppol-Regeln.</p></div>
+  </div>
+</div></section>
+
+<section class="block"><div class="wrap" style="max-width:900px">
+<h2>Was ist die Leitweg-ID?</h2>
+<p>Die Leitweg-ID (Leitweg-Identifikation) ist eine eindeutige Kennzeichnung für Rechnungen an öffentliche Behörden in Deutschland. Sie stellt sicher, dass eine eingegangene Rechnung innerhalb der Behörde an die richtige Stelle weitergeleitet wird – also an das zuständige Sachgebiet oder das richtige Kostenstellenkonto.</p>
+<p>Ohne korrekte Leitweg-ID kann eine XRechnung an eine Behörde nicht verarbeitet werden und wird zurückgewiesen.</p>
+</div></section>
+
+<section class="block"><div class="wrap" style="max-width:900px">
+<h2>Wann ist die Leitweg-ID Pflicht?</h2>
+<div class="grid3">
+  <div class="card">
+    <h3>B2G (Unternehmen → Behörde)</h3>
+    <p>Pflicht. Bund, Länder und Kommunen verlangen eine Leitweg-ID auf jeder XRechnung.</p>
+  </div>
+  <div class="card featured">
+    <h3>B2B (Unternehmen → Unternehmen)</h3>
+    <p>Nicht erforderlich. Gewöhnliche Geschäftspartner benötigen keine Leitweg-ID.</p>
+  </div>
+  <div class="card">
+    <h3>B2C (Unternehmen → Privatperson)</h3>
+    <p>Nicht erforderlich. Rechnungen an Verbraucher folgen anderen Regeln.</p>
+  </div>
+</div>
+</div></section>
+
+<section class="block"><div class="wrap" style="max-width:900px">
+<h2>Aufbau und Format der Leitweg-ID</h2>
+<p>Die Leitweg-ID besteht aus bis zu 20 alphanumerischen Zeichen. Die genaue Struktur legen die jeweiligen Behörden selbst fest (z. B. different für Bundesbehörden, Landesbehörden und Kommunen).</p>
+<table>
+<thead><tr><th>Teil</th><th>Bedeutung</th><th>Beispiel</th></tr></thead>
+<tbody>
+<tr><td>Behördenkennung</td><td>Identifiziert die Behörde (z. B. Bundesministerium)</td><td>abc123</td></tr>
+<tr><td>Sachgebiet / Kostenstelle</td><td>Identifiziert die interne Stelle</td><td>dept456</td></tr>
+<tr><td>Prüfziffer / Zusatz</td><td>Optional, zur internen Validierung</td><td>7</td></tr>
+</tbody>
+</table>
+<p class="note">Fragen Sie Ihre zuständige Behörde nach der korrekten Leitweg-ID, bevor Sie die erste XRechnung senden.</p>
+</div></section>
+
+<section class="block"><div class="wrap" style="max-width:900px">
+<h2>Leitweg-ID in XRechnung validieren</h2>
+<p>In einer XRechnung wird die Leitweg-ID im entsprechenden XML-Feld übermittelt. Die Validierung erfolgt durch den KoSIT-Validator, der prüft, ob das Format den Anforderungen der jeweiligen Behörde entspricht.</p>
+<div class="card">
+  <h3>Häufige Fehler vermeiden</h3>
+  <ul>
+    <li><strong>Tippfehler:</strong> Eine vertauschte Ziffer führt zur Ablehnung der Rechnung.</li>
+    <li><strong>Fehlende Leitweg-ID:</strong> Ohne ID wird die Rechnung von der Behörde nicht angenommen.</li>
+    <li><strong>Falsches Format:</strong> Die ID muss exakt dem Schema der Behörde entsprechen.</li>
+  </ul>
+</div>
+</div></section>
+
+<section class="block faq"><div class="wrap" style="max-width:820px">
+  <h2>Häufige Fragen</h2>
+  <details><summary>Woher bekomme ich die Leitweg-ID?</summary><p>Die Leitweg-ID wird Ihnen von der Behörde mitgeteilt, an die Sie die Rechnung senden. Sie steht meist im Auftragsschreiben oder auf der Website der Behörde im Bereich E-Rechnung.</p></details>
+  <details><summary>Muss ich die Leitweg-ID auch bei ZUGFeRD angeben?</summary><p>Die Leitweg-ID ist primär ein XRechnung-Feld. Bei ZUGFeRD an Behörden kann sie in den entsprechenden Datenfeldern übergeben werden, wenn die Behörde dies verlangt.</p></details>
+  <details><summary>Kann ich eine XRechnung ohne Leitweg-ID an eine Behörde senden?</summary><p>Nein. Behörden lehnen XRechnungen ohne korrekte Leitweg-ID ab. Die Rechnung wird nicht verarbeitet.</p></details>
+  <p class="note">Allgemeine Informationen ohne Gewähr, keine Steuerberatung.</p>
+</div></section>
+
+<section class="block" id="newsletter"><div class="wrap" style="max-width:640px">
+  <h2>E-Rechnung-Newsletter</h2>
+  <p>Erinnerungen an die E-Rechnungsfristen, Tipps für Steuerberater und Updates zu ZUGFeRD &amp; XRechnung.</p>
+  <form id="newsletterForm" class="inline">
+    <input type="email" name="email" placeholder="Ihre E-Mail-Adresse" required style="flex:1; min-width:220px;">
+    <button type="submit" class="btn primary">Anmelden</button>
+  </form>
+  <p class="note">Sie können sich jederzeit abmelden. <a href="../privacy.html">Datenschutz</a></p>
+</div></section>
+
+</main>
+<footer class="bottom"><div class="wrap">© Einvoicer · <a href="index.html">Start</a> · <a href="xrechnung-oeffnen.html">XRechnung öffnen</a> · <a href="zugferd-erstellen.html">ZUGFeRD erstellen</a> · <a href="zugferd-vs-xrechnung.html">ZUGFeRD vs XRechnung</a> · <a href="e-rechnungspflicht-2025-2026-2027-2028.html">E-Rechnungspflicht Zeitplan</a> · <a href="en-16931-einfach-erklaert.html">EN 16931 erklärt</a> · <a href="../branchen/steuerberater-mandanten.html">Für Steuerberater</a> · <a href="../imprint.html">Impressum</a> · <a href="../privacy.html">Datenschutz</a></div></footer>
+<script type="module" src="../js/landing.js"></script>
+</body>
+</html>

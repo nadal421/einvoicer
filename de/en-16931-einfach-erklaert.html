@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EN 16931 einfach erklärt – E-Rechnungsstandard für Deutschland</title>
+<link rel="canonical" href="https://einvoicers.de/de/en-16931-einfach-erklaert.html">
+<meta name="description" content="EN 16931 einfach erklärt: Der europäische Standard für E-Rechnungen. Was bedeutet die Norm für ZUGFeRD, XRechnung und Factur-X? Einfache Anleitung für Entwickler, Steuerberater und KMU.">
+<link rel="alternate" hreflang="en" href="https://einvoicers.de/">
+<link rel="alternate" hreflang="de" href="https://einvoicers.de/de/en-16931-einfach-erklaert.html">
+<link rel="alternate" hreflang="fr" href="https://einvoicers.de/fr/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://einvoicers.de/de/en-16931-einfach-erklaert.html">
+<meta property="og:title" content="EN 16931 einfach erklärt – E-Rechnungsstandard für Deutschland | Einvoicer">
+<meta property="og:description" content="EN 16931 einfach erklärt: Der europäische Standard für E-Rechnungen. Was bedeutet die Norm für ZUGFeRD, XRechnung und Factur-X?">
+<meta property="og:image" content="https://einvoicers.de/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Einvoicer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EN 16931 einfach erklärt – E-Rechnungsstandard für Deutschland | Einvoicer">
+<meta name="twitter:description" content="EN 16931 einfach erklärt: Der europäische Standard für E-Rechnungen. Was bedeutet die Norm für ZUGFeRD, XRechnung und Factur-X?">
+<meta name="twitter:image" content="https://einvoicers.de/og-default.png">
+<link rel="stylesheet" href="../styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Was ist EN 16931?","acceptedAnswer":{"@type":"Answer","text":"EN 16931 ist die europäische Norm für die semantische Datenmodellierung von E-Rechnungen. Sie definiert, welche Datenfelder eine E-Rechnung enthalten muss, damit sie als rechtlich gültige E-Rechnung anerkannt wird."}},{"@type":"Question","name":"Welche Formate basieren auf EN 16931?","acceptedAnswer":{"@type":"Answer","text":"Auf EN 16931 basieren unter anderem XRechnung (XML), ZUGFeRD (PDF/A-3 mit eingebettetem XML) und Factur-X (PDF/A-3 mit XML)."}},{"@type":"Question","name":"Ist EN 16931 in Deutschland Pflicht?","acceptedAnswer":{"@type":"Answer","text":"Ja. Für E-Rechnungen im B2B-Bereich in Deutschland ist die Norm EN 16931 die maßgebliche Grundlage gemäß E-Rechnungsverordnung und Wachstumschancengesetz."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://einvoicers.de/"},{"@type":"ListItem","position":2,"name":"EN 16931","item":"https://einvoicers.de/de/en-16931-einfach-erklaert.html"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">E<span>invoicer</span></a>
+  <nav class="main"><a href="xrechnung-oeffnen.html">XRechnung öffnen</a><a href="zugferd-erstellen.html">ZUGFeRD erstellen</a><a href="e-rechnung-api.html">API</a><a class="btn primary" href="../app.html?lang=de">Kostenlos starten</a></nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <h1>EN 16931 einfach erklärt</h1>
+  <p class="lead">EN 16931 ist der europäische Standard für E-Rechnungen. Er legt fest, welche Daten eine E-Rechnung enthalten muss, damit sie rechtlich gültig ist. Einfache Anleitung für Entwickler, Steuerberater und KMU.</p>
+  <div class="cta"><a class="btn primary" href="../app.html?lang=de">EN 16931-konforme Rechnung erstellen</a><a class="btn" href="zugferd-vs-xrechnung.html">ZUGFeRD vs XRechnung</a></div>
+</div></section>
+
+<section class="block" id="vertrauen"><div class="wrap">
+  <h2>Vertrauen &amp; Sicherheit</h2>
+  <div class="grid3">
+    <div class="card"><h3>DSGVO-konform</h3><p>Ihre Daten werden nach der EU-Datenschutz-Grundverordnung verarbeitet. Keine Weitergabe an Dritte.</p></div>
+    <div class="card"><h3>Kein Upload</h3><p>Die Rechnung wird lokal in Ihrem Browser erstellt. Nichts wird auf einen Server hochgeladen.</p></div>
+    <div class="card"><h3>Gepr&uuml;fte Qualit&auml;t</h3><p>Validiert mit dem offiziellen KoSIT-Validator, veraPDF und den Peppol-Regeln.</p></div>
+  </div>
+</div></section>
+
+<section class="block"><div class="wrap" style="max-width:900px">
+<h2>Was ist EN 16931?</h2>
+<p>EN 16931 ist eine europäische Norm, die ein gemeinsames Datenmodell für elektronische Rechnungen definiert. Sie gibt vor, welche Felder eine E-Rechnung enthalten muss (z. B. Rechnungsnummer, Datum, Leistungsdatum, Steuern, Gesamtbetrag), damit sie maschinenlesbar und rechtssicher ist.</p>
+<p>Das Ziel von EN 16931 ist die Interoperabilität: Eine E-Rechnung, die nach EN 16931 erstellt wurde, kann von jedem konformen System in der EU verarbeitet werden – unabhängig vom konkreten Dateiformat.</p>
+</div></section>
+
+<section class="block"><div class="wrap" style="max-width:900px">
+<h2>Die Logik hinter EN 16931</h2>
+<table>
+<thead><tr><th>Bereich</th><th>Beispiel-Felder</th><th>Pflicht?</th></tr></thead>
+<tbody>
+<tr><td>Rechnungsaussteller</td><td>Name, Adresse, USt-IdNr., Steuernummer</td><td>Pflicht</td></tr>
+<tr><td>Rechnungsempfänger</td><td>Name, Adresse, USt-IdNr.</td><td>Pflicht</td></tr>
+<tr><td>Rechnungsdaten</td><td>Rechnungsnummer, Rechnungsdatum, Leistungsdatum</td><td>Pflicht</td></tr>
+<tr><td>Rechnungspositionen</td><td>Beschreibung, Menge, Einzelpreis, Steuersatz, Nettobetrag</td><td>Pflicht</td></tr>
+<tr><td>Zahlungsdaten</td><td>Gesamtbetrag, IBAN, BIC, Verwendungszweck</td><td>Pflicht</td></tr>
+<tr><td>Steuerangaben</td><td>Steuersatz, Steuerbetrag, Steuerbefreiungshinweis</td><td>Pflicht</td></tr>
+<tr><td>Leitweg-ID</td><td>Identifikation für Rechnungen an Behörden</td><td>Optional (bei B2G Pflicht)</td></tr>
+</tbody>
+</table>
+</div></section>
+
+<section class="block"><div class="wrap" style="max-width:900px">
+<h2>Welche Formate basieren auf EN 16931?</h2>
+<div class="grid3">
+  <div class="card">
+    <h3>XRechnung</h3>
+    <p>Reines XML-Format, basiert auf UBL oder CII Syntax. Der offizielle Standard für Rechnungen an deutsche Behörden (B2G) und im B2B-Bereich.</p>
+    <ul><li>Dateiendung: .xml</li><li>Rein maschinenlesbar</li><li>XRechnung 3.0</li></ul>
+  </div>
+  <div class="card featured">
+    <h3>ZUGFeRD</h3>
+    <p>Hybrid-Format: Ein normales PDF/A-3 mit eingebetteten XML-Rechnungsdaten. Lesbar für Menschen und Maschinen.</p>
+    <ul><li>Dateiendung: .pdf</li><li>Mensch- und maschinenlesbar</li><li>ZUGFeRD 2.x</li></ul>
+  </div>
+  <div class="card">
+    <h3>Factur-X</h3>
+    <p>Das französische Pendant zu ZUGFeRD. Ebenfalls PDF/A-3 mit eingebettetem XML, technisch kompatibel mit ZUGFeRD.</p>
+    <ul><li>Dateiendung: .pdf</li><li>Frankreich &amp; international</li><li>Factur-X 1.0</li></ul>
+  </div>
+</div>
+</div></section>
+
+<section class="block"><div class="wrap" style="max-width:900px">
+<h2>Was bedeutet EN 16931 für Ihr Unternehmen?</h2>
+<ul>
+<li><strong>Rechtssicherheit:</strong> Nur Rechnungen im EN 16931-Format gelten als E-Rechnung im Sinne des § 14 UStG.</li>
+<li><strong>Maschinenlesbarkeit:</strong> Ihre Geschäftspartner können die Rechnung automatisch in ihre Buchhaltung importieren.</li>
+<li><strong>Keine Medienbrüche:</strong> Keine manuelle Nacherfassung von Rechnungsdaten nötig.</li>
+<li><strong>EU-weit anerkannt:</strong> EN 16931 ist in allen EU-Mitgliedstaaten als Basis für E-Rechnung anerkannt.</li>
+</ul>
+</div></section>
+
+<section class="block faq"><div class="wrap" style="max-width:820px">
+  <h2>Häufige Fragen</h2>
+  <details><summary>Muss ich EN 16931 kennen, um E-Rechnungen zu erstellen?</summary><p>Nein. Mit Einvoicer erstellen Sie EN 16931-konforme E-Rechnungen im Browser, ohne die Norm im Detail zu kennen. Die Software übernimmt die technische Umsetzung.</p></details>
+  <details><summary>Gilt EN 16931 auch für Rechnungen an Privatpersonen?</summary><p>Nein. Die E-Rechnungspflicht nach EN 16931 gilt im B2B-Bereich (Unternehmen an Unternehmen) und B2G (an Behörden), nicht im B2C (an Privatpersonen).</p></details>
+  <details><summary>Was ist der Unterschied zwischen EN 16931 und ZUGFeRD?</summary><p>EN 16931 ist die europäische Norm, die das Datenmodell definiert. ZUGFeRD ist ein konkretes Dateiformat, das auf EN 16931 basiert.</p></details>
+  <p class="note">Allgemeine Informationen ohne Gewähr, keine Steuerberatung.</p>
+</div></section>
+
+<section class="block" id="newsletter"><div class="wrap" style="max-width:640px">
+  <h2>E-Rechnung-Newsletter</h2>
+  <p>Erinnerungen an die E-Rechnungsfristen, Tipps für Steuerberater und Updates zu ZUGFeRD &amp; XRechnung.</p>
+  <form id="newsletterForm" class="inline">
+    <input type="email" name="email" placeholder="Ihre E-Mail-Adresse" required style="flex:1; min-width:220px;">
+    <button type="submit" class="btn primary">Anmelden</button>
+  </form>
+  <p class="note">Sie können sich jederzeit abmelden. <a href="../privacy.html">Datenschutz</a></p>
+</div></section>
+
+</main>
+<footer class="bottom"><div class="wrap">© Einvoicer · <a href="index.html">Start</a> · <a href="zugferd-vs-xrechnung.html">ZUGFeRD vs XRechnung</a> · <a href="xrechnung-oeffnen.html">XRechnung öffnen</a> · <a href="zugferd-erstellen.html">ZUGFeRD erstellen</a> · <a href="e-rechnungspflicht-2025-2026-2027-2028.html">E-Rechnungspflicht Zeitplan</a> · <a href="leitweg-id-erklaerung.html">Leitweg-ID erklärt</a> · <a href="../branchen/index.html">Nach Branche</a> · <a href="../imprint.html">Impressum</a> · <a href="../privacy.html">Datenschutz</a></div></footer>
+<script type="module" src="../js/landing.js"></script>
+</body>
+</html>
