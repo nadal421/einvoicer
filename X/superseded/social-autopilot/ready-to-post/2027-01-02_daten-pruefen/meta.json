@@ -1,0 +1,15 @@
+{
+  "date": "2027-01-02",
+  "topic": "daten-pruefen",
+  "facts_used": [
+    "KiteLedger extracts seller, buyer, items, amounts, tax, bank details; user reviews and corrects",
+    "Technical validation against XSD and Schematron plus sum reconciliation before download",
+    "Validation result shown as audit report"
+  ],
+  "status": "ready",
+  "assets": {
+    "instagram": "instagram.png",
+    "linkedin": "linkedin.png",
+    "tiktok": "tiktok.mp4"
+  }
+}

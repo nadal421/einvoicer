@@ -1,0 +1,52 @@
+Collision Check Log — Wave 10
+=============================
+Generated: 2026-12-19
+Scope: qwen-jobs/growth-wave-10/ only
+Rule: Never edit, overwrite, rename, or delete files in qwen-jobs/ through qwen-jobs/growth-wave-9/.
+
+## Interference check: Waves 1–9
+
+| Wave | Directory | Status | Action taken |
+|------|-----------|--------|--------------|
+| 1 | qwen-jobs/growth-wave-1 | untouched | none |
+| 2 | qwen-jobs/growth-wave-2 | untouched | none |
+| 3 | qwen-jobs/growth-wave-3 | untouched | none |
+| 4 | qwen-jobs/growth-wave-4 | untouched | none |
+| 5 | qwen-jobs/growth-wave-5 | untouched | none |
+| 6 | qwen-jobs/growth-wave-6 | untouched | none |
+| 7 | qwen-jobs/growth-wave-7 | untouched | none |
+| 8 | qwen-jobs/growth-wave-8 | untouched | none |
+| 9 | qwen-jobs/growth-wave-9 | untouched | none |
+
+Result: Zero files modified in Waves 1–9. All timestamps preserved.
+
+## New files created (Wave 10 only)
+
+1. qwen-jobs/growth-wave-10/staging-patch-bundle-v2.json
+2. qwen-jobs/growth-wave-10/qa-reverification-v2.md
+3. qwen-jobs/growth-wave-10/handoff-to-claude.md
+4. qwen-jobs/growth-wave-10/collision-check.log
+
+## Duplicate-target check (within Wave 10 bundle)
+
+All (file, line) targets across meta_tag_patches + claim_replacements:
+
+index.html:15, index.html:16,
+about.html:22,
+pricing.html:18, pricing.html:19,
+features.html:30, features.html:31, features.html:44,
+datev.html:12,
+kontakt.html:8,
+seo-landing-pages.md:20, seo-landing-pages.md:33
+
+Result: 0 duplicates. Prior collision on seo-landing-pages.md:20 (TC-01 + MD-01) resolved by single merged entry.
+
+## Forbidden-term scan (within Wave 10 replacement values)
+
+Terms checked: rechtssicher, UWG-konform, konforme Validierung, konform, Garantie, GoBD-konform, Kundenzahlen, Gründungsjahr, Kundenanzahl, zertifiziert, zertifizierung
+
+Result: 0 matches in any replacement value.
+
+## Conclusion
+
+No interference with Waves 1–9. Wave 10 bundle is internally consistent with zero duplicate targets and zero forbidden terms. DEPLOY_STATUS: HOLD.

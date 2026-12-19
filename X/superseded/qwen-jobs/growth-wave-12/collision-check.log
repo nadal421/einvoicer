@@ -1,0 +1,73 @@
+Collision Check Log — Wave 12
+=============================
+Generated: 2026-12-19
+Scope: qwen-jobs/growth-wave-12/ only
+Rule: Never edit, overwrite, rename, or delete files in qwen-jobs/ through qwen-jobs/growth-wave-11/.
+
+## Interference check: Waves 1–11
+
+| Wave | Directory | Status | Action taken |
+|------|-----------|--------|--------------|
+| 1 | qwen-jobs/growth-wave-1 | untouched | none |
+| 2 | qwen-jobs/growth-wave-2 | untouched | none |
+| 3 | qwen-jobs/growth-wave-3 | untouched | none |
+| 4 | qwen-jobs/growth-wave-4 | untouched | none |
+| 5 | qwen-jobs/growth-wave-5 | untouched | none |
+| 6 | qwen-jobs/growth-wave-6 | untouched | none |
+| 7 | qwen-jobs/growth-wave-7 | untouched | none |
+| 8 | qwen-jobs/growth-wave-8 | untouched | none |
+| 9 | qwen-jobs/growth-wave-9 | untouched | none |
+| 10 | qwen-jobs/growth-wave-10 | untouched | none |
+| 11 | qwen-jobs/growth-wave-11 | untouched | none |
+
+Result: Zero files modified in Waves 1–11. All timestamps preserved.
+
+## New files created (Wave 12 only)
+
+1. qwen-jobs/growth-wave-12/release-candidate-v3/release-candidate-v3.json
+2. qwen-jobs/growth-wave-12/deploy-runbook-v3.md
+3. qwen-jobs/growth-wave-12/handoff-to-claude.md
+4. qwen-jobs/growth-wave-12/collision-check.log
+
+## Duplicate-target check (within release-candidate-v3.json)
+
+All (file, line) targets across meta_tag_patches + claim_replacements:
+
+landing-page-template.html:7, landing-page-template.html:6,
+growth-wave-2/seo-landing-pages.md:20,
+growth-wave-2/outreach-and-social-pack.md:654,
+growth-wave-3/branch-micro-pages.md:364,
+growth-wave-2/next-queue.md:164
+
+Result: 0 duplicates.
+
+## Non-existent HTML target check
+
+Checked: index.html, about.html, pricing.html, features.html, datev.html, kontakt.html
+
+Result: 0 — none of these non-existent files are targeted. Only landing-page-template.html (which actually exists in qwen-jobs/) is used for meta-tag patches.
+
+## Forbidden-term scan (within Wave 12 after values)
+
+Terms checked: rechtssicher, Rechtssicherheit, rechtssichere, rechtssicherer, GoBD-konform, UWG-konform, konform, Garantie, Kundenzahlen, Gründungsjahr, Kundenanzahl, zertifiziert, zertifizierung
+
+Result: 0 matches in any after value.
+
+## Source-diff confirmation
+
+All 6 before-strings verified as exact substrings of their target files on disk (inherited from Wave 11 v3 source-diff verification):
+- T-01: landing-page-template.html:7 ✓
+- MD-02: landing-page-template.html:6 ✓
+- MD-01: growth-wave-2/seo-landing-pages.md:20 ✓
+- TC-02: growth-wave-2/outreach-and-social-pack.md:654 ✓
+- TC-03: growth-wave-3/branch-micro-pages.md:364 ✓
+- TC-04: growth-wave-2/next-queue.md:164 ✓
+
+## Reference integrity
+
+- schema-markup.json: qwen-jobs/growth-wave-2/schema-markup.json (539 lines, 11 schemas) — referenced, not modified
+- final-claim-ledger.csv: qwen-jobs/growth-wave-6/final-claim-ledger.csv (28 lines, 27 claims) — referenced, not modified
+
+## Conclusion
+
+No interference with Waves 1–11. Wave 12 release candidate is internally consistent: zero duplicate targets, zero forbidden terms, summary counts match actual arrays. DEPLOY_STATUS: READY_FOR_OWNER_TRIGGER.

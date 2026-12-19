@@ -1,0 +1,28 @@
+claim_id,claim,category,source_file,source_line,status,notes
+CLM-01,Online-Tool unter kiteledger.de,company,product-facts.md,2,confirmed,Betreiber: KiteLedger, Giorgos Antoniou, Berlin
+CLM-02,PDF-Rechnung wird in E-Rechnung umgewandelt (ZUGFeRD + CII-XML),feature,product-facts.md,3,confirmed,Profil EN 16931 COMFORT
+CLM-03,Optionales XRechnung-Profil mit Leitweg-ID,feature,product-facts.md,3,confirmed,XRechnung 3.0.2
+CLM-04,Ablauf: PDF hochladen → Daten auslesen → Nutzer prüft → ZUGFeRD-PDF downloaden,process,product-facts.md,4,confirmed,
+CLM-05,Vor dem Download: XML gegen XSD + Schematron geprüft, Summenabgleich, Prüfbericht,feature,product-facts.md,5,confirmed,Ergebnis als Prüfbericht vor Download
+CLM-06,Keine unabhängige PDF/A-3-Konformitätsprüfung,limitation,product-facts.md,6,confirmed,Ehrlich kommuniziert; Nutzer kann veraPDF/Mustang separat nutzen
+CLM-07,3 Konvertierungen pro Kalendermonat kostenlos ohne Registrierung,pricing,product-facts.md,7,confirmed,Gratis-Tarif, volle Features
+CLM-08,Einzeln 0,90 € pro Dokument (einmalig, keine automatische Verlängerung),pricing,product-facts.md,8,confirmed,Pay-per-use, kein Abo
+CLM-09,Starter 4,90 € (20 Dokumente / 30 Tage),pricing,product-facts.md,8,confirmed,Einmalig, keine Abo-Verlängerung
+CLM-10,Pro 9,90 € (150 Dokumente / 30 Tage),pricing,product-facts.md,8,confirmed,Einmalig, keine Abo-Verlängerung
+CLM-11,Business 19,90 € (250 Dokumente / 30 Tage),pricing,product-facts.md,8,confirmed,Einmalig, keine Abo-Verlängerung
+CLM-12,DATEV-CSV-Export (SKR03/04),feature,product-facts.md,9,confirmed,Im Gratis-Tarif enthalten
+CLM-13,Gespeichertes Verkäuferprofil,feature,product-facts.md,9,confirmed,
+CLM-14,API-Zugang (bezahlte Pläne),feature,product-facts.md,9,confirmed,Starter/Pro/Business
+CLM-15,Gast-Sessions laufen nach 60 Minuten ab,retention,product-facts.md,10,confirmed,
+CLM-16,Angemeldete Konten behalten Dateien bis zu 30 Tage im Verlauf,retention,product-facts.md,10,confirmed,
+CLM-17,Zielgruppe: Freiberufler, Kleinunternehmen, Handwerk (Word/Excel/ einfache Programme),audience,product-facts.md,11,confirmed,
+CLM-18,Keine Kundenzahlen, Bewertungen, Zertifizierungen, Serverstandort, Gründungsjahr, Teamgröße, Garantien,forbidden_claim,product-facts.md,12,confirmed,Nicht beansprucht
+CLM-19,Keine Steuer- oder Rechtsberatung,disclaimer,product-facts.md,12,confirmed,Auf allen kundenfreundlichen Seiten
+CLM-20,Transparenz-Score 11/12,quality,transparency-checklist.md,172,confirmed,KiteLedger-Niveau (volle Transparenz)
+CLM-21,E-Rechnung-Ausstellungspflicht ab 01/2027/2028,regulatory,transparency-checklist.md,9,roadmap,Exaktes Datum hängt von Gesetzgebung ab; BMF-Schreiben 15.10.2025 nennt Rahmen
+CLM-22,GoBD-konforme Archivierung durch KiteLedger,compliance,product-facts.md,10,roadmap,Produkt-seitig keine 8-Jahre-Archivierung; Nutzer muss selbst archivieren (PDF + XML + Prüfbericht)
+CLM-23,API-Dokumentation und Endpunkte,feature,product-facts.md,9,roadmap,API als Feature genannt, Details nicht in product-facts.md
+CLM-24,SERP-Rankings nach Deploy,performance,next-queue.md,346,pending-verification,Keine GSC/Bing-Daten vorhanden; Submission durch Owner nach Deploy
+CLM-25,Konvertierungsrate Gratis → Bezahlt 5–8%,metric,next-queue.md,351,pending-verification,Target aus Wave 3; noch nicht gemessen
+CLM-26,Organische Keywords Top 100: 200+ (3-Monats-Ziel),metric,next-queue.md,346,pending-verification,Baseline ~50; Ziel noch nicht erreicht
+CLM-27,Support-Tickets Validierungsfehler -40% (Error-Pages Self-Service),metric,next-queue.md,352,pending-verification,Baseline unbekannt; Ziel noch nicht erreicht

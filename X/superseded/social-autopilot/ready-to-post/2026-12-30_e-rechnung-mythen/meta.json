@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-30",
+  "topic": "e-rechnung-mythen",
+  "facts_used": [
+    "A normal PDF is not an e-invoice; structured data required",
+    "Receiving required for all businesses since 2025-01-01",
+    "Existing PDF can be converted without switching software",
+    "Valid formats: XRechnung or ZUGFeRD from EN16931"
+  ],
+  "status": "ready",
+  "assets": {
+    "instagram": "instagram.png",
+    "linkedin": "linkedin.png",
+    "tiktok": "tiktok.mp4"
+  }
+}

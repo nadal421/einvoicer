@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PDF zu ZUGFeRD/XRechnung Konverter für Freiberufler & KMU. 3 gratis/Monat, keine Registrierung. Ab 0,90 €/Stück. DATEV-CSV, API.">
+  <title>KiteLedger: PDF zu E-Rechnung (ZUGFeRD/XRechnung)</title>
+  <link rel="canonical" href="https://kiteledger.de/">
+  <link rel="alternate" type="application/rss+xml" title="KiteLedger Blog" href="/rss-seo-articles.xml">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "KiteLedger",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Cloud",
+    "offers": {
+      "@type": "Offer",
+      "price": "0.90",
+      "priceCurrency": "EUR",
+      "availability": "https://schema.org/InStock"
+    },
+    "description": "PDF zu ZUGFeRD/XRechnung Konverter für deutsche Freiberufler & KMU. 3 gratis/Monat, keine Registrierung. DATEV-CSV, API."
+  }
+  </script>
+  <style>
+    :root {
+      --primary: #1a5fb4; --primary-dark: #144a8f; --accent: #e8a817;
+      --bg: #fafafa; --surface: #ffffff; --text: #1a1a2e; --muted: #6b7280;
+      --border: #e5e7eb; --radius: 8px; --shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: var(--text); background: var(--bg); }
+    .container { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+    header { padding: 24px 0; border-bottom: 1px solid var(--border); background: var(--surface); position: sticky; top: 0; z-index: 100; }
+    .header-inner { display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-weight: 700; font-size: 1.5rem; color: var(--primary); text-decoration: none; }
+    .nav a { margin-left: 24px; color: var(--muted); text-decoration: none; font-weight: 500; }
+    .nav a:hover { color: var(--primary); }
+    .hero { padding: 80px 0; text-align: center; }
+    .hero h1 { font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.2; margin-bottom: 16px; color: var(--text); }
+    .hero .highlight { color: var(--primary); }
+    .hero p { font-size: 1.25rem; color: var(--muted); max-width: 600px; margin: 0 auto 32px; }
+    .cta-group { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 16px 32px; border-radius: var(--radius); font-weight: 600; font-size: 1rem; text-decoration: none; transition: all 0.2s; border: none; cursor: pointer; }
+    .btn-primary { background: var(--primary); color: white; }
+    .btn-primary:hover { background: var(--primary-dark); transform: translateY(-2px); box-shadow: var(--shadow); }
+    .btn-secondary { background: var(--surface); color: var(--primary); border: 2px solid var(--primary); }
+    .btn-secondary:hover { background: var(--primary); color: white; }
+    .trust { margin-top: 48px; display: flex; justify-content: center; gap: 32px; flex-wrap: wrap; color: var(--muted); font-size: 0.9rem; }
+    .features { padding: 80px 0; background: var(--surface); }
+    .section-title { text-align: center; margin-bottom: 48px; }
+    .section-title h2 { font-size: clamp(1.75rem, 4vw, 2.5rem); margin-bottom: 8px; }
+    .section-title p { color: var(--muted); max-width: 600px; margin: 0 auto; }
+    .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+    .feature-card { padding: 32px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg); transition: transform 0.2s, box-shadow 0.2s; }
+    .feature-card:hover { transform: translateY(-4px); box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); }
+    .feature-icon { width: 48px; height: 48px; background: var(--primary); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px; color: white; font-size: 1.5rem; }
+    .feature-card h3 { font-size: 1.25rem; margin-bottom: 8px; }
+    .feature-card p { color: var(--muted); }
+    .pricing { padding: 80px 0; }
+    .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+    .price-card { padding: 32px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); position: relative; }
+    .price-card.popular { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(26, 95, 180, 0.15); }
+    .price-badge { position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: var(--accent); color: var(--text); padding: 4px 12px; border-radius: 20px; font-size: 0.75rem; font-weight: 700; }
+    .price-card h3 { font-size: 1.1rem; color: var(--muted); margin-bottom: 8px; }
+    .price { font-size: 3rem; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+    .price sub { font-size: 1rem; font-weight: 400; color: var(--muted); }
+    .price-note { color: var(--muted); font-size: 0.875rem; margin-bottom: 24px; }
+    .price-features { list-style: none; margin-bottom: 24px; }
+    .price-features li { padding: 8px 0; display: flex; align-items: center; gap: 8px; color: var(--text); }
+    .price-features li::before { content: "✓"; color: var(--primary); font-weight: 700; }
+    .testimonials { padding: 80px 0; background: var(--surface); }
+    .testimonial-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+    .testimonial { padding: 32px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg); }
+    .testimonial p { font-style: italic; margin-bottom: 16px; }
+    .testimonial cite { color: var(--muted); font-size: 0.9rem; }
+    .faq { padding: 80px 0; }
+    .faq-item { border-bottom: 1px solid var(--border); padding: 24px 0; }
+    .faq-item summary { cursor: pointer; font-weight: 600; font-size: 1.1rem; list-style: none; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: "+"; float: right; color: var(--primary); }
+    .faq-item[open] summary::after { content: "−"; }
+    .faq-item p { margin-top: 16px; color: var(--muted); }
+    .cta-final { padding: 80px 0; text-align: center; background: var(--primary); color: white; }
+    .cta-final h2 { font-size: clamp(1.75rem, 4vw, 2.5rem); margin-bottom: 16px; }
+    .cta-final p { max-width: 600px; margin: 0 auto 32px; opacity: 0.9; }
+    .btn-white { background: white; color: var(--primary); }
+    .btn-white:hover { background: var(--bg); }
+    footer { padding: 48px 0; background: var(--surface); border-top: 1px solid var(--border); }
+    .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 32px; }
+    .footer-col h4 { font-size: 1rem; margin-bottom: 16px; color: var(--text); }
+    .footer-col a { display: block; color: var(--muted); text-decoration: none; margin-bottom: 8px; }
+    .footer-col a:hover { color: var(--primary); }
+    .footer-bottom { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border); text-align: center; color: var(--muted); font-size: 0.875rem; }
+    @media (max-width: 640px) {
+      .nav { display: none; }
+      .hero { padding: 48px 0; }
+      .cta-group { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a href="/" class="logo">KiteLedger</a>
+      <nav class="nav">
+        <a href="#features">Funktionen</a>
+        <a href="#pricing">Preise</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://kiteledger.de/blog" target="_blank">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>PDF in <span class="highlight">E-Rechnung (ZUGFeRD/XRechnung)</span> umwandeln</h1>
+        <p>Der einfachste Weg für Freiberufler & KMU: PDF hochladen, ZUGFeRD oder XRechnung erhalten. 3 Konvertierungen/Monat kostenlos, keine Registrierung nötig.</p>
+        <div class="cta-group">
+          <a href="https://kiteledger.de/upload" class="btn btn-primary">Jetzt PDF konvertieren →</a>
+          <a href="#pricing" class="btn btn-secondary">Preise ansehen</a>
+        </div>
+        <div class="trust">
+          <span>✓ Prüfbericht vor dem Download (XSD + Schematron)</span>
+          <span>✓ DATEV-CSV Export (SKR03/04)</span>
+          <span>✓ API für Automatisierung</span>
+          <span>✓ 3 Konvertierungen/Monat gratis, ohne Registrierung</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <div class="container">
+        <div class="section-title">
+          <h2>Warum KiteLedger?</h2>
+          <p>Alles, was du für die E-Rechnungspflicht 2025/2027 brauchst — ohne neue Software, ohne IT-Aufwand.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon">📄</div>
+            <h3>PDF → ZUGFeRD / XRechnung</h3>
+            <p>Lade deine PDF-Rechnung hoch, erhalte eine validierte E-Rechnung nach EN 16931 (COMFORT-Profil) oder XRechnung mit Leitweg-ID.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">💰</div>
+            <h3>Fair & transparent</h3>
+            <p>3 Konvertierungen pro Monat kostenlos. Danach ab 0,90 €/Stück. Kein Abo, keine versteckten Kosten, keine Registrierung für den Test.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">📊</div>
+            <h3>DATEV-Ready (SKR03/04)</h3>
+            <p>Exportiere fertige CSV-Dateien für deinen Steuerberater oder DATEV — direkt aus der Konvertierung, ohne Nacharbeit.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">🔌</div>
+            <h3>API & Automatisierung</h3>
+            <p>API-Zugang in den bezahlten Plänen, dazu ein gespeichertes Verkäuferprofil und DATEV-CSV-Export (SKR03/04).</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">🛡️</div>
+            <h3>Daten nur so lange wie nötig</h3>
+            <p>Gastvorgänge laufen nach 60 Minuten ab, angemeldete Konten behalten Dateien bis zu 30 Tage im Verlauf. Danach lädst du alles selbst herunter.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3>Sofort einsatzbereit</h3>
+            <p>Keine Installation, keine Schulung. PDF hochladen → E-Rechnung herunterladen → versenden. Fertig in Sekunden.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+      <div class="container">
+        <div class="section-title">
+          <h2>Einfache Preise</h2>
+          <p>Wähle den Plan, der zu deinem Volumen passt. Keine Mindestlaufzeit, monatlich kündbar.</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card">
+            <h3>Kostenlos</h3>
+            <div class="price">0<sub>€</sub></div>
+            <p class="price-note">pro Kalendermonat</p>
+            <ul class="price-features">
+              <li>3 Konvertierungen/Monat</li>
+              <li>Ohne Registrierung</li>
+              <li>ZUGFeRD (EN 16931 COMFORT) oder XRechnung mit Leitweg-ID</li>
+              <li>Prüfbericht vor dem Download</li>
+            </ul>
+            <a href="https://kiteledger.de/upload" class="btn btn-primary" style="width:100%">Kostenlos starten</a>
+          </article>
+          <article class="price-card">
+            <h3>Einzeln</h3>
+            <div class="price">0,90<sub>€</sub></div>
+            <p class="price-note">pro Dokument, einmalig</p>
+            <ul class="price-features">
+              <li>1 Dokument</li>
+              <li>API-Zugang</li>
+            </ul>
+            <a href="https://kiteledger.de/pricing" class="btn btn-secondary" style="width:100%">Einzeln kaufen</a>
+          </article>
+          <article class="price-card">
+            <h3>Starter</h3>
+            <div class="price">4,90<sub>€</sub></div>
+            <p class="price-note">einmalig</p>
+            <ul class="price-features">
+              <li>20 Dokumente in 30 Tagen</li>
+              <li>API-Zugang</li>
+            </ul>
+            <a href="https://kiteledger.de/pricing" class="btn btn-secondary" style="width:100%">Starter kaufen</a>
+          </article>
+          <article class="price-card">
+            <h3>Pro</h3>
+            <div class="price">9,90<sub>€</sub></div>
+            <p class="price-note">einmalig</p>
+            <ul class="price-features">
+              <li>150 Dokumente in 30 Tagen</li>
+              <li>API-Zugang</li>
+            </ul>
+            <a href="https://kiteledger.de/pricing" class="btn btn-secondary" style="width:100%">Pro kaufen</a>
+          </article>
+          <article class="price-card">
+            <h3>Business</h3>
+            <div class="price">19,90<sub>€</sub></div>
+            <p class="price-note">einmalig</p>
+            <ul class="price-features">
+              <li>250 Dokumente in 30 Tagen</li>
+              <li>API-Zugang</li>
+            </ul>
+            <a href="https://kiteledger.de/pricing" class="btn btn-secondary" style="width:100%">Business kaufen</a>
+          </article>
+        </div>
+        <p style="text-align:center; margin-top:24px; color:var(--muted); font-size:0.9rem;">Alle Bezahlpläne sind Einmalzahlungen ohne automatische Verlängerung. Weitere Funktionen: DATEV-CSV-Export (SKR03/04), gespeichertes Verkäuferprofil.</p>
+      </div>
+    </section>
+
+    <section id="faq" class="faq">
+      <div class="container">
+        <div class="section-title">
+          <h2>Häufige Fragen</h2>
+        </div>
+        <details class="faq-item">
+          <summary>Was ist der Unterschied zwischen ZUGFeRD und XRechnung?</summary>
+          <p>ZUGFeRD ist ein Hybridformat: PDF mit eingebetteter XML (CII). XRechnung ist reine XML (UBL/CII). Beide erfüllen EN 16931. XRechnung wird oft von Behörden verlangt (Leitweg-ID), ZUGFeRD ist menschenlesbar im PDF.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Brauche ich eine Leitweg-ID?</summary>
+          <p>Nur für Rechnungen an öffentliche Auftraggeber (Behörden, Ministerien). Für B2B-Rechnungen an Privatunternehmen nicht nötig.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Archiviert KiteLedger meine Rechnungen?</summary>
+          <p>Nein, KiteLedger ist kein Archiv. Gastvorgänge laufen nach 60 Minuten ab, angemeldete Konten behalten Dateien bis zu 30 Tage im Verlauf. Die gesetzliche Aufbewahrung (8 Jahre, § 147 AO / § 14b UStG) liegt bei dir: Lade ZUGFeRD-PDF, XML und Prüfbericht herunter und archiviere sie in deinem eigenen System.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Wie funktioniert der kostenlose Plan?</summary>
+          <p>3 Konvertierungen pro Kalendermonat, keine Registrierung, keine Kreditkarte. Danach automatisch Upgrade-Option oder warten bis nächsten Monat.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Gibt es eine API?</summary>
+          <p>Ja, API-Zugang gibt es in den bezahlten Plänen (Einzeln, Starter, Pro, Business). Dokumentation auf <a href="https://kiteledger.de/docs">kiteledger.de/docs</a>.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Was passiert mit meinen Daten?</summary>
+          <p>PDFs werden nur für die Konvertierung verarbeitet. Die optionale KI-Auslese läuft über Amazon Bedrock (AWS) und nur nach deiner Zustimmung; laut AWS werden Inhalte dort nicht zum Verbessern der Basismodelle verwendet. Gastvorgänge laufen nach 60 Minuten ab, Konten behalten Dateien bis zu 30 Tage.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="cta-final">
+      <div class="container">
+        <h2>Bereit für die E-Rechnungspflicht?</h2>
+        <p>3 Konvertierungen gratis testen — keine Registrierung, keine Kreditkarte.</p>
+        <a href="https://kiteledger.de/upload" class="btn btn-white">Jetzt erste E-Rechnung erstellen →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>KiteLedger</h4>
+          <a href="https://kiteledger.de/upload">Konverter</a>
+          <a href="https://kiteledger.de/pricing">Preise</a>
+          <a href="https://kiteledger.de/docs">API-Docs</a>
+          <a href="https://kiteledger.de/blog">Blog</a>
+        </div>
+        <div class="footer-col">
+          <h4>Rechtliches</h4>
+          <a href="https://kiteledger.de/impressum">Impressum</a>
+          <a href="https://kiteledger.de/datenschutz">Datenschutz</a>
+          <a href="https://kiteledger.de/avv">AVV</a>
+          <a href="https://kiteledger.de/agb">AGB</a>
+        </div>
+        <div class="footer-col">
+          <h4>Ressourcen</h4>
+          <a href="https://kiteledger.de/e-rechnung-fuer-freiberufler">Freiberufler Guide</a>
+          <a href="https://kiteledger.de/e-rechnung-pflicht-2027">Pflicht 2027</a>
+          <a href="https://kiteledger.de/leitweg-id">Leitweg-ID</a>
+          <a href="https://kiteledger.de/datev-csv-import">DATEV Import</a>
+        </div>
+        <div class="footer-col">
+          <h4>Kontakt</h4>
+          <a href="mailto:kontakt@kiteledger.de">kontakt@kiteledger.de</a>
+          <p style="color:var(--muted); margin-top:8px;">Marienburger Str. 30<br>10405 Berlin</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 KiteLedger · Giorgos Antoniou · Alle Preise zzgl. MwSt. · <span style="font-size:0.8rem;">*Hinweis: keine Steuer- oder Rechtsberatung.*</span></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

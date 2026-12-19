@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-23",
+  "topic": "leitweg-id-b2g",
+  "facts_used": [
+    "KiteLedger supports XRechnung profile with Leitweg-ID (optional)",
+    "XRechnung is pure XML; used for B2G and also valid B2B format",
+    "No invented claims about specific authorities"
+  ],
+  "status": "ready",
+  "assets": {
+    "instagram": "instagram.png",
+    "linkedin": "linkedin.png",
+    "tiktok": "tiktok.mp4"
+  }
+}

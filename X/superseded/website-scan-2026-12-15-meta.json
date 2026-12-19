@@ -1,0 +1,166 @@
+{
+  "https://kiteledger.de/": {
+    "title": "PDF-Rechnung in E-Rechnung umwandeln | KiteLedger",
+    "desc": "ZUGFeRD oder XRechnung aus Ihrer PDF-Rechnung erstellen – mit technischer Prüfung und Prüfbericht."
+  },
+  "https://kiteledger.de/en": {
+    "title": "Convert a PDF invoice into an e-invoice | KiteLedger",
+    "desc": "Create a ZUGFeRD or XRechnung from your PDF invoice, with technical validation and a report."
+  },
+  "https://kiteledger.de/preise": {
+    "title": "Preise für ZUGFeRD und XRechnung | KiteLedger",
+    "desc": "KiteLedger-Preise: 3 Konvertierungen pro Monat kostenlos, Einzelkauf ab 0,90 € und Business für 19,90 €, mit klaren Dokumentenkontingenten."
+  },
+  "https://kiteledger.de/en/pricing": {
+    "title": "KiteLedger pricing",
+    "desc": "KiteLedger pricing: 3 free conversions per month, single documents from €0.90 and Business at €19.90, with clear document quotas."
+  },
+  "https://kiteledger.de/e-rechnung-erstellen": {
+    "title": "Eine E-Rechnung aus einer bestehenden PDF vorbereiten | KiteLedger",
+    "desc": "Wie aus einer vorhandenen Rechnungs-PDF strukturierte Rechnungsdaten werden – mit klarer Abgrenzung zum aktuellen Funktionsumfang von KiteLedger."
+  },
+  "https://kiteledger.de/en/e-rechnung-erstellen": {
+    "title": "Prepare an e-invoice from an existing PDF | KiteLedger",
+    "desc": "Learn how structured invoice data can be prepared from an existing PDF, with clear limits on KiteLedger’s current capabilities."
+  },
+  "https://kiteledger.de/pdf-zu-zugferd": {
+    "title": "PDF zu ZUGFeRD umwandeln | KiteLedger",
+    "desc": "Erfahren Sie, was bei der Umwandlung einer bestehenden PDF-Rechnung in eine hybride ZUGFeRD-Datei passiert und welche Grenzen KiteLedger derzeit hat."
+  },
+  "https://kiteledger.de/en/pdf-zu-zugferd": {
+    "title": "Convert a PDF invoice to ZUGFeRD | KiteLedger",
+    "desc": "Learn what happens when an existing PDF invoice is converted to a hybrid ZUGFeRD file, and where KiteLedger currently has limits."
+  },
+  "https://kiteledger.de/xrechnung-erstellen": {
+    "title": "XRechnung erstellen aus PDF mit Leitweg-ID – KiteLedger",
+    "desc": "XRechnung aus PDF erstellen: XML mit Leitweg-ID, XSD/Schematron-Prüfung, Prüfbericht. 3 kostenlos pro Monat, ohne Registrierung."
+  },
+  "https://kiteledger.de/en/xrechnung-erstellen": {
+    "title": "XRechnung erstellen aus PDF mit Leitweg-ID – KiteLedger",
+    "desc": "XRechnung aus PDF erstellen: XML mit Leitweg-ID, XSD/Schematron-Prüfung, Prüfbericht. 3 kostenlos pro Monat, ohne Registrierung."
+  },
+  "https://kiteledger.de/zugferd-rechnung-erstellen": {
+    "title": "ZUGFeRD-Rechnung erstellen – ohne neue Software | KiteLedger",
+    "desc": "ZUGFeRD-E-Rechnung aus PDF erstellen: KiteLedger wandelt Word/Excel-Rechnungen in EN-16931-konforme ZUGFeRD-PDFs um. 3/Monat kostenlos."
+  },
+  "https://kiteledger.de/en/zugferd-rechnung-erstellen": {
+    "title": "ZUGFeRD-Rechnung erstellen – ohne neue Software | KiteLedger",
+    "desc": "ZUGFeRD-E-Rechnung aus PDF erstellen: KiteLedger wandelt Word/Excel-Rechnungen in EN-16931-konforme ZUGFeRD-PDFs um. 3/Monat kostenlos."
+  },
+  "https://kiteledger.de/zugferd-rechnung-pruefen": {
+    "title": "ZUGFeRD-Rechnung prüfen: eine praktische Checkliste | KiteLedger",
+    "desc": "Prüfen Sie ZUGFeRD-PDFs kostenlos auf eingebettetes XML, technische Regeln und sichtbare Abweichungen."
+  },
+  "https://kiteledger.de/en/zugferd-rechnung-pruefen": {
+    "title": "Check a ZUGFeRD invoice: a practical checklist | KiteLedger",
+    "desc": "Check ZUGFeRD PDFs for embedded XML, technical rules, and visible value differences for free."
+  },
+  "https://kiteledger.de/e-rechnung-pruefen": {
+    "title": "E-Rechnung prüfen – kostenloser ZUGFeRD- und XRechnung-Validator",
+    "desc": "Prüfen Sie ZUGFeRD-PDFs und XRechnung-XML kostenlos, ohne Anmeldung, ohne Credits und ohne Konvertierung. Mit technischen Befunden zu Format, XML-Regeln und PDF-Abgleich."
+  },
+  "https://kiteledger.de/en/e-rechnung-pruefen": {
+    "title": "Free ZUGFeRD and XRechnung checker | KiteLedger",
+    "desc": "Check ZUGFeRD PDFs and XRechnung XML for free, with no account, no credits, and no conversion. Review technical format, XML rules, and visible PDF comparisons."
+  },
+  "https://kiteledger.de/leitweg-id": {
+    "title": "Leitweg-ID: Was ist sie? XRechnung einfach erklärt | KiteLedger",
+    "desc": "Die Leitweg-ID identifiziert öffentliche Rechnungsempfänger. Erfahren Sie, wo sie in die XRechnung gehört und wie Sie Ihre Rechnung korrekt erstellen."
+  },
+  "https://kiteledger.de/en/leitweg-id": {
+    "title": "Leitweg-ID: Was ist sie? XRechnung einfach erklärt | KiteLedger",
+    "desc": "Die Leitweg-ID identifiziert öffentliche Rechnungsempfänger. Erfahren Sie, wo sie in die XRechnung gehört und wie Sie Ihre Rechnung korrekt erstellen."
+  },
+  "https://kiteledger.de/faq": {
+    "title": "Häufige Fragen – KiteLedger",
+    "desc": "Antworten zu PDF-Konvertierung, E-Rechnungen und Preisen bei KiteLedger."
+  },
+  "https://kiteledger.de/en/faq": {
+    "title": "Frequently asked questions – KiteLedger",
+    "desc": "Answers about PDF conversion, e-invoices, and pricing at KiteLedger."
+  },
+  "https://kiteledger.de/e-rechnung-pflicht-2027": {
+    "title": "E-Rechnungspflicht 2027: Wer muss was tun? – KiteLedger",
+    "desc": "Ab 2027 müssen Unternehmen über 800.000 € Umsatz E-Rechnungen senden, ab 2028 alle. Fristen, Ausnahmen und was Freiberufler jetzt tun sollten."
+  },
+  "https://kiteledger.de/en/e-rechnung-pflicht-2027": {
+    "title": "E-invoicing mandate Germany 2027 | KiteLedger",
+    "desc": "From 2027, companies with over €800,000 turnover must send e-invoices; from 2028, all. Deadlines, exemptions, and what freelancers should do now."
+  },
+  "https://kiteledger.de/e-rechnung-fuer-freiberufler": {
+    "title": "E-Rechnung für Freiberufler: Pflichten, Formate und praktische Vorbereitung | KiteLedger",
+    "desc": "Für Freiberufler gilt: Die E-Rechnungspflicht verändert, wie Sie Rechnungen ausstellen und empfangen. Wer Rechnungen an Unternehmen stellt, sollte frühzeitig prüfen, welche Formate akzeptiert werden und welche technischen Anforderungen gelten. Diese Seite hilft bei der Orientierung – ersetzt aber keine Steuer- oder Rechtsberatung."
+  },
+  "https://kiteledger.de/en/e-rechnung-fuer-freiberufler": {
+    "title": "E-invoicing: guidance for freelancers | KiteLedger",
+    "desc": "What freelancers should consider when receiving structured invoices and how KiteLedger helps prepare a PDF output."
+  },
+  "https://kiteledger.de/e-rechnung-fuer-kleinunternehmen": {
+    "title": "E-Rechnung für Kleinunternehmen: Empfang und Ausstellung | KiteLedger",
+    "desc": "Für Kleinunternehmen gelten beim Empfang und beim Ausstellen unterschiedliche Regeln. Die Kleinunternehmerregelung nach § 19 UStG bedeutet nicht automatisch, dass alle Anforderungen entfallen – insbesondere die Empfangspflicht gilt bereits seit dem 1. Januar 2025."
+  },
+  "https://kiteledger.de/en/e-rechnung-fuer-kleinunternehmen": {
+    "title": "E-invoicing for small businesses: receipt and issuance | KiteLedger",
+    "desc": "A source-based overview of receiving and issuing e-invoices for small businesses, based on German Federal Ministry of Finance information."
+  },
+  "https://kiteledger.de/ratgeber": {
+    "title": "Ratgeber zur E-Rechnung | KiteLedger",
+    "desc": "Praktische Ratgeber zum Empfangen, Ausstellen, Auswählen und Archivieren von E-Rechnungen."
+  },
+  "https://kiteledger.de/en/guides": {
+    "title": "E-invoicing guides | KiteLedger",
+    "desc": "Practical guides to receiving, issuing, choosing and archiving German e-invoices."
+  },
+  "https://kiteledger.de/ratgeber/e-rechnung-archivieren": {
+    "title": "E-Rechnungen richtig archivieren (GoBD)",
+    "desc": "Rechnungen sind Buchungsbelege. Die gesetzliche Aufbewahrungsfrist dafür beträgt 8 Jahre (§ 147 AO, § 14b UStG) – gerechnet ab dem Ende des Kalenderjahres, in dem die Rechnung ausgestellt bzw. empfangen wurde. Wie elektronisch aufbewahrt werden muss, regeln die GoBD (Grundsätze zur ordnungsmäßigen Führung und Aufbewahrung von Büchern, Aufzeichnungen und Unterlagen in elektronischer Form sowie zum Datenzugriff). Das gilt für ausgehende und eingehende Rechnungen gleichermaßen."
+  },
+  "https://kiteledger.de/en/guides/archive-e-invoices": {
+    "title": "Archiving e-invoices correctly in Germany (GoBD)",
+    "desc": "Invoices are accounting records (Buchungsbelege). Under German law (§ 147 AO, § 14b UStG), they must be retained for 8 years — counted from the end of the calendar year in which the invoice was received or issued. This applies equally to outgoing and incoming invoices. The GoBD (German principles for proper electronic bookkeeping and record keeping) set out how electronic records must be kept."
+  },
+  "https://kiteledger.de/ratgeber/e-rechnung-handwerk": {
+    "title": "E-Rechnung im Handwerk: Was Betriebe 2027 und 2028 wissen müssen",
+    "desc": "Die E-Rechnungspflicht kommt in zwei Stufen. Seit dem 1. Januar 2025 müssen alle Unternehmen in Deutschland E-Rechnungen empfangen können – auch Kleinunternehmer. Das heißt: Wenn Ihnen ein Lieferant oder Geschäftskunde eine E-Rechnung schickt, müssen Sie diese annehmen und verarbeiten können."
+  },
+  "https://kiteledger.de/en/guides/e-invoicing-trades": {
+    "title": "E-invoicing for German trades businesses",
+    "desc": "Germany&#x27;s e-invoicing mandate rolls out in two phases. Since 1 January 2025, all businesses in Germany must be able to receive electronic invoices – including small businesses and trades businesses of any size. If a supplier or business customer sends you an e-invoice, you must be able to accept and process it."
+  },
+  "https://kiteledger.de/ratgeber/e-rechnung-empfangen": {
+    "title": "E-Rechnung empfangen und lesen: XRechnung und ZUGFeRD öffnen",
+    "desc": "Seit dem 1. Januar 2025 sind alle Unternehmen in Deutschland verpflichtet, E-Rechnungen empfangen zu können – unabhängig von der Größe, der Rechtsform oder ob Sie Kleinunternehmer nach § 19 UStG sind. Diese Pflicht gilt für das Inlands-B2B-Geschäft. Wer eine Rechnung erhält, muss sie auch prüfen und aufbewahren können, genau wie eine Papierrechnung. Doch was ist, wenn die Rechnung als XRechnung oder ZUGFeRD ankommt und Sie bisher nur Papier- oder PDF-Rechnungen gewohnt sind? Dieser Ratgeber erklärt, wie Sie E-Rechnungen empfangen, lesen und korrekt archivieren."
+  },
+  "https://kiteledger.de/en/guides/receive-e-invoices": {
+    "title": "How to receive and read German e-invoices",
+    "desc": "Since January 1, 2025, all businesses in Germany are required to be able to receive electronic invoices (E-Rechnungen) — regardless of size, legal form, or whether you are a small business owner under § 19 UStG (Kleinunternehmer). This obligation applies to domestic B2B transactions. If you receive an invoice, you must be able to read it, verify it, and store it properly, just as you would with a paper invoice. But what happens when an invoice arrives as an XRechnung or ZUGFeRD file and you have only ever dealt with paper or simple PDF invoices? This guide explains how to receive, read, and correctly archive electronic invoices."
+  },
+  "https://kiteledger.de/ratgeber/zugferd-oder-xrechnung": {
+    "title": "ZUGFeRD oder XRechnung: Welches Format brauchen Sie?",
+    "desc": "Wenn Sie ab 2027 E-Rechnungen ausstellen müssen – oder Ihre Kunden Sie dazu auffordern –, stehen Sie vor einer konkreten Frage: ZUGFeRD oder XRechnung? Die kurze Antwort: Beide Formate erfüllen die europäische Norm EN 16931 und sind im B2B-Verkehr zulässig. Welche Wahl sinnvoll ist, hängt davon ab, an wen Sie rechnen."
+  },
+  "https://kiteledger.de/en/guides/zugferd-vs-xrechnung": {
+    "title": "ZUGFeRD vs. XRechnung: which format do you need?",
+    "desc": "If you must issue electronic invoices from 2027 onwards – or your clients are asking you to – you face a concrete question: ZUGFeRD or XRechnung? The short answer: both formats comply with the European standard EN 16931 and are acceptable in B2B transactions. Which choice makes sense depends on who you are billing."
+  },
+  "https://kiteledger.de/pdf-rechnung-in-e-rechnung-umwandeln": {
+    "title": "PDF-Rechnung in E-Rechnung umwandeln – kostenlos | KiteLedger",
+    "desc": "PDF-Rechnung in ZUGFeRD-E-Rechnung umwandeln: 3 Schritte, XML-Prüfung, Prüfbericht. 3 kostenlos pro Monat, ohne Registrierung. Ab 0,90 € danach."
+  },
+  "https://kiteledger.de/datenschutz": {
+    "title": "Datenschutzerklärung – Datenverarbeitung bei KiteLedger",
+    "desc": "Informationen zu personenbezogenen Daten, Dateiverarbeitung und Reichweitenmessung bei KiteLedger."
+  },
+  "https://kiteledger.de/en/datenschutz": {
+    "title": "Privacy notice | KiteLedger",
+    "desc": "How KiteLedger processes your data and uploaded invoices under the GDPR, including hosting, cookies and your rights as a data subject."
+  },
+  "https://kiteledger.de/impressum": {
+    "title": "Impressum | KiteLedger",
+    "desc": "Impressum von KiteLedger."
+  },
+  "https://kiteledger.de/en/impressum": {
+    "title": "Legal notice | KiteLedger",
+    "desc": "Legal notice for KiteLedger."
+  }
+}

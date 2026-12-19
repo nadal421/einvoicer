@@ -1,0 +1,173 @@
+[
+  {
+    "folder": "2026-12-27_jahresend-checkliste",
+    "date": "2026-12-27",
+    "topic": "jahresend-checkliste",
+    "eyebrow": "JAHRESENDE",
+    "headline": "E-Rechnung:\nJahresend-Check.",
+    "sub": "4 Punkte, die du vor dem 31.12. kurz abhaken kannst.",
+    "bullets": [
+      "Empfang: Seit 1.1.2025 müssen Unternehmen E-Rechnungen annehmen können.",
+      "Frist: Ausstellung 2027 bei > 800.000 € Vorjahresumsatz, 2028 für alle (B2B).",
+      "Format: ZUGFeRD (EN 16931, COMFORT) oder XRechnung mit Leitweg-ID.",
+      "Originale 8 Jahre aufbewahren (§ 147 AO, § 14b UStG)."
+    ],
+    "facts": [
+      "Receiving required since 2025-01-01 for all businesses",
+      "Issuing 2027 for >800k prior-year turnover domestic B2B; 2028 all domestic B2B",
+      "Valid formats: ZUGFeRD EN16931 COMFORT or XRechnung with Leitweg-ID",
+      "Retention 8 years in original format (§147 AO, §14b UStG)"
+    ],
+    "tip": "Tipp: Prüfe heute, ob deine Rechnungen als PDF vorliegen – umwandeln geht in 3 Schritten.",
+    "status": "ready",
+    "instagram": "E-Rechnung zum Jahresende: 4 Punkte zum Abhaken.\n\n1. Empfang: Seit 1.1.2025 müssen Unternehmen E-Rechnungen annehmen können.\n2. Frist: Ausstellung ab 2027 bei > 800.000 € Vorjahresumsatz, ab 2028 für alle im inländischen B2B.\n3. Format: ZUGFeRD (EN 16931, COMFORT) oder XRechnung mit Leitweg-ID.\n4. Aufbewahren: Originale 8 Jahre im Originalformat (§ 147 AO, § 14b UStG).\n\nDeine Rechnungen liegen als PDF vor? PDF hochladen, Daten prüfen, E-Rechnung mit Prüfbericht herunterladen – 3x pro Monat kostenlos, ohne Registrierung.\n\nLink in der Bio: kiteledger.de\n\n#ERechnung #ZUGFeRD #XRechnung #Jahresende #Freiberufler #Kleinunternehmen #Buchhaltung #Selbstständig",
+    "linkedin": "E-Rechnung zum Jahresende: eine kurze Checkliste\n\n1. Empfang: Seit dem 1. Januar 2025 müssen Unternehmen in Deutschland E-Rechnungen empfangen können – auch Kleinunternehmer.\n2. Ausstellung: Ab 2027 im inländischen B2B für Unternehmen mit mehr als 800.000 € Vorjahresumsatz, ab 2028 für alle.\n3. Formate: ZUGFeRD (EN 16931, COMFORT) oder XRechnung mit Leitweg-ID. Ein normales PDF reicht nicht.\n4. Aufbewahrung: 8 Jahre im Originalformat (§ 147 AO, § 14b UStG).\n\nWer weiter in Word oder Excel schreibt, kann bestehende PDF-Rechnungen mit KiteLedger in ZUGFeRD umwandeln – mit Prüfbericht (XSD, Schematron, Summenabgleich). 3 Konvertierungen pro Kalendermonat kostenlos, ohne Registrierung.\n\nhttps://kiteledger.de\n\n#ERechnung #ZUGFeRD #XRechnung #Buchhaltung #Freiberufler",
+    "tiktok": "Jahresend-Check zur E-Rechnung: Empfang seit 2025, Ausstellung 2027/2028, ZUGFeRD oder XRechnung, 8 Jahre aufbewahren. Link im Profil. #ERechnung #ZUGFeRD #Buchhaltung #Selbstständig #Freelancer"
+  },
+  {
+    "folder": "2026-12-28_zugferd-profile",
+    "date": "2026-12-28",
+    "topic": "zugferd-profile",
+    "eyebrow": "ZUGFERD",
+    "headline": "Nicht jedes\nZUGFeRD zählt.",
+    "sub": "Für die E-Rechnungspflicht zählt das Profil – nicht nur der Name.",
+    "bullets": [
+      "ZUGFeRD ist ein PDF mit eingebetteter XML-Datei (CII).",
+      "Relevant ist das Profil EN 16931 (COMFORT).",
+      "MINIMUM und BASIC-WL reichen für die Pflicht nicht aus.",
+      "KiteLedger erzeugt ZUGFeRD in EN 16931 (COMFORT)."
+    ],
+    "facts": [
+      "ZUGFeRD = PDF with embedded CII-XML, profile EN16931 COMFORT",
+      "MINIMUM and BASIC-WL profiles are not sufficient for the e-invoice obligation",
+      "XRechnung profile with Leitweg-ID available optionally"
+    ],
+    "tip": "Tipp: Wenn ein Kunde ZUGFeRD verlangt, frag nach dem geforderten Profil.",
+    "status": "ready",
+    "instagram": "ZUGFeRD ist nicht gleich ZUGFeRD.\n\nZUGFeRD bedeutet: ein PDF mit eingebetteter XML-Datei. Mensch und Buchhaltungssystem lesen dieselbe Datei.\n\nAber für die E-Rechnungspflicht kommt es auf das Profil an:\n\n✓ Relevant: EN 16931 (COMFORT)\n✗ Nicht ausreichend: MINIMUM, BASIC-WL\n\nKiteLedger erzeugt ZUGFeRD im Profil EN 16931 (COMFORT). Auf Wunsch auch XRechnung mit Leitweg-ID.\n\nLink in der Bio: kiteledger.de\n\n#ERechnung #ZUGFeRD #EN16931 #FacturX #Buchhaltung #Freiberufler #Kleinunternehmen",
+    "linkedin": "ZUGFeRD: Warum das Profil entscheidend ist\n\nZUGFeRD ist ein hybrides Format: ein PDF mit eingebetteter XML-Datei im CII-Format. Das PDF ist für Menschen lesbar, die XML-Datei wird von Systemen verarbeitet.\n\nFür die E-Rechnungspflicht ist nicht der Name entscheidend, sondern das Profil:\n\n– Gültig ist ZUGFeRD ab Profil EN 16931 (COMFORT).\n– Die Profile MINIMUM und BASIC-WL reichen nicht aus.\n\nKiteLedger wandelt eine bestehende PDF-Rechnung in ZUGFeRD (EN 16931, COMFORT) um. Optional ist ein XRechnung-Profil mit Leitweg-ID möglich. Vor dem Download prüft KiteLedger die XML gegen XSD und Schematron und gleicht die Summen ab – das Ergebnis ist ein Prüfbericht.\n\nhttps://kiteledger.de\n\n#ERechnung #ZUGFeRD #EN16931 #Buchhaltung #Freiberufler",
+    "tiktok": "ZUGFeRD ist nicht gleich ZUGFeRD: Für die Pflicht zählt Profil EN 16931 (COMFORT). MINIMUM und BASIC-WL reichen nicht. Link im Profil. #ERechnung #ZUGFeRD #EN16931 #Buchhaltung"
+  },
+  {
+    "folder": "2026-12-29_empfangen-ohne-software",
+    "date": "2026-12-29",
+    "topic": "empfangen-ohne-software",
+    "eyebrow": "EMPFANG",
+    "headline": "Empfangen ohne\nneue Software.",
+    "sub": "Seit 2025 Pflicht – oft reicht, was du schon hast.",
+    "bullets": [
+      "Seit 1.1.2025 müssen Unternehmen E-Rechnungen empfangen können.",
+      "Für den Empfang reicht oft ein E-Mail-Postfach.",
+      "XRechnung ist XML, ZUGFeRD ein PDF mit XML – beides muss lesbar bleiben.",
+      "Im Originalformat ablegen und 8 Jahre aufbewahren (§ 147 AO, § 14b UStG)."
+    ],
+    "facts": [
+      "Receiving required since 2025-01-01 for all businesses",
+      "An email inbox is sufficient for receiving e-invoices",
+      "XRechnung is pure XML; ZUGFeRD is PDF with embedded XML",
+      "Retention 8 years in original format (§147 AO, §14b UStG)"
+    ],
+    "tip": "Tipp: Eingehende E-Rechnungen nicht ausdrucken – das Original im Format belassen.",
+    "status": "ready",
+    "instagram": "E-Rechnungen empfangen – brauchst du dafür neue Software?\n\nSeit 1.1.2025 müssen Unternehmen E-Rechnungen empfangen können. Für den Empfang reicht oft ein E-Mail-Postfach.\n\nWichtig ist danach:\n\n✓ Die Datei lesbar machen (XRechnung = XML, ZUGFeRD = PDF mit XML)\n✓ Die Angaben prüfen\n✓ Im Originalformat ablegen und 8 Jahre aufbewahren (§ 147 AO, § 14b UStG)\n\n Ein Ausdruck ersetzt das Original nicht.\n\nLink in der Bio: kiteledger.de\n\n#ERechnung #XRechnung #ZUGFeRD #Empfang #Buchhaltung #Freiberufler #Kleinunternehmen",
+    "linkedin": "E-Rechnungen empfangen: oft ohne neue Software möglich\n\nSeit dem 1. Januar 2025 müssen alle Unternehmen in Deutschland E-Rechnungen empfangen können – unabhängig von Größe und Rechtsform.\n\nFür den Empfang reicht in vielen Fällen ein E-Mail-Postfach. Entscheidend ist, was danach passiert:\n\n– Die Datei muss lesbar sein: Bei der XRechnung ist es reine XML, bei ZUGFeRD ein PDF mit eingebetteter XML.\n– Die Rechnungsdaten sollten geprüft werden.\n– Die E-Rechnung ist 8 Jahre im Originalformat aufzubewahren (§ 147 AO, § 14b UStG). Ein Ausdruck ersetzt das Original nicht.\n\nKiteLedger hilft beim Ausgang: Eine bestehende PDF-Rechnung wird in ZUGFeRD (EN 16931, COMFORT) umgewandelt – mit Prüfbericht und 3 kostenlosen Konvertierungen pro Kalendermonat ohne Registrierung.\n\nhttps://kiteledger.de\n\n#ERechnung #XRechnung #ZUGFeRD #Buchhaltung #Freiberufler",
+    "tiktok": "E-Rechnung empfangen seit 2025 Pflicht – oft reicht dein E-Mail-Postfach. Original speichern, 8 Jahre aufbewahren. Link im Profil. #ERechnung #XRechnung #ZUGFeRD #Buchhaltung"
+  },
+  {
+    "folder": "2026-12-30_e-rechnung-mythen",
+    "date": "2026-12-30",
+    "topic": "e-rechnung-mythen",
+    "eyebrow": "MYTHEN",
+    "headline": "3 Mythen über\ndie E-Rechnung.",
+    "sub": "Was häufig behauptet wird – und was tatsächlich gilt.",
+    "bullets": [
+      "Mythos: PDF per Mail reicht. Fakt: Es fehlen die strukturierten Daten.",
+      "Mythos: Nur große Firmen sind betroffen. Fakt: Empfangen muss jeder.",
+      "Mythos: Ich brauche sofort neue Software. Fakt: PDF konvertieren reicht oft.",
+      "Gültig sind XRechnung oder ZUGFeRD ab Profil EN 16931."
+    ],
+    "facts": [
+      "A normal PDF is not an e-invoice; structured data required",
+      "Receiving required for all businesses since 2025-01-01",
+      "Existing PDF can be converted without switching software",
+      "Valid formats: XRechnung or ZUGFeRD from EN16931"
+    ],
+    "tip": "Tipp: Im Zweifel auf das Format schauen – nicht nur auf das Dateiende .pdf.",
+    "status": "ready",
+    "instagram": "Drei Mythen zur E-Rechnung – kurz aufgeklärt.\n\n1️⃣ „PDF per Mail reicht.\" Nein. Ein normales PDF hat keine strukturierten Rechnungsdaten.\n\n2️⃣ „Betrifft nur große Firmen.\" Nein. Empfangen müssen seit 1.1.2025 alle Unternehmen.\n\n3️⃣ „Ich brauche sofort neue Software.\" Nicht unbedingt. Wer PDF-Rechnungen schreibt, kann sie umwandeln.\n\nGültig sind XRechnung oder ZUGFeRD ab Profil EN 16931 (COMFORT).\n\nLink in der Bio: kiteledger.de\n\n#ERechnung #ZUGFeRD #XRechnung #Mythen #Buchhaltung #Freiberufler #Selbstständig",
+    "linkedin": "Drei häufige Mythen zur E-Rechnung\n\nMythos 1: „Ein PDF per E-Mail ist eine E-Rechnung.\"\nFakt: Ein normales PDF enthält keine strukturierten Rechnungsdaten. Gültig sind XRechnung oder ZUGFeRD ab Profil EN 16931 (COMFORT).\n\nMythos 2: „Die Pflicht betrifft nur große Unternehmen.\"\nFakt: Seit dem 1. Januar 2025 müssen alle Unternehmen in Deutschland E-Rechnungen empfangen können. Für die Ausstellung gelten die gestaffelten Fristen 2027 und 2028 im inländischen B2B.\n\nMythos 3: „Ich muss sofort mein Rechnungsprogramm wechseln.\"\nFakt: Wer Rechnungen in Word, Excel oder einem einfachen Programm schreibt, kann die vorhandene PDF-Rechnung mit KiteLedger in ZUGFeRD umwandeln – mit Prüfbericht, 3 Konvertierungen pro Kalendermonat kostenlos und ohne Registrierung.\n\nhttps://kiteledger.de\n\n#ERechnung #ZUGFeRD #XRechnung #Buchhaltung #Freiberufler",
+    "tiktok": "3 Mythen zur E-Rechnung: PDF reicht? Nein. Nur große Firmen? Nein. Neue Software nötig? Nicht unbedingt. Link im Profil. #ERechnung #ZUGFeRD #XRechnung #Buchhaltung"
+  },
+  {
+    "folder": "2026-12-31_kostenlos-ohne-registrierung",
+    "date": "2026-12-31",
+    "topic": "kostenlos-ohne-registrierung",
+    "eyebrow": "KOSTENLOS",
+    "headline": "3x im Monat\nkostenlos.",
+    "sub": "Ohne Registrierung eine bestehende PDF-Rechnung umwandeln.",
+    "bullets": [
+      "3 Konvertierungen pro Kalendermonat kostenlos.",
+      "Keine Registrierung nötig.",
+      "PDF hochladen, Daten prüfen, ZUGFeRD mit Prüfbericht laden.",
+      "DATEV-CSV-Export (SKR03/04) ist auch im kostenlosen Plan dabei."
+    ],
+    "facts": [
+      "3 conversions per calendar month free, no registration",
+      "Flow: upload PDF, check extracted data, download ZUGFeRD with report",
+      "DATEV-CSV export SKR03/04 included in free plan"
+    ],
+    "tip": "Tipp: Erst die kostenlosen Konvertierungen nutzen – Pläne sind Einmalkäufe ohne Abo.",
+    "status": "ready",
+    "instagram": "Du willst eine E-Rechnung ausprobieren, ohne dich anzumelden?\n\nBei KiteLedger sind 3 Konvertierungen pro Kalendermonat kostenlos – ohne Registrierung.\n\nSo geht's:\n1. PDF-Rechnung hochladen\n2. Erkannte Daten prüfen (Verkäufer, Käufer, Positionen, Beträge, Steuer)\n3. ZUGFeRD-PDF mit Prüfbericht herunterladen\n\nDer DATEV-CSV-Export (SKR03/04) ist ebenfalls im kostenlosen Plan enthalten.\n\nLink in der Bio: kiteledger.de\n\n#ERechnung #ZUGFeRD #Kostenlos #DATEV #Buchhaltung #Freiberufler #Kleinunternehmen",
+    "linkedin": "E-Rechnung kostenlos testen – ohne Registrierung\n\nWer prüfen möchte, wie aus einer bestehenden PDF-Rechnung eine E-Rechnung wird, kann das bei KiteLedger ohne Anmeldung tun: 3 Konvertierungen pro Kalendermonat sind kostenlos.\n\nDer Ablauf:\n\n1. PDF-Rechnung hochladen (Drag & Drop).\n2. Die ausgelesenen Rechnungsdaten prüfen und ergänzen – Verkäufer, Käufer, Positionen, Beträge, Steuer, Bankverbindung.\n3. Die ZUGFeRD-PDF (EN 16931, COMFORT) herunterladen. Vorher prüft KiteLedger die XML gegen XSD und Schematron und gleicht die Summen ab; das Ergebnis ist ein Prüfbericht.\n\nAuch der DATEV-CSV-Export (SKR03/04) ist im kostenlosen Plan enthalten. Die Bezahlpläne sind einmalige Käufe ohne automatische Verlängerung.\n\nhttps://kiteledger.de\n\n#ERechnung #ZUGFeRD #DATEV #Buchhaltung #Freiberufler",
+    "tiktok": "3 E-Rechnungen pro Monat kostenlos, ohne Anmeldung: PDF hochladen, Daten prüfen, ZUGFeRD laden. Link im Profil. #ERechnung #ZUGFeRD #Kostenlos #Buchhaltung"
+  },
+  {
+    "folder": "2027-01-01_aufbewahrung-8-jahre",
+    "date": "2027-01-01",
+    "topic": "aufbewahrung-8-jahre",
+    "eyebrow": "AUFBEWAHRUNG",
+    "headline": "8 Jahre im\nOriginalformat.",
+    "sub": "Die E-Rechnung gehört nicht nur in den E-Mail-Anhang.",
+    "bullets": [
+      "E-Rechnungen müssen 8 Jahre aufbewahrt werden (§ 147 AO, § 14b UStG).",
+      "Maßgeblich ist das Originalformat: XML oder ZUGFeRD-PDF mit XML.",
+      "Ein Ausdruck ersetzt das Original nicht.",
+      "KiteLedger liefert ZUGFeRD mit eingebetteter CII-XML und Prüfbericht."
+    ],
+    "facts": [
+      "Retention 8 years in original format (§147 AO, §14b UStG)",
+      "A printout does not replace the original e-invoice",
+      "KiteLedger delivers ZUGFeRD PDF with embedded CII-XML and report"
+    ],
+    "tip": "Tipp: E-Rechnungen mit klarer Dateibenennung ablegen – das erleichtert die Archivierung.",
+    "status": "ready",
+    "instagram": "E-Rechnungen aufbewahren: 8 Jahre im Originalformat.\n\nRechtsgrundlage sind § 147 AO und § 14b UStG. Die Frist gilt für ausgehende und eingehende Rechnungen.\n\nWichtig:\n\n✓ Originalformat speichern (XML bzw. ZUGFeRD-PDF mit eingebetteter XML)\n✓ Ein Ausdruck ersetzt das Original nicht\n✓ KiteLedger liefert die ZUGFeRD-PDF mit CII-XML und Prüfbericht\n\nLink in der Bio: kiteledger.de\n\n#ERechnung #Aufbewahrung #ZUGFeRD #XRechnung #Buchhaltung #Freiberufler #Steuern",
+    "linkedin": "E-Rechnungen richtig aufbewahren: 8 Jahre im Originalformat\n\nRechnungen sind Buchungsbelege. Die Aufbewahrungsfrist beträgt 8 Jahre (§ 147 AO, § 14b UStG) – gerechnet ab dem Ende des Kalenderjahres, in dem die Rechnung ausgestellt oder empfangen wurde.\n\nBei E-Rechnungen kommt ein wichtiger Punkt hinzu: Aufzubewahren ist das Originalformat. Das ist bei der XRechnung die XML-Datei, bei ZUGFeRD die PDF mit eingebetteter XML. Ein Ausdruck ersetzt das Original nicht.\n\nKiteLedger erzeugt ZUGFeRD im Profil EN 16931 (COMFORT) mit eingebetteter CII-XML. Vor dem Download gibt es einen Prüfbericht aus XSD-, Schematron-Prüfung und Summenabgleich.\n\nHinweis: keine Steuer- oder Rechtsberatung.\n\nhttps://kiteledger.de\n\n#ERechnung #Aufbewahrung #ZUGFeRD #Buchhaltung #Freiberufler",
+    "tiktok": "E-Rechnungen 8 Jahre im Originalformat aufbewahren (§147 AO, §14b UStG). Ausdruck reicht nicht. Link im Profil. #ERechnung #ZUGFeRD #Buchhaltung #Steuern"
+  },
+  {
+    "folder": "2027-01-02_daten-pruefen",
+    "date": "2027-01-02",
+    "topic": "daten-pruefen",
+    "eyebrow": "DATEN PRÜFEN",
+    "headline": "Erst prüfen,\ndann laden.",
+    "sub": "KiteLedger liest die Rechnung aus – du gibst den letzten Check.",
+    "bullets": [
+      "Ausgelesen: Verkäufer, Käufer, Positionen, Beträge, Steuer, Bankverbindung.",
+      "Du prüfst, ergänzt und korrigierst die Angaben.",
+      "Vor dem Download: XSD-, Schematron-Prüfung und Summenabgleich.",
+      "Das Ergebnis siehst du als Prüfbericht."
+    ],
+    "facts": [
+      "KiteLedger extracts seller, buyer, items, amounts, tax, bank details; user reviews and corrects",
+      "Technical validation against XSD and Schematron plus sum reconciliation before download",
+      "Validation result shown as audit report"
+    ],
+    "tip": "Tipp: Adressen, Positionen und Gesamtbetrag besonders genau gegen die Originalrechnung abgleichen.",
+    "status": "ready",
+    "instagram": "Aus einer PDF-Rechnung wird eine E-Rechnung – aber du solltest kurz drüberschauen.\n\nBei KiteLedger passiert das:\n\n1. PDF hochladen\n2. KiteLedger liest Verkäufer, Käufer, Positionen, Beträge, Steuer und Bankverbindung aus\n3. Du prüfst, ergänzt und korrigierst die Angaben\n4. Vor dem Download: XSD-, Schematron-Prüfung und Summenabgleich – Ergebnis als Prüfbericht\n\nGerade Adressen, Positionen und Gesamtbetrag lohnt ein zweiter Blick.\n\nLink in der Bio: kiteledger.de\n\n#ERechnung #ZUGFeRD #Prüfbericht #Buchhaltung #Freiberufler #Selbstständig",
+    "linkedin": "E-Rechnung aus PDF: Warum der Daten-Check vor dem Download zählt\n\nKiteLedger wandelt eine bestehende PDF-Rechnung in ZUGFeRD (EN 16931, COMFORT) um. Der Ablauf:\n\n1. PDF hochladen.\n2. KiteLedger liest Rechnungsdaten aus – Verkäufer, Käufer, Positionen, Beträge, Steuer und Bankverbindung. Du prüfst, ergänzt und korrigierst die Angaben.\n3. Vor dem Download prüft KiteLedger die XML technisch gegen XSD und Schematron und führt einen Summenabgleich durch. Das Ergebnis wird als Prüfbericht angezeigt.\n\nIn der Praxis sind besonders Adressen, Positionen und der Gesamtbetrag einen zweiten Blick wert. Der Prüfbericht hilft, technische Fehler vor dem Versand zu sehen; er ersetzt keine steuerliche Prüfung.\n\n3 Konvertierungen pro Kalendermonat kostenlos, ohne Registrierung.\n\nhttps://kiteledger.de\n\n#ERechnung #ZUGFeRD #Prüfbericht #Buchhaltung #Freiberufler",
+    "tiktok": "PDF zur E-Rechnung: Daten auslesen, prüfen, dann erst laden. Prüfbericht mit XSD, Schematron und Summenabgleich. Link im Profil. #ERechnung #ZUGFeRD #Buchhaltung"
+  }
+]

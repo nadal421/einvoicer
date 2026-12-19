@@ -1,0 +1,2306 @@
+{
+  "https://kiteledger.de/": [
+    [
+      "li",
+      "PDF-Rechnung in E-Rechnung umwandeln | KiteLedger KiteLedger Sprache de en So funktioniert&#x27;s Preise FAQ Ratgeber Datenschutz PDF-Rechnung in E-Rechnung umwandeln ZUGFeRD (EN 16931) oder XRechnung mit Leitweg-ID – inklusive Prüfbericht. 3 Rechnungen pro Monat kostenlos, ohne Registrierung. Danach ab 0,90 € pro Rechnung – kein Abo. EN 16931 (COMFORT) XSD- + Schematron-Prüfung Gastdateien nach 60 Min. gelöscht Einmalzahlung, kein Abo Betreiber in Berlin Ein klarer Ablauf In drei Schritten 1 PDF hochladen Ziehen Sie Ihre fertige Rechnung in das Feld."
+    ],
+    [
+      "li",
+      "2 Daten prüfen Wir lesen die Rechnungsdaten aus. Sie ergänzen oder korrigieren, was fehlt."
+    ],
+    [
+      "li",
+      "3 ZUGFeRD laden Sie erhalten Ihre Rechnung als PDF mit eingebetteten, maschinenlesbaren Daten."
+    ],
+    [
+      "p",
+      "ZUGFeRD und Prüfbericht"
+    ],
+    [
+      "h2",
+      "Beispiel ansehen"
+    ],
+    [
+      "p",
+      "Ein Beispieldokument mit den ausdrücklich fiktiven Angaben Musterfirma GmbH und Beispielkunde AG."
+    ],
+    [
+      "a",
+      "ZUGFeRD-Beispiel herunterladen (PDF)"
+    ],
+    [
+      "a",
+      "Prüfbericht herunterladen (PDF)"
+    ],
+    [
+      "h2",
+      "Was KiteLedger nicht macht"
+    ],
+    [
+      "p",
+      "Keine Buchhaltung, kein Rechnungsversand, keine Archivierung (bitte 8 Jahre selbst aufbewahren), keine Steuerberatung. KiteLedger macht genau einen Schritt: aus Ihrer PDF wird eine E-Rechnung."
+    ],
+    [
+      "p",
+      "Die Übergangsfristen"
+    ],
+    [
+      "h2",
+      "Was gilt wann?"
+    ],
+    [
+      "li",
+      "Seit 1.1.2025 Alle Unternehmen müssen E-Rechnungen empfangen können."
+    ],
+    [
+      "li",
+      "Ab 1.1.2027 Ausstellungspflicht bei mehr als 800.000 € Vorjahresumsatz."
+    ],
+    [
+      "li",
+      "Ab 1.1.2028 Für alle im inländischen B2B."
+    ],
+    [
+      "li",
+      "Ausnahmen U. a. Kleinbeträge bis 250 € und Kleinunternehmer (§ 19 UStG, Empfang ja)."
+    ],
+    [
+      "a",
+      "Mehr dazu"
+    ],
+    [
+      "p",
+      "KiteLedger"
+    ],
+    [
+      "h2",
+      "Was ist KiteLedger?"
+    ],
+    [
+      "p",
+      "KiteLedger ist ein Online-Tool, das eine bestehende PDF-Rechnung in eine E-Rechnung umwandelt. Das Ergebnis ist eine ZUGFeRD-PDF (Profil EN 16931, COMFORT) mit eingebetteter CII-XML oder – auf Wunsch – eine XRechnung mit Leitweg-ID. Der Ablauf besteht aus drei Schritten: PDF hochladen, ausgelesene Rechnungsdaten prüfen und ergänzen, fertige E-Rechnung herunterladen. Vor dem Download prüft KiteLedger die XML technisch gegen XSD und Schematron und gleicht Summen ab; das Ergebnis steht als Prüfbericht bereit. Eine PDF/A-3-Zertifizierung bietet KiteLedger nicht an. Drei Konvertierungen pro Kalendermonat sind kostenlos und ohne Registrierung möglich. Bezahlpläne sind Einmalkäufe ohne automatische Verlängerung, ab 0,90 € pro Dokument. Das Tool richtet sich an Freiberufler, Kleinunternehmen und Handwerksbetriebe, die ihre Rechnungen in Word, Excel oder einfachen Programmen erstellen. Betreiber ist Giorgos Antoniou, Berlin."
+    ],
+    [
+      "p",
+      "Antworten auf häufige Fragen"
+    ],
+    [
+      "h2",
+      "FAQ"
+    ],
+    [
+      "p",
+      "ZUGFeRD ist ein Hybridformat: eine normale PDF mit strukturierten Rechnungsdaten als XML."
+    ],
+    [
+      "p",
+      "In Deutschland ist der Empfang von E-Rechnungen bereits verpflichtend. Für das Ausstellen gelten Übergangsfristen bis Ende 2027 oder 2028, abhängig vom Umsatz."
+    ],
+    [
+      "p",
+      "Ja. Hochgeladene PDFs werden privat gespeichert; Gastdateien werden nach 60 Minuten gelöscht und Dateien in Konten bis zu 30 Tage aufbewahrt."
+    ],
+    [
+      "p",
+      "KiteLedger prüft zuerst eingebettete Rechnungs-XML und danach die PDF-Textebene. Reichen die Angaben nicht aus, entscheiden Sie vor der externen Verarbeitung mit „Weiter“ oder „Abbrechen“."
+    ],
+    [
+      "p",
+      "Gastdateien werden nach 60 Minuten gelöscht. Dateien in Konten werden bis zu 30 Tage aufbewahrt."
+    ],
+    [
+      "a",
+      "Alle Fragen ansehen"
+    ],
+    [
+      "a",
+      "KiteLedger"
+    ],
+    [
+      "h2",
+      "Ratgeber"
+    ],
+    [
+      "a",
+      "Alle Ratgeber"
+    ],
+    [
+      "a",
+      "PDF-Rechnung in E-Rechnung umwandeln"
+    ],
+    [
+      "a",
+      "XRechnung erstellen aus PDF"
+    ],
+    [
+      "h2",
+      "KiteLedger"
+    ],
+    [
+      "a",
+      "Preise"
+    ],
+    [
+      "a",
+      "FAQ"
+    ],
+    [
+      "a",
+      "Sicherheit"
+    ],
+    [
+      "a",
+      "Datenschutz"
+    ],
+    [
+      "h2",
+      "Rechtliches"
+    ],
+    [
+      "a",
+      "Impressum"
+    ],
+    [
+      "a",
+      "AGB"
+    ],
+    [
+      "a",
+      "AVV"
+    ],
+    [
+      "a",
+      "Kontakt"
+    ]
+  ],
+  "https://kiteledger.de/e-rechnung-erstellen": [
+    [
+      "li",
+      "Eine E-Rechnung aus einer bestehenden PDF vorbereiten | KiteLedger KiteLedger So funktioniert&#x27;s Preise FAQ Ratgeber E-Rechnung prüfen PDF zu ZUGFeRD Sprache de en E-Rechnung erstellen Eine E-Rechnung aus einer bestehenden PDF vorbereiten Eine E-Rechnung enthält strukturierte Daten. KiteLedger unterstützt Sie dabei, Rechnungsangaben aus einer vorhandenen PDF zu prüfen und als CII-XML einzubetten. PDF jetzt vorbereiten Preisideen ansehen ZUGFeRD PDF Lesbare Rechnung + XML Strukturierte Daten Zwei Ansichten, eine hybride Rechnungsdatei E-Rechnungspflicht 2027 0 1 PDF und E-Rechnung sind nicht dasselbe Eine PDF zeigt eine Rechnung in einem für Menschen lesbaren Layout. Für eine strukturierte E-Rechnung kommen elektronische Rechnungsdaten hinzu, die ein System auslesen kann. Welche Formate und Angaben passen, hängt vom Empfänger und vom konkreten Vorgang ab. Prüfen Sie diese Anforderungen, bevor Sie eine Datei als E-Rechnung versenden. 0 2 Bestehende Rechnung weiterverwenden Mit KiteLedger können Sie eine vorhandene PDF als Ausgangspunkt verwenden. Nach dem Upload kontrollieren und ergänzen Sie die Rechnungsfelder, bevor der Konverter eine PDF mit eingebettetem CII-XML bereitstellt. KiteLedger erstellt derzeit keine vollständige PDF/A-3-Datei und bietet keine umfassende Formatprüfung. Die Ausgabe ist deshalb nicht als bestätigte Konformitätsprüfung zu verstehen. 0 3 Vor dem Versand eine kurze Kontrolle einplanen Gleichen Sie die strukturierte Ausgabe mit der ursprünglichen Rechnung ab und klären Sie, welches Format Ihr Geschäftspartner verarbeiten kann. Für steuerliche Einzelfragen wenden Sie sich an Ihre Steuerberatung. Rechnungsnummer und Datumsangaben"
+    ],
+    [
+      "li",
+      "Verkäufer- und Käuferdaten"
+    ],
+    [
+      "li",
+      "Positionen, Steuerangaben und Gesamtbeträge"
+    ],
+    [
+      "li",
+      "Format- und Übermittlungsanforderungen des Empfängers"
+    ],
+    [
+      "p",
+      "Weiterlesen"
+    ],
+    [
+      "h2",
+      "Weitere Fragen zur E-Rechnung"
+    ],
+    [
+      "a",
+      "PDF zu ZUGFeRD umwandeln"
+    ],
+    [
+      "a",
+      "E-Rechnung für Freiberufler"
+    ],
+    [
+      "a",
+      "Impressum"
+    ],
+    [
+      "a",
+      "Datenschutz"
+    ],
+    [
+      "a",
+      "AGB"
+    ],
+    [
+      "a",
+      "AVV"
+    ],
+    [
+      "a",
+      "Kontakt"
+    ],
+    [
+      "a",
+      "Über KiteLedger"
+    ],
+    [
+      "a",
+      "API-Dokumentation"
+    ],
+    [
+      "a",
+      "Sicherheit"
+    ],
+    [
+      "a",
+      "ZUGFeRD-Rechnung erstellen"
+    ],
+    [
+      "a",
+      "Leitweg-ID"
+    ],
+    [
+      "a",
+      "E-Rechnung prüfen"
+    ]
+  ],
+  "https://kiteledger.de/pdf-zu-zugferd": [
+    [
+      "li",
+      "PDF zu ZUGFeRD umwandeln | KiteLedger KiteLedger So funktioniert&#x27;s Preise FAQ Ratgeber E-Rechnung prüfen PDF zu ZUGFeRD Sprache de en PDF zu ZUGFeRD PDF zu ZUGFeRD umwandeln Sie haben bereits eine Rechnung als PDF? KiteLedger ergänzt bestätigte Rechnungsdaten als CII-XML und stellt eine PDF-Datei mit eingebetteten Daten bereit. PDF jetzt vorbereiten Preisideen ansehen ZUGFeRD PDF Lesbare Rechnung + XML Strukturierte Daten Zwei Ansichten, eine hybride Rechnungsdatei E-Rechnungspflicht 2027 0 1 Was ZUGFeRD in einer Datei verbindet ZUGFeRD kombiniert eine lesbare PDF-Ansicht mit strukturierten Rechnungsdaten im XML-Format. Menschen können die PDF lesen; Buchhaltungssoftware kann die eingebetteten Daten verarbeiten. Eine gewöhnliche PDF wird durch ihren Dateinamen allein nicht zu einer strukturierten E-Rechnung. Entscheidend sind die maschinenlesbaren Rechnungsdaten und die passende technische Umsetzung. 0 2 So arbeitet der KiteLedger-Konverter Laden Sie eine bestehende Rechnungs-PDF hoch, prüfen und ergänzen Sie die erkannten Angaben und lassen Sie daraus eine PDF mit eingebettetem CII-XML erstellen. Die Quelldatei bleibt dabei erhalten. Die vollständige PDF/A-3-Umwandlung und eine umfassende Formatprüfung sind derzeit nicht verfügbar. Prüfen Sie daher vor einer Verwendung, ob das Ergebnis zu Ihrem konkreten Austausch passt. 0 3 Vor dem Einsatz prüfen Vergleichen Sie die eingetragenen Rechnungsdaten mit Ihrer Vorlage. Achten Sie besonders auf Beteiligte, Rechnungspositionen, Beträge und die Anforderungen des Rechnungsempfängers. Ist die PDF die endgültige Rechnung, die Sie weitergeben möchten?"
+    ],
+    [
+      "li",
+      "Sind alle übernommenen und ergänzten Rechnungsfelder korrekt?"
+    ],
+    [
+      "li",
+      "Ist für Ihren Anwendungsfall eine PDF/A-3-Datei oder eine formale Validierung erforderlich?"
+    ],
+    [
+      "p",
+      "Weiterlesen"
+    ],
+    [
+      "h2",
+      "Weitere Fragen zur E-Rechnung"
+    ],
+    [
+      "a",
+      "E-Rechnung erstellen"
+    ],
+    [
+      "a",
+      "ZUGFeRD-Rechnung prüfen"
+    ],
+    [
+      "a",
+      "Mehr: PDF-Rechnung in E-Rechnung umwandeln"
+    ],
+    [
+      "a",
+      "Impressum"
+    ],
+    [
+      "a",
+      "Datenschutz"
+    ],
+    [
+      "a",
+      "AGB"
+    ],
+    [
+      "a",
+      "AVV"
+    ],
+    [
+      "a",
+      "Kontakt"
+    ],
+    [
+      "a",
+      "Über KiteLedger"
+    ],
+    [
+      "a",
+      "API-Dokumentation"
+    ],
+    [
+      "a",
+      "Sicherheit"
+    ],
+    [
+      "a",
+      "ZUGFeRD-Rechnung erstellen"
+    ],
+    [
+      "a",
+      "Leitweg-ID"
+    ],
+    [
+      "a",
+      "E-Rechnung prüfen"
+    ]
+  ],
+  "https://kiteledger.de/xrechnung-erstellen": [
+    [
+      "li",
+      "XRechnung erstellen aus PDF mit Leitweg-ID – KiteLedger KiteLedger So funktioniert&#x27;s Preise FAQ Ratgeber E-Rechnung prüfen PDF zu ZUGFeRD Sprache de en KiteLedger Ratgeber XRechnung erstellen aus PDF (mit Leitweg-ID) Sie liefern an eine Behörde oder einen öffentlichen Auftraggeber und brauchen eine XRechnung – aber Ihr Rechnungsprogramm gibt nur ein PDF aus? Ein normales PDF, auch wenn es per E-Mail kommt, ist keine E-Rechnung. Viele öffentliche Auftraggeber verlangen strukturierte elektronische Formate nach EN 16931. KiteLedger wandelt Ihre bestehende PDF-Rechnung in eine XRechnung um – inklusive Leitweg-ID, technischer Prüfung und Prüfbericht. Was ist die Leitweg-ID? So funktioniert es in 3 Schritten 1. PDF hochladen. Ziehen Sie Ihre vorhandene PDF-Rechnung per Drag &amp; Drop in das Tool unter kiteledger.de. Keine Registrierung nötig. 2. Daten prüfen und ergänzen. KiteLedger liest die Rechnungsdaten aus Ihrem PDF: Verkäufer, Käufer, Positionen, Beträge, Steuer und Bankverbindung. Sie prüfen, ergänzen oder korrigieren die Angaben – insbesondere die Leitweg-ID des öffentlichen Auftraggebers, die in vielen PDF-Rechnungen nicht enthalten ist. 3. E-Rechnung herunterladen. Nach Ihrer Bestätigung laden Sie die fertige XRechnung (reines XML) herunter. Zusammen damit erhalten Sie einen Prüfbericht, der die technische Validierung dokumentiert. Was Sie erhalten Format: XRechnung als reines XML nach EN 16931, mit der Leitweg-ID als Käuferreferenz."
+    ],
+    [
+      "li",
+      "Technische Prüfung: Vor dem Download prüft KiteLedger die XML gegen XSD-Schema und Schematron-Regeln sowie einen Summenabgleich der Positionen."
+    ],
+    [
+      "li",
+      "Prüfbericht: Das Ergebnis der Validierung steht Ihnen als dokumentierter Bericht zur Verfügung."
+    ],
+    [
+      "p",
+      "Ehrliche Einordnung: Der Prüfbericht dokumentiert die technische XML-Validierung – ersetzt aber keine behördliche Zertifizierung."
+    ],
+    [
+      "h2",
+      "Was KiteLedger nicht macht"
+    ],
+    [
+      "li",
+      "Keine Buchhaltung: KiteLedger verbucht keine Rechnungen in einem Buchhaltungssystem."
+    ],
+    [
+      "li",
+      "Keine Archivierung: Die Aufbewahrung Ihrer E-Rechnungen liegt bei Ihnen (8 Jahre im Originalformat)."
+    ],
+    [
+      "li",
+      "Kein Rechnungsversand: KiteLedger verschickt keine Rechnungen an Behörden oder Auftraggeber."
+    ],
+    [
+      "li",
+      "Keine Steuerberatung: Das Tool konvertiert Formate – es prüft nicht Ihre steuerlichen Pflichten."
+    ],
+    [
+      "h2",
+      "Kosten"
+    ],
+    [
+      "p",
+      "Bezahlpläne sind Einmalzahlungen – kein Abo, keine automatische Verlängerung. Bezahlpläne enthalten zusätzlich ein gespeichertes Verkäuferprofil und API-Zugang."
+    ],
+    [
+      "h2",
+      "Häufige Fragen"
+    ],
+    [
+      "p",
+      "Beides sind E-Rechnungsformate nach EN 16931. XRechnung ist reines XML – für Menschen ohne Viewer nicht lesbar. ZUGFeRD ist ein PDF mit eingebetteter XML, das auch als PDF lesbar bleibt. Behörden verlangen in der Regel XRechnung; ZUGFeRD wird vor allem im B2B-Bereich verwendet."
+    ],
+    [
+      "p",
+      "Die Leitweg-ID teilt Ihnen der öffentliche Auftraggeber mit, zum Beispiel in der Bestellung. Sie tragen sie in KiteLedger ein; sie wird als Käuferreferenz in die XRechnung übernommen."
+    ],
+    [
+      "p",
+      "Ja. 3 Konvertierungen pro Kalendermonat stehen ohne Registrierung zur Verfügung. Gastvorgänge laufen nach 60 Minuten ab – laden Sie Ihre Dateien rechtzeitig herunter."
+    ],
+    [
+      "p",
+      "Die XRechnung ist das maßgebliche Format. Ob Sie die PDF-Version zusätzlich aufbewahren, liegt in Ihrem Ermessen. Für die GoBD-Aufbewahrung (8 Jahre) müssen Sie das Originalformat der E-Rechnung sichern."
+    ],
+    [
+      "p",
+      "Bei Gastvorgängen (ohne Anmeldung) werden Dateien nach 60 Minuten gelöscht. Angemeldete Konten behalten Dateien bis zu 30 Tage im Verlauf."
+    ],
+    [
+      "p",
+      "Hinweis: keine Steuer- oder Rechtsberatung."
+    ],
+    [
+      "p",
+      "Preise ansehen"
+    ],
+    [
+      "a",
+      "Impressum"
+    ],
+    [
+      "a",
+      "Datenschutz"
+    ],
+    [
+      "a",
+      "AGB"
+    ],
+    [
+      "a",
+      "AVV"
+    ],
+    [
+      "a",
+      "Kontakt"
+    ],
+    [
+      "a",
+      "Über KiteLedger"
+    ],
+    [
+      "a",
+      "API-Dokumentation"
+    ],
+    [
+      "a",
+      "Sicherheit"
+    ],
+    [
+      "a",
+      "ZUGFeRD-Rechnung erstellen"
+    ],
+    [
+      "a",
+      "Leitweg-ID"
+    ],
+    [
+      "a",
+      "E-Rechnung prüfen"
+    ]
+  ],
+  "https://kiteledger.de/zugferd-rechnung-erstellen": [
+    [
+      "li",
+      "ZUGFeRD-Rechnung erstellen – ohne neue Software | KiteLedger KiteLedger So funktioniert&#x27;s Preise FAQ Ratgeber E-Rechnung prüfen PDF zu ZUGFeRD Sprache de en KiteLedger Ratgeber ZUGFeRD-Rechnung erstellen – ohne neue Software Ab 2027 müssen Unternehmen mit über 800.000 € Vorjahresumsatz E-Rechnungen im inländischen B2B-Geschäft ausstellen, ab 2028 alle (2027 sind für kleinere Unternehmen noch Papier oder – mit Zustimmung des Empfängers – PDF erlaubt). Wer derzeit in Word, Excel oder einem einfachen Rechnungsprogramm arbeitet, braucht keine teure neue Software – KiteLedger wandelt eine bestehende PDF-Rechnung in eine konforme ZUGFeRD-E-Rechnung um. Was ist ZUGFeRD – und was nicht? ZUGFeRD ist ein Hybridformat: Eine PDF-Datei, die für Menschen lesbar ist und gleichzeitig eine eingebettete CII-XML enthält, das Maschinen verarbeiten können. Das eingebettete XML folgt der europäischen Norm EN 16931 und ist damit die maßgebliche Datenquelle – das PDF ist die visuelle Darstellung. Wichtig für die Pflicht ab 2027: Die ZUGFeRD-Profile MINIMUM und BASIC-WL reichen für die E-Rechnungspflicht nicht aus. Geeignet ist das Profil EN 16931 (COMFORT) oder ein höheres Profil, das alle Pflichtangaben der Norm abdeckt. KiteLedger erstellt EN 16931 (COMFORT). ZUGFeRD vs. XRechnung – der Unterschied ZUGFeRD XRechnung Format PDF mit eingebettetem CII-XML Reines XML Lesbar für Menschen Ja (PDF-Ansicht) Nein (braucht Viewer) Typischer Einsatz B2B, freiberuflich Behördliche Rechnungen Norm EN 16931 EN 16931 Beide Formate erfüllen die europäische Norm EN 16931. XRechnung ist reines XML ohne visuelle Darstellung – typisch für Rechnungen an Behörden, die eine Leitweg-ID benötigen. ZUGFeRD kombiniert PDF-Lesbarkeit mit strukturierten Daten und eignet sich besonders für den B2B-Bereich, in dem der Empfänger die Rechnung auch als Mensch lesen kann. Warum Word und Excel nicht ausreichen Eine E-Rechnung nach EN 16931 erfordert strukturierte Daten in einem definierten XML-Format. Word-Dokumente und Excel-Tabellen enthalten keine solchen strukturierten Daten – sie lassen sich nicht maschinenlesbar verarbeiten. Auch ein normales PDF, das per E-Mail versendet wird, ist keine E-Rechnung. Das bedeutet: Wer seine Rechnungen weiterhin in Word, Excel oder einem einfachen Programm erstellt, muss einen Weg finden, die erforderlichen strukturierten Daten zu erzeugen. Genau hier setzt KiteLedger an. So geht es mit KiteLedger KiteLedger ist ein Online-Tool, das eine bestehende PDF-Rechnung in eine ZUGFeRD-konforme E-Rechnung umwandelt. Der Ablauf in drei Schritten: PDF hochladen: Drag &amp; Drop Ihrer vorhandenen Rechnung – egal ob aus Word, Excel oder einem anderen Programm."
+    ],
+    [
+      "li",
+      "Daten prüfen und ergänzen: KiteLedger liest die Rechnungsdaten aus (Verkäufer, Käufer, Positionen, Beträge, Steuer, Bankverbindung). Sie prüfen, ergänzen oder korrigieren, falls nötig."
+    ],
+    [
+      "li",
+      "E-Rechnung herunterladen: Sie erhalten die ZUGFeRD-PDF (Profil EN 16931/COMFORT) mit eingebettetem XML sowie einen Prüfbericht, der die technische Validierung der XML gegen XSD und Schematron sowie den Summenabgleich dokumentiert."
+    ],
+    [
+      "p",
+      "Kosten: 3 Konvertierungen pro Kalendermonat sind kostenlos möglich – ohne Registrierung. Danach stehen Einmalpläne ab 0,90 € pro Dokument zur Verfügung (kein Abo, keine automatische Verlängerung):"
+    ],
+    [
+      "li",
+      "Einzeln: 0,90 € pro Dokument"
+    ],
+    [
+      "li",
+      "Starter: 4,90 € (20 Dokumente/30 Tage)"
+    ],
+    [
+      "li",
+      "Pro: 9,90 € (150 Dokumente/30 Tage)"
+    ],
+    [
+      "li",
+      "Business: 19,90 € (250 Dokumente/30 Tage)"
+    ],
+    [
+      "p",
+      "Enthalten ist ein DATEV-CSV-Export (SKR03/04); Bezahlpläne bieten zusätzlich ein gespeichertes Verkäuferprofil und API-Zugang."
+    ],
+    [
+      "h2",
+      "Häufige Fragen"
+    ],
+    [
+      "p",
+      "Ist ZUGFeRD dasselbe wie XRechnung? Nein. ZUGFeRD ist ein PDF mit eingebettetem XML, XRechnung ist reines XML. Beide basieren auf der Norm EN 16931, unterscheiden sich aber im Dateiformat. XRechnung wird typischerweise für Rechnungen an öffentliche Auftraggeber verwendet, meist mit Leitweg-ID."
+    ],
+    [
+      "p",
+      "Reicht ein normales PDF als E-Rechnung? Nein. Eine E-Rechnung muss strukturierte elektronische Daten enthalten, die maschinenlesbar sind. Ein PDF ohne eingebettetes XML erfüllt diese Anforderung nicht."
+    ],
+    [
+      "p",
+      "Muss ich mich für KiteLedger registrieren? Nein. Die 3 kostenlosen Konvertierungen pro Kalendermonat funktionieren ohne Registrierung. Gastvorgänge laufen nach 60 Minuten ab."
+    ],
+    [
+      "p",
+      "Bietet KiteLedger eine PDF/A-3-Konformitätsprüfung an? Nein. KiteLedger prüft die XML-Struktur gegen XSD und Schematron und führt einen Summenabgleich durch, aber eine unabhängige PDF/A-3-Zertifizierung ist nicht Teil des Angebots."
+    ],
+    [
+      "p",
+      "Hinweis: keine Steuer- oder Rechtsberatung."
+    ],
+    [
+      "a",
+      "Impressum"
+    ],
+    [
+      "a",
+      "Datenschutz"
+    ],
+    [
+      "a",
+      "AGB"
+    ],
+    [
+      "a",
+      "AVV"
+    ],
+    [
+      "a",
+      "Kontakt"
+    ],
+    [
+      "a",
+      "Über KiteLedger"
+    ],
+    [
+      "a",
+      "API-Dokumentation"
+    ],
+    [
+      "a",
+      "Sicherheit"
+    ],
+    [
+      "a",
+      "ZUGFeRD-Rechnung erstellen"
+    ],
+    [
+      "a",
+      "Leitweg-ID"
+    ],
+    [
+      "a",
+      "E-Rechnung prüfen"
+    ]
+  ],
+  "https://kiteledger.de/zugferd-rechnung-pruefen": [
+    [
+      "li",
+      "ZUGFeRD-Rechnung prüfen: eine praktische Checkliste | KiteLedger KiteLedger So funktioniert&#x27;s Preise FAQ Ratgeber E-Rechnung prüfen PDF zu ZUGFeRD Sprache de en ZUGFeRD-Rechnung prüfen ZUGFeRD-Rechnung prüfen: eine praktische Checkliste Laden Sie Ihre ZUGFeRD-PDF im kostenlosen KiteLedger-Validator hoch. Die Prüfung benötigt kein Konto, verbraucht keine Credits und wandelt die Datei nicht um. PDF jetzt vorbereiten Preisideen ansehen ZUGFeRD PDF Lesbare Rechnung + XML Strukturierte Daten Zwei Ansichten, eine hybride Rechnungsdatei E-Rechnungspflicht 2027 0 1 Sichtbare PDF kontrollieren Öffnen Sie die PDF mit einem geeigneten Programm und prüfen Sie, ob die lesbare Ansicht vollständig ist. Vergleichen Sie Namen, Adressen, Positionen, Beträge und Zahlungsangaben mit Ihrer Rechnungsvorlage. 0 2 Eingebettete Rechnungsdaten berücksichtigen ZUGFeRD verbindet PDF und strukturierte XML-Daten. Eine sichtbare PDF-Ansicht allein belegt daher nicht, dass die eingebetteten Daten vorhanden, lesbar oder fachlich korrekt sind. Der Validator prüft die eingebettete XML gegen die verfügbaren Profilregeln und vergleicht Rechnungsnummer, Datum und Gesamtbetrag mit dem extrahierbaren PDF-Text. Eine vollständige unabhängige PDF/A-3-Zertifizierung ist nicht enthalten. Sind PDF und XML gemeinsam in der Datei enthalten?"
+    ],
+    [
+      "li",
+      "Stimmen Beträge und Rechnungsfelder in beiden Ansichten überein?"
+    ],
+    [
+      "li",
+      "Erfüllt die Datei die Anforderungen Ihres Empfängers und Ihres konkreten Vorgangs?"
+    ],
+    [
+      "h2",
+      "Wenn Sie eine PDF umwandeln möchten"
+    ],
+    [
+      "p",
+      "Der KiteLedger-Konverter kann eine vorhandene PDF als Ausgangspunkt verwenden und bestätigte Angaben als CII-XML einbetten. Das ersetzt keine unabhängige Prüfung des Ergebnisses."
+    ],
+    [
+      "p",
+      "Weiterlesen"
+    ],
+    [
+      "h2",
+      "Weitere Fragen zur E-Rechnung"
+    ],
+    [
+      "a",
+      "ZUGFeRD-PDF kostenlos prüfen"
+    ],
+    [
+      "a",
+      "PDF zu ZUGFeRD umwandeln"
+    ],
+    [
+      "a",
+      "E-Rechnung erstellen"
+    ],
+    [
+      "a",
+      "Impressum"
+    ],
+    [
+      "a",
+      "Datenschutz"
+    ],
+    [
+      "a",
+      "AGB"
+    ],
+    [
+      "a",
+      "AVV"
+    ],
+    [
+      "a",
+      "Kontakt"
+    ],
+    [
+      "a",
+      "Über KiteLedger"
+    ],
+    [
+      "a",
+      "API-Dokumentation"
+    ],
+    [
+      "a",
+      "Sicherheit"
+    ],
+    [
+      "a",
+      "ZUGFeRD-Rechnung erstellen"
+    ],
+    [
+      "a",
+      "Leitweg-ID"
+    ],
+    [
+      "a",
+      "E-Rechnung prüfen"
+    ]
+  ],
+  "https://kiteledger.de/e-rechnung-pruefen": [
+    [
+      "a",
+      "KiteLedger"
+    ],
+    [
+      "a",
+      "So funktioniert&#x27;s"
+    ],
+    [
+      "a",
+      "Preise"
+    ],
+    [
+      "a",
+      "FAQ"
+    ],
+    [
+      "a",
+      "Ratgeber"
+    ],
+    [
+      "a",
+      "E-Rechnung prüfen"
+    ],
+    [
+      "a",
+      "PDF zu ZUGFeRD"
+    ],
+    [
+      "p",
+      "KiteLedger E-Rechnungsprüfung"
+    ],
+    [
+      "h1",
+      "E-Rechnung prüfen – kostenloser ZUGFeRD- und XRechnung-Validator"
+    ],
+    [
+      "p",
+      "Prüfen Sie ZUGFeRD-PDFs und XRechnung-XML kostenlos, ohne Anmeldung, ohne Credits und ohne Konvertierung. Der Bericht zeigt technische Auffälligkeiten, ersetzt aber keine Prüfung durch Ihren Rechnungsempfänger oder eine Steuerberatung."
+    ],
+    [
+      "p",
+      "Prüfmodus"
+    ],
+    [
+      "h2",
+      "Originaldatei technisch prüfen"
+    ],
+    [
+      "p",
+      "Die Prüfung liest das Original und zeigt Befunde. Sie erstellt oder verändert keine Rechnung."
+    ],
+    [
+      "p",
+      "PDF- oder XML-Datei auswählen PDF mit eingebettetem CII-XML · maximal 50 MB Datei prüfen Sichere Prüfsitzung wird vorbereitet … Private Verarbeitung"
+    ],
+    [
+      "p",
+      "PDF/XML-Inhalt, eingebettete Daten und auslesbarer PDF-Text werden kurzzeitig in privater Ablage und im Arbeitsspeicher geprüft. Ein SHA-256-Hash prüft die Upload-Integrität. Datei und temporärer Datensatz werden nach Erfolg oder Fehler gelöscht; falls die Löschung vorübergehend scheitert, wird sie erneut versucht. Rechnungsinhalte und Prüfberichte werden nicht gespeichert."
+    ],
+    [
+      "p",
+      "Technische Prüfung von Format und Regeln; keine Steuerberatung und keine Aussage darüber, ob ein Empfänger die Rechnung annimmt."
+    ],
+    [
+      "a",
+      "Impressum"
+    ],
+    [
+      "a",
+      "Datenschutz"
+    ],
+    [
+      "a",
+      "AGB"
+    ],
+    [
+      "a",
+      "AVV"
+    ],
+    [
+      "a",
+      "Kontakt"
+    ],
+    [
+      "a",
+      "Über KiteLedger"
+    ],
+    [
+      "a",
+      "API-Dokumentation"
+    ],
+    [
+      "a",
+      "Sicherheit"
+    ],
+    [
+      "a",
+      "ZUGFeRD-Rechnung erstellen"
+    ],
+    [
+      "a",
+      "Leitweg-ID"
+    ],
+    [
+      "a",
+      "E-Rechnung prüfen"
+    ]
+  ],
+  "https://kiteledger.de/leitweg-id": [
+    [
+      "li",
+      "Leitweg-ID: Was ist sie? XRechnung einfach erklärt | KiteLedger KiteLedger So funktioniert&#x27;s Preise FAQ Ratgeber E-Rechnung prüfen PDF zu ZUGFeRD Sprache de en KiteLedger Ratgeber Leitweg-ID: was sie ist und wo sie in die XRechnung gehört Sie liefern an einen öffentlichen Auftraggeber – eine Behörde, eine Kommune oder eine andere Stelle der öffentlichen Hand – und müssen die Rechnung als XRechnung stellen. Dabei stoßen Sie auf den Begriff „Leitweg-ID&quot;. Diese Seite erklärt, was die Leitweg-ID ist, wo sie in der XRechnung steht und wie Sie Ihre Rechnung technisch korrekt aufbauen. Was die Leitweg-ID bedeutet Die Leitweg-ID identifiziert den öffentlichen Rechnungsempfänger innerhalb der XRechnung. Der Rechnungsaussteller braucht sie, um die Rechnung eindeutig dem richtigen öffentlichen Empfänger zuzuordnen. Woher bekommen Sie die Leitweg-ID? Vom öffentlichen Auftraggeber selbst. In der Regel steht sie in der Bestellung, im Vertrag oder in einer gesonderten Mitteilung. Wenn Sie als Lieferant oder Dienstleister für eine Behörde oder Kommune tätig sind, gehört die Leitweg-ID zu den Angaben, die Sie vom Auftraggeber erhalten sollten. Falls sie in Ihren Unterlagen fehlt, fragen Sie beim Auftraggeber nach. Wo die Leitweg-ID in der XRechnung steht In der XRechnung wird die Leitweg-ID als Käuferreferenz hinterlegt (Feld BT-10 „Buyer reference“). Das ist ein festgelegtes Feld im strukturierten Datenformat nach der europäischen Norm EN 16931. Die XRechnung ist ein reines XML-Format – im Gegensatz zu einer PDF-Rechnung, die für Menschen lesbar ist, enthält die XRechnung maschinenlesbare Rechnungsdaten. Das bedeutet konkret: Wenn Sie eine XRechnung an einen öffentlichen Auftraggeber stellen, muss die Leitweg-ID in BT-10 eingetragen sein. Ohne dieses Feld kann die Rechnung nicht korrekt zugewiesen werden. Warum die Leitweg-ID für Lieferanten wichtig ist Wenn Sie regelmäßig Rechnungen an öffentliche Auftraggeber stellen, kommt die Leitweg-ID bei jeder Rechnung vor. Drei Punkte sind dabei zentral: Pflichtfeld: Die Leitweg-ID ist kein optionales Feld, sondern gehört zum Standardaufbau einer XRechnung im öffentlichen Sektor."
+    ],
+    [
+      "li",
+      "Eindeutige Zuordnung: Sie stellt sicher, dass die Rechnung beim richtigen öffentlichen Empfänger landet."
+    ],
+    [
+      "li",
+      "Vorbereitung auf die E-Rechnungspflicht: Ab 1. Januar 2027 müssen Unternehmen mit mehr als 800.000 € Vorjahresumsatz E-Rechnungen im inländischen B2B-Geschäft ausstellen, ab 2028 alle Unternehmen. Wer heute schon XRechnungen für öffentliche Auftraggeber erstellt, hat einen Vorsprung."
+    ],
+    [
+      "h2",
+      "So geht es mit KiteLedger"
+    ],
+    [
+      "p",
+      "KiteLedger wandelt eine bestehende PDF-Rechnung in eine E-Rechnung um – inklusive XRechnung-Profil mit Leitweg-ID. Der Ablauf in drei Schritten:"
+    ],
+    [
+      "li",
+      "PDF hochladen: Ziehen Sie Ihre vorhandene PDF-Rechnung per Drag &amp; Drop in das Tool unter kiteledger.de."
+    ],
+    [
+      "li",
+      "Daten prüfen und ergänzen: KiteLedger liest die Rechnungsdaten aus – Verkäufer, Käufer, Positionen, Beträge, Steuer, Bankverbindung. Sie prüfen, ergänzen oder korrigieren die Angaben, einschließlich der Leitweg-ID, die Sie vom öffentlichen Auftraggeber erhalten haben."
+    ],
+    [
+      "li",
+      "E-Rechnung und Prüfbericht herunterladen: Vor dem Download prüft KiteLedger die XML technisch gegen XSD und Schematron und gleicht die Summen ab. Das Ergebnis erhalten Sie als Prüfbericht."
+    ],
+    [
+      "p",
+      "Kosten: 3 Konvertierungen pro Kalendermonat sind kostenlos möglich – ohne Registrierung. Danach stehen Einmalpläne ab 0,90 € pro Dokument zur Verfügung (Starter 4,90 € für 20 Dokumente/30 Tage, Pro 9,90 € für 150/30 Tage, Business 19,90 € für 250/30 Tage). Keine automatische Verlängerung, kein Abo."
+    ],
+    [
+      "h2",
+      "Häufige Fragen"
+    ],
+    [
+      "p",
+      "Woher bekomme ich die Leitweg-ID für einen öffentlichen Auftraggeber? Die Leitweg-ID erhalten Sie direkt vom öffentlichen Auftraggeber – typischerweise im Rahmen der Bestellung, des Vertrags oder auf Anfrage. Sie gehört in jede XRechnung an diesen Auftraggeber."
+    ],
+    [
+      "p",
+      "Ist die Leitweg-ID nur für Behörden relevant? Die Leitweg-ID identifiziert öffentliche Rechnungsempfänger. Wenn Sie als Lieferant Rechnungen an Behörden, Kommunen oder andere öffentliche Stellen stellen, werden Sie mit der Leitweg-ID konfrontiert."
+    ],
+    [
+      "p",
+      "Kann ich eine PDF-Rechnung einfach in eine XRechnung mit Leitweg-ID umwandeln? Ja. KiteLedger wandelt eine bestehende PDF-Rechnung in ein strukturiertes E-Rechnungsformat um. Sie können die Leitweg-ID als Käuferreferenz (BT-10) ergänzen und die resultierende XML vor dem Download technisch prüfen lassen."
+    ],
+    [
+      "p",
+      "Was passiert, wenn ich die Leitweg-ID nicht kenne? Wenn Ihnen die Leitweg-ID fehlt, wenden Sie sich an den öffentlichen Auftraggeber. Ohne dieses Feld kann die XRechnung nicht korrekt zugewiesen werden. KiteLedger hilft Ihnen, die Leitweg-ID in die Rechnung einzutragen, sobald Sie sie haben."
+    ],
+    [
+      "p",
+      "Hinweis: keine Steuer- oder Rechtsberatung."
+    ],
+    [
+      "a",
+      "Impressum"
+    ],
+    [
+      "a",
+      "Datenschutz"
+    ],
+    [
+      "a",
+      "AGB"
+    ],
+    [
+      "a",
+      "AVV"
+    ],
+    [
+      "a",
+      "Kontakt"
+    ],
+    [
+      "a",
+      "Über KiteLedger"
+    ],
+    [
+      "a",
+      "API-Dokumentation"
+    ],
+    [
+      "a",
+      "Sicherheit"
+    ],
+    [
+      "a",
+      "ZUGFeRD-Rechnung erstellen"
+    ],
+    [
+      "a",
+      "Leitweg-ID"
+    ],
+    [
+      "a",
+      "E-Rechnung prüfen"
+    ]
+  ],
+  "https://kiteledger.de/faq": [
+    [
+      "a",
+      "KiteLedger"
+    ],
+    [
+      "a",
+      "So funktioniert&#x27;s"
+    ],
+    [
+      "a",
+      "Preise"
+    ],
+    [
+      "a",
+      "FAQ"
+    ],
+    [
+      "a",
+      "Ratgeber"
+    ],
+    [
+      "a",
+      "E-Rechnung prüfen"
+    ],
+    [
+      "a",
+      "PDF zu ZUGFeRD"
+    ],
+    [
+      "h1",
+      "Häufige Fragen"
+    ],
+    [
+      "p",
+      "FAQ"
+    ],
+    [
+      "p",
+      "ZUGFeRD ist ein Hybridformat: eine normale PDF mit strukturierten Rechnungsdaten als XML."
+    ],
+    [
+      "p",
+      "In Deutschland ist der Empfang von E-Rechnungen bereits verpflichtend. Für das Ausstellen gelten Übergangsfristen bis Ende 2027 oder 2028, abhängig vom Umsatz."
+    ],
+    [
+      "p",
+      "Ja. Hochgeladene PDFs werden privat gespeichert; Gastdateien werden nach 60 Minuten gelöscht und Dateien in Konten bis zu 30 Tage aufbewahrt."
+    ],
+    [
+      "p",
+      "KiteLedger prüft zuerst eingebettete Rechnungs-XML und danach die PDF-Textebene. Reichen die Angaben nicht aus, entscheiden Sie vor der externen Verarbeitung mit „Weiter“ oder „Abbrechen“."
+    ],
+    [
+      "p",
+      "Gastdateien werden nach 60 Minuten gelöscht. Dateien in Konten werden bis zu 30 Tage aufbewahrt."
+    ],
+    [
+      "p",
+      "Die Website wird über HTTPS mit HSTS ausgeliefert, und hochgeladene PDFs werden privat gespeichert. Gastdateien werden nach 60 Minuten gelöscht; Dateien in Konten bis zu 30 Tage aufbewahrt."
+    ],
+    [
+      "p",
+      "KiteLedger prüft erzeugte XML mit XSD- und Schematron-Regeln für ZUGFeRD 2.5.2 / Factur-X 1.09.2 sowie XRechnung 3.0.2. Eine unabhängige PDF/A-3-Prüfung ist nicht verfügbar; das Ergebnis ersetzt keine Rechts- oder Steuerberatung."
+    ],
+    [
+      "p",
+      "Ja. Wählen Sie das XRechnung-Profil und tragen Sie die Leitweg-ID ein."
+    ],
+    [
+      "p",
+      "Free: 0,00 € Gemäß § 19 UStG wird keine Umsatzsteuer berechnet. 3 Konvertierungen pro Kalendermonat. Einzeln: 0,90 € Gemäß § 19 UStG wird keine Umsatzsteuer berechnet. 1 Credit pro Dokument. Starter: 4,90 € Gemäß § 19 UStG wird keine Umsatzsteuer berechnet. 20 Dokumente in 30 Tagen. Pro: 9,90 € Gemäß § 19 UStG wird keine Umsatzsteuer berechnet. 150 Dokumente in 30 Tagen. Business: 19,90 € Gemäß § 19 UStG wird keine Umsatzsteuer berechnet. 250 Dokumente in 30 Tagen. Einzeln wird ein Credit erst nach bestätigter Zahlung und nur für ein KiteLedger-Konto gutgeschrieben; dieser Credit verfällt nicht. Starter, Pro und Business sind einmalige 30-Tage-Pässe: 30 Tage Zugang, keine automatische Verlängerung. Nicht genutzte Dokumente des Plans verfallen am Ende der 30 Tage."
+    ],
+    [
+      "p",
+      "Nein. Eine E-Rechnung muss in einem strukturierten elektronischen Format nach der europäischen Norm EN 16931 vorliegen – zum Beispiel XRechnung (reines XML) oder ZUGFeRD ab Version 2.0.1 (PDF mit eingebetteter XML). Ein herkömmliches PDF, das Sie per E-Mail versenden, erfüllt diese Anforderung nicht und wird rechtlich nicht als E-Rechnung anerkannt."
+    ],
+    [
+      "p",
+      "XRechnung ist ein reines XML-Format, das ohne speziellen Viewer für Menschen nicht lesbar ist. ZUGFeRD ab Version 2.0.1 kombiniert beides: ein für Menschen lesbares PDF mit einer eingebetteten XML-Datei. Die XML ist rechtlich maßgeblich. XRechnung wird häufig im Behördenbereich verlangt und nutzt eine Leitweg-ID, während ZUGFeRD im zivilwirtschaftlichen B2B-Bereich verbreitet ist."
+    ],
+    [
+      "p",
+      "KiteLedger erstellt ZUGFeRD im Profil EN 16931 (Comfort). Dieses Profil stellt sicher, dass alle Pflichtdaten nach der europäischen Norm EN 16931 enthalten sind und die Rechnung der Norm entspricht. Die Profile MINIMUM und BASIC-WL reichen für die E-Rechnungspflicht ab 2027 nicht aus, daher setzt KiteLedger bewusst auf das vollständigere Comfort-Profil."
+    ],
+    [
+      "p",
+      "KiteLedger liest automatisch Verkäufer-, Käufer-, Positions-, Betrags-, Steuer- und Bankverbindungsdaten aus Ihrer PDF-Rechnung aus. Falls Informationen fehlen oder nicht korrekt erkannt werden, können Sie diese vor dem Download prüfen, ergänzen oder korrigieren. Die anschließende technische Prüfung der XML gegen XSD und Schematron sowie der Summenabgleich decken strukturelle Fehler auf, bevor Sie die fertige E-Rechnung herunterladen."
+    ],
+    [
+      "p",
+      "Als Kleinunternehmer nach § 19 UStG sind Sie von der Ausstellungspflicht befreit – Sie müssen also keine E-Rechnungen ausstellen. Allerdings müssen Sie seit dem 1. Januar 2025 auch als Kleinunternehmer E-Rechnungen empfangen können. Das bedeutet, Sie benötigen einen Viewer oder eine Software, die XRechnungen öffnen und anzeigen kann. Prüfen Sie das frühzeitig, damit keine eingehenden Rechnungen unbearbeitet bleiben."
+    ],
+    [
+      "p",
+      "E-Rechnungen müssen im Originalformat aufbewahrt werden – also die XML-Datei bzw. die ZUGFeRD-PDF mit eingebetteter XML. Die gesetzliche Aufbewahrungsfrist beträgt 8 Jahre gemäß GoBD. Ein einfacher Ausdruck der Rechnung reicht nicht aus und erfüllt die Aufbewahrungspflicht nicht. Stellen Sie sicher, dass Ihre Ablage das Originalformat über den gesamten Zeitraum speichert und nicht nur eine visualisierte Version."
+    ],
+    [
+      "a",
+      "PDF konvertieren"
+    ],
+    [
+      "a",
+      "Impressum"
+    ],
+    [
+      "a",
+      "Datenschutz"
+    ],
+    [
+      "a",
+      "AGB"
+    ],
+    [
+      "a",
+      "AVV"
+    ],
+    [
+      "a",
+      "Kontakt"
+    ],
+    [
+      "a",
+      "Über KiteLedger"
+    ],
+    [
+      "a",
+      "API-Dokumentation"
+    ],
+    [
+      "a",
+      "Sicherheit"
+    ],
+    [
+      "a",
+      "ZUGFeRD-Rechnung erstellen"
+    ],
+    [
+      "a",
+      "Leitweg-ID"
+    ],
+    [
+      "a",
+      "E-Rechnung prüfen"
+    ]
+  ],
+  "https://kiteledger.de/e-rechnung-pflicht-2027": [
+    [
+      "li",
+      "E-Rechnungspflicht 2027: Wer muss was tun? – KiteLedger KiteLedger So funktioniert&#x27;s Preise FAQ Ratgeber E-Rechnung prüfen PDF zu ZUGFeRD Sprache de en KiteLedger E-Rechnungspflicht 2027: Was sich zum 1. Januar ändert Das Wichtigste in 30 Sekunden Empfangen: Seit 1. Januar 2025 müssen alle Unternehmen in Deutschland E-Rechnungen empfangen können, auch Kleinunternehmer."
+    ],
+    [
+      "li",
+      "Versenden ab 2027: Wer im Vorjahr mehr als 800.000 € Umsatz hatte, muss ab 1. Januar 2027 im inländischen B2B-Geschäft E-Rechnungen ausstellen."
+    ],
+    [
+      "li",
+      "Versenden ab 2028: Ab 1. Januar 2028 gilt die Pflicht für alle Unternehmen im inländischen B2B-Geschäft."
+    ],
+    [
+      "li",
+      "2027 für alle anderen: Papierrechnungen bleiben erlaubt, PDF-Rechnungen nur, wenn der Kunde zustimmt."
+    ],
+    [
+      "h2",
+      "Was zählt als E-Rechnung?"
+    ],
+    [
+      "p",
+      "Eine E-Rechnung ist eine Rechnung in einem strukturierten elektronischen Format nach der europäischen Norm EN 16931. Ein normales PDF, auch wenn es per E-Mail kommt, ist keine E-Rechnung."
+    ],
+    [
+      "p",
+      "Gültige Formate sind zum Beispiel:"
+    ],
+    [
+      "li",
+      "XRechnung: reines XML, für Menschen ohne Viewer nicht lesbar."
+    ],
+    [
+      "li",
+      "ZUGFeRD ab Version 2.0.1: ein PDF mit eingebetteter XML. Das PDF ist lesbar, maßgeblich ist aber die XML. Die Profile MINIMUM und BASIC-WL reichen nicht aus."
+    ],
+    [
+      "h2",
+      "Zeitplan im Überblick"
+    ],
+    [
+      "h2",
+      "Ausnahmen"
+    ],
+    [
+      "li",
+      "Kleinunternehmer (§ 19 UStG) müssen keine E-Rechnungen ausstellen, aber empfangen können."
+    ],
+    [
+      "li",
+      "Kleinbetragsrechnungen bis 250 € (brutto) und Fahrausweise sind ausgenommen."
+    ],
+    [
+      "li",
+      "Rechnungen an Privatkunden (B2C) sind nicht betroffen."
+    ],
+    [
+      "h2",
+      "Archivierung"
+    ],
+    [
+      "p",
+      "E-Rechnungen werden im Originalformat aufbewahrt, also die XML bzw. die ZUGFeRD-PDF mit eingebetteter XML. Die Aufbewahrungsfrist beträgt 8 Jahre (GoBD). Ein Ausdruck reicht nicht."
+    ],
+    [
+      "h2",
+      "Was Freiberufler und kleine Unternehmen jetzt tun sollten"
+    ],
+    [
+      "li",
+      "1 . Empfang prüfen: Können Sie eine XRechnung öffnen und lesen? Wenn nicht, brauchen Sie einen Viewer oder eine Software, die das kann."
+    ],
+    [
+      "li",
+      "2 . Ablage klären: Wo liegen Ihre E-Rechnungen 8 Jahre lang im Original?"
+    ],
+    [
+      "li",
+      "3 . Versand vorbereiten: Kann Ihr Rechnungsprogramm ZUGFeRD oder XRechnung ausgeben? Wenn Sie in Word, Excel oder einem einfachen Programm schreiben: meistens nicht."
+    ],
+    [
+      "li",
+      "4 . Kunden fragen: Wenn Sie 2027 noch PDF verschicken wollen, brauchen Sie die Zustimmung Ihrer Kunden."
+    ],
+    [
+      "h2",
+      "Ihre PDF-Rechnung in 30 Sekunden zur E-Rechnung"
+    ],
+    [
+      "p",
+      "Mit KiteLedger laden Sie Ihre bestehende PDF-Rechnung hoch, prüfen die erkannten Daten und erhalten eine ZUGFeRD-Rechnung im Profil EN 16931, auf Wunsch auch im XRechnung-Profil mit Leitweg-ID. Vor dem Download prüfen wir die XML gegen XSD und Schematron, und Sie bekommen einen Prüfbericht."
+    ],
+    [
+      "p",
+      "3 Konvertierungen pro Monat kostenlos, ohne Registrierung."
+    ],
+    [
+      "a",
+      "PDF jetzt umwandeln"
+    ],
+    [
+      "h2",
+      "Häufige Fragen"
+    ],
+    [
+      "a",
+      "Muss ich als Freiberufler ab 2027 E-Rechnungen schreiben? Nur wenn Ihr Umsatz im Vorjahr über 800.000 € lag. Sonst dürfen Sie 2027 noch Papierrechnungen oder, mit Zustimmung des Kunden, PDF-Rechnungen schicken. Ab 2028 gilt die Pflicht für alle im inländischen B2B-Geschäft. Muss ich als Kleinunternehmer etwas tun? Sie müssen keine E-Rechnungen ausstellen, aber seit 2025 E-Rechnungen empfangen und archivieren können. Ist ein PDF per E-Mail eine E-Rechnung? Nein. Ein normales PDF ist rechtlich eine „sonstige Rechnung“. Eine E-Rechnung braucht strukturierte Daten nach EN 16931, z. B. XRechnung oder ZUGFeRD ab 2.0.1. Reicht jedes ZUGFeRD-PDF? Nein. Die Profile MINIMUM und BASIC-WL erfüllen die Anforderungen nicht. Verwenden Sie mindestens das Profil EN 16931 (COMFORT) oder XRechnung. Wie lange muss ich E-Rechnungen aufbewahren? 8 Jahre im Originalformat (GoBD). Gibt es Ausnahmen? Ja: Rechnungen bis 250 € brutto, Fahrausweise und Rechnungen an Privatkunden. Impressum"
+    ],
+    [
+      "a",
+      "Datenschutz"
+    ],
+    [
+      "a",
+      "AGB"
+    ],
+    [
+      "a",
+      "AVV"
+    ],
+    [
+      "a",
+      "Kontakt"
+    ],
+    [
+      "a",
+      "Über KiteLedger"
+    ],
+    [
+      "a",
+      "API-Dokumentation"
+    ],
+    [
+      "a",
+      "Sicherheit"
+    ],
+    [
+      "a",
+      "ZUGFeRD-Rechnung erstellen"
+    ],
+    [
+      "a",
+      "Leitweg-ID"
+    ],
+    [
+      "a",
+      "E-Rechnung prüfen"
+    ]
+  ],
+  "https://kiteledger.de/e-rechnung-fuer-freiberufler": [
+    [
+      "li",
+      "E-Rechnung für Freiberufler: Pflichten, Formate und praktische Vorbereitung | KiteLedger KiteLedger So funktioniert&#x27;s Preise FAQ Ratgeber E-Rechnung prüfen PDF zu ZUGFeRD Sprache de en KiteLedger Ratgeber E-Rechnung für Freiberufler: Pflichten, Formate und praktische Vorbereitung Für Freiberufler gilt: Die E-Rechnungspflicht verändert, wie Sie Rechnungen ausstellen und empfangen. Wer Rechnungen an Unternehmen stellt, sollte frühzeitig prüfen, welche Formate akzeptiert werden und welche technischen Anforderungen gelten. Diese Seite hilft bei der Orientierung – ersetzt aber keine Steuer- oder Rechtsberatung. Ihre Pflichten als Freiberufler: Empfangen ja, Ausstellen mit Übergang Seit dem 1. Januar 2025 müssen alle Unternehmen in Deutschland – auch Kleinunternehmer und Freiberufler – E-Rechnungen empfangen können . Diese Pflicht gilt bereits und betrifft Sie unmittelbar, wenn Sie Rechnungen von Geschäftspartnern erhalten. Für das Ausstellen von E-Rechnungen gelten gestaffelte Fristen: Ab 1. Januar 2027: Unternehmen mit mehr als 800.000 € Vorjahresumsatz müssen im inländischen B2B-Geschäft E-Rechnungen ausstellen."
+    ],
+    [
+      "li",
+      "Ab 1. Januar 2028: Die Pflicht zur Ausstellung gilt für alle Unternehmen im inländischen B2B-Geschäft."
+    ],
+    [
+      "p",
+      "Kleinunternehmer nach § 19 UStG sind von der Ausstellungspflicht ausgenommen, müssen aber empfangen können. Auch Kleinbetragsrechnungen bis 250 € (brutto) und Fahrausweise sind von der Ausstellungspflicht befreit. Rechnungen an Privatkunden (B2C) sind nicht betroffen."
+    ],
+    [
+      "p",
+      "Entscheidend ist Ihr eigener Vorjahresumsatz: Liegt er nicht über 800.000 €, betrifft Sie die Ausstellungspflicht erst ab 2028. Bis Ende 2027 dürfen Unternehmen unter dieser Schwelle noch Papierrechnungen oder – mit Zustimmung des Empfängers – PDF-Rechnungen verschicken."
+    ],
+    [
+      "h2",
+      "Was zählt als E-Rechnung – und was nicht"
+    ],
+    [
+      "p",
+      "Eine E-Rechnung ist eine Rechnung in einem strukturierten elektronischen Format nach der europäischen Norm EN 16931 . Ein normales PDF, auch wenn es per E-Mail kommt, ist keine E-Rechnung."
+    ],
+    [
+      "p",
+      "Gültige Formate sind zum Beispiel:"
+    ],
+    [
+      "li",
+      "XRechnung: Reines XML, für Menschen ohne Viewer nicht lesbar."
+    ],
+    [
+      "li",
+      "ZUGFeRD ab Version 2.0.1: Ein PDF mit eingebetteter XML. Das PDF ist für Menschen lesbar, maßgeblich für die Verarbeitung ist aber die XML. Die Profile MINIMUM und BASIC-WL reichen für die E-Rechnungspflicht nicht aus."
+    ],
+    [
+      "h2",
+      "Typische Fälle aus der Praxis"
+    ],
+    [
+      "p",
+      "Sie erhalten eine XRechnung von einem Kunden und können sie nicht öffnen. Sie benötigen einen Viewer oder eine Software, die XRechnungen darstellen kann."
+    ],
+    [
+      "p",
+      "Sie schreiben Rechnungen in Word oder Excel. Diese Programme geben in der Regel keine strukturierten E-Rechnungsformate aus. Sie brauchen entweder ein Rechnungsprogramm, das ZUGFeRD oder XRechnung unterstützt, oder ein Konvertierungswerkzeug."
+    ],
+    [
+      "p",
+      "Sie müssen E-Rechnungen archivieren. E-Rechnungen werden im Originalformat aufbewahrt – also die XML bzw. die ZUGFeRD-PDF mit eingebetteter XML. Die Aufbewahrungsfrist beträgt 8 Jahre (§ 147 AO, § 14b UStG). Ein Ausdruck reicht nicht."
+    ],
+    [
+      "h2",
+      "Wie KiteLedger den Umwandlungsprozess unterstützt"
+    ],
+    [
+      "p",
+      "Wenn Ihre bestehende Rechnung bereits als PDF vorliegt, können Sie sie mit KiteLedger in eine E-Rechnung umwandeln. Der Ablauf:"
+    ],
+    [
+      "li",
+      "PDF hochladen per Drag &amp; Drop."
+    ],
+    [
+      "li",
+      "Rechnungsdaten prüfen: KiteLedger liest Verkäufer, Käufer, Positionen, Beträge, Steuer und Bankverbindung aus. Sie kontrollieren, ergänzen oder korrigieren die Angaben."
+    ],
+    [
+      "li",
+      "Download der ZUGFeRD-PDF (Profil EN 16931, COMFORT). Vor dem Download erfolgt eine technische Prüfung der XML gegen XSD und Schematron sowie ein Summenabgleich; das Ergebnis erhalten Sie als Prüfbericht."
+    ],
+    [
+      "p",
+      "KiteLedger ist kostenlos für 3 Konvertierungen pro Kalendermonat , ohne Registrierung. Für häufigere Nutzung gibt es Bezahlpläne: Einzeln 0,90 € pro Dokument, Starter 4,90 € (20 Dokumente/30 Tage), Pro 9,90 € (150/30 Tage), Business 19,90 € (250/30 Tage). Enthalten ist ein DATEV-CSV-Export (SKR03/04); Bezahlpläne bieten zusätzlich ein gespeichertes Verkäuferprofil und API-Zugang. Kein Abo: Bezahlpläne verlängern sich nicht automatisch."
+    ],
+    [
+      "p",
+      "Wichtig: KiteLedger bietet keine PDF/A-3-Zertifizierung an. Klären Sie bei Bedarf, welches Format Ihr Geschäftspartner verlangt."
+    ],
+    [
+      "h2",
+      "Häufige Fragen"
+    ],
+    [
+      "p",
+      "Muss ich als Freiberufler 2027 schon E-Rechnungen ausstellen? Nur wenn Ihr Vorjahresumsatz über 800.000 € liegt. Kleinunternehmer nach § 19 UStG sind von der Ausstellungspflicht ausgenommen. Ab 2028 gilt die Pflicht für alle Unternehmen im inländischen B2B. Bis Ende 2027 dürfen Unternehmen unter dieser Schwelle noch Papierrechnungen oder – mit Zustimmung des Empfängers – PDF-Rechnungen verschicken."
+    ],
+    [
+      "p",
+      "Kann ich eine normale PDF-Rechnung als E-Rechnung verwenden? Nein. Eine E-Rechnung muss in einem strukturierten Format nach EN 16931 vorliegen – zum Beispiel ZUGFeRD ab Version 2.0.1 oder XRechnung."
+    ],
+    [
+      "p",
+      "Wie lange muss ich E-Rechnungen aufbewahren? 8 Jahre im Originalformat (§ 147 AO, § 14b UStG). Ein Ausdruck oder Screenshot reicht nicht."
+    ],
+    [
+      "p",
+      "Hinweis: keine Steuer- oder Rechtsberatung."
+    ],
+    [
+      "a",
+      "Impressum"
+    ],
+    [
+      "a",
+      "Datenschutz"
+    ],
+    [
+      "a",
+      "AGB"
+    ],
+    [
+      "a",
+      "AVV"
+    ],
+    [
+      "a",
+      "Kontakt"
+    ],
+    [
+      "a",
+      "Über KiteLedger"
+    ],
+    [
+      "a",
+      "API-Dokumentation"
+    ],
+    [
+      "a",
+      "Sicherheit"
+    ],
+    [
+      "a",
+      "ZUGFeRD-Rechnung erstellen"
+    ],
+    [
+      "a",
+      "Leitweg-ID"
+    ],
+    [
+      "a",
+      "E-Rechnung prüfen"
+    ]
+  ],
+  "https://kiteledger.de/e-rechnung-fuer-kleinunternehmen": [
+    [
+      "li",
+      "E-Rechnung für Kleinunternehmen: Empfang und Ausstellung | KiteLedger KiteLedger So funktioniert&#x27;s Preise FAQ Ratgeber E-Rechnung prüfen PDF zu ZUGFeRD Sprache de en KiteLedger Ratgeber E-Rechnung für Kleinunternehmen: Empfang und Ausstellung Für Kleinunternehmen gelten beim Empfang und beim Ausstellen unterschiedliche Regeln. Die Kleinunternehmerregelung nach § 19 UStG bedeutet nicht automatisch, dass alle Anforderungen entfallen – insbesondere die Empfangspflicht gilt bereits seit dem 1. Januar 2025. Empfangspflicht seit 2025: Was gilt für Sie? Nach den BMF-Informationen müssen inländische Unternehmer seit dem 1. Januar 2025 grundsätzlich in der Lage sein, E-Rechnungen zu empfangen. Das gilt laut BMF auch für Kleinunternehmer; ein E-Mail-Postfach kann dafür genügen. Eine gewöhnliche PDF ohne strukturierte Rechnungsdaten ist nicht automatisch eine E-Rechnung im neuen Sinn. Entscheidend ist, dass die Datei strukturierte elektronische Daten enthält – zum Beispiel im Format XRechnung oder ZUGFeRD ab Version 2.0.1. Wenn Ihre Lieferanten auf E-Rechnungen umstellen, benötigen Sie eine Software oder einen Viewer, der diese Formate öffnen und lesen kann. Das ist unabhängig davon, ob Sie selbst E-Rechnungen ausstellen müssen oder nicht. Ausstellung: Pflicht ab 2027, aber mit Ausnahmen Ab dem 1. Januar 2027 gilt die Pflicht zum Versand von E-Rechnungen im inländischen B2B-Geschäft für Unternehmen, die im Vorjahr mehr als 800.000 € Umsatz hatten. Ab dem 1. Januar 2028 wird diese Pflicht auf alle Unternehmen ausgeweitet. Das BMF beschreibt für Kleinunternehmer, die die Regelung nach § 19 UStG anwenden, eine Ausnahme von der Pflicht zur Ausstellung einer E-Rechnung. Ob die Regelung auf Sie zutrifft und welche anderen Rechnungspflichten bestehen, hängt vom Einzelfall ab. Eine freiwillige E-Rechnung und die Pflicht, eine Rechnung auszustellen, sind unterschiedliche Fragen. Bei Unsicherheit hilft Ihre Steuerberatung. Zusätzlich sind Kleinbetragsrechnungen bis 250 € (brutto) und Fahrausweise von der Pflicht ausgenommen. Rechnungen an Privatkunden (B2C) sind nicht betroffen. Typische Fälle aus der Praxis Viele Freiberufler und Kleinunternehmen erstellen ihre Rechnungen derzeit in Word, Excel oder einem einfachen Programmpaket. Diese Programme können in der Regel weder XRechnung noch ZUGFeRD ausgeben. Wer 2027 oder 2028 E-Rechnungen ausstellen muss, braucht entweder ein Rechnungsprogramm, das diese Formate unterstützt, oder ein Tool, das eine vorhandene PDF-Rechnung in ein strukturiertes Format umwandelt. Auch die Archivierung erfordert Aufmerksamkeit: E-Rechnungen müssen im Originalformat aufbewahrt werden – also die XML bzw. die ZUGFeRD-PDF mit eingebetteter XML. Die Aufbewahrungsfrist beträgt 8 Jahre (§ 147 AO, § 14b UStG). Ein Ausdruck reicht nicht. KiteLedger für vorhandene PDF-Rechnungen KiteLedger wandelt eine bestehende PDF-Rechnung in eine E-Rechnung um: ZUGFeRD (PDF mit eingebettetem CII-XML), Profil EN 16931 (COMFORT); optional XRechnung-Profil mit Leitweg-ID. Der Ablauf ist in drei Schritten: PDF hochladen (Drag &amp; Drop)"
+    ],
+    [
+      "li",
+      "KiteLedger liest die Rechnungsdaten aus (Verkäufer, Käufer, Positionen, Beträge, Steuer, Bankverbindung); Sie prüfen, ergänzen oder korrigieren"
+    ],
+    [
+      "li",
+      "Download der ZUGFeRD-PDF oder XRechnung mit Prüfbericht"
+    ],
+    [
+      "p",
+      "Vor dem Download erfolgt eine technische Prüfung der XML gegen XSD und Schematron sowie ein Summenabgleich; das Ergebnis wird als Prüfbericht angezeigt. Eine PDF/A-3-Zertifizierung bietet KiteLedger nicht an."
+    ],
+    [
+      "p",
+      "KiteLedger ist kostenlos für 3 Konvertierungen pro Kalendermonat, ohne Registrierung nutzbar. Für häufigere Konvertierungen stehen Bezahlpläne zur Verfügung (Einzeln 0,90 € pro Dokument; Starter 4,90 € für 20 Dokumente/30 Tage; Pro 9,90 € für 150/30 Tage; Business 19,90 € für 250/30 Tage). Enthalten ist ein DATEV-CSV-Export (SKR03/04); Bezahlpläne bieten zusätzlich ein gespeichertes Verkäuferprofil und API-Zugang. Kein Abo: Bezahlpläne verlängern sich nicht automatisch."
+    ],
+    [
+      "p",
+      "Die Seite fasst allgemeine Informationen zusammen und bewertet keine konkrete Rechnung oder steuerliche Situation."
+    ],
+    [
+      "h2",
+      "Häufige Fragen"
+    ],
+    [
+      "p",
+      "Muss ich als Kleinunternehmer bereits 2025 E-Rechnungen empfangen können? Ja. Die Empfangspflicht gilt seit dem 1. Januar 2025 für alle Unternehmen in Deutschland, auch für Kleinunternehmer. Sie müssen keine E-Rechnung ausstellen, aber in der Lage sein, eine strukturierte elektronische Rechnung zu öffnen und zu lesen."
+    ],
+    [
+      "p",
+      "Kann ich meine Word- oder Excel-Rechnung einfach als PDF verschicken und das reicht als E-Rechnung? Nein. Ein normales PDF, auch wenn es per E-Mail kommt, ist keine E-Rechnung im Sinne der Norm EN 16931. Eine E-Rechnung erfordert strukturierte elektronische Daten im XML-Format, eingebettet in das PDF (ZUGFeRD) oder als reines XML (XRechnung)."
+    ],
+    [
+      "p",
+      "Was passiert, wenn ich 2027 noch keine E-Rechnung ausstellen kann? Wenn Ihr Vorjahresumsatz über 800.000 € liegt, müssen Sie ab dem 1. Januar 2027 E-Rechnungen ausstellen. Kleinunternehmer nach § 19 UStG sind von der Ausstellungspflicht ausgenommen. Ab 2028 gilt die Pflicht für alle Unternehmen im inländischen B2B-Geschäft. Bis Ende 2027 dürfen Unternehmen unter dieser Schwelle noch Papierrechnungen oder – mit Zustimmung des Empfängers – PDF-Rechnungen verschicken."
+    ],
+    [
+      "p",
+      "Hinweis: keine Steuer- oder Rechtsberatung."
+    ],
+    [
+      "a",
+      "Impressum"
+    ],
+    [
+      "a",
+      "Datenschutz"
+    ],
+    [
+      "a",
+      "AGB"
+    ],
+    [
+      "a",
+      "AVV"
+    ],
+    [
+      "a",
+      "Kontakt"
+    ],
+    [
+      "a",
+      "Über KiteLedger"
+    ],
+    [
+      "a",
+      "API-Dokumentation"
+    ],
+    [
+      "a",
+      "Sicherheit"
+    ],
+    [
+      "a",
+      "ZUGFeRD-Rechnung erstellen"
+    ],
+    [
+      "a",
+      "Leitweg-ID"
+    ],
+    [
+      "a",
+      "E-Rechnung prüfen"
+    ]
+  ],
+  "https://kiteledger.de/ratgeber": [
+    [
+      "li",
+      "Ratgeber zur E-Rechnung | KiteLedger KiteLedger So funktioniert&#x27;s Preise FAQ Ratgeber E-Rechnung prüfen PDF zu ZUGFeRD Sprache de en KiteLedger Ratgeber zur E-Rechnung Praktische Ratgeber zum Empfangen, Ausstellen, Auswählen und Archivieren von E-Rechnungen. E-Rechnung im Handwerk: Was Betriebe 2027 und 2028 wissen müssen Die E-Rechnungspflicht kommt in zwei Stufen. Seit dem 1. Januar 2025 müssen alle Unternehmen in Deutschland E-Rechnungen empfangen können – auch Kleinunternehmer. Das heißt: Wenn Ihnen ein Lieferant oder Geschäftskunde eine E-Rechnung schickt, müssen Sie diese annehmen und verarbeiten können."
+    ],
+    [
+      "li",
+      "E-Rechnung empfangen und lesen: XRechnung und ZUGFeRD öffnen Seit dem 1. Januar 2025 sind alle Unternehmen in Deutschland verpflichtet, E-Rechnungen empfangen zu können – unabhängig von der Größe, der Rechtsform oder ob Sie Kleinunternehmer nach § 19 UStG sind. Diese Pflicht gilt für das Inlands-B2B-Geschäft. Wer eine Rechnung erhält, muss sie auch prüfen und aufbewahren können, genau wie eine Papierrechnung. Doch was ist, wenn die Rechnung als XRechnung oder ZUGFeRD ankommt und Sie bisher nur Papier- oder PDF-Rechnungen gewohnt sind? Dieser Ratgeber erklärt, wie Sie E-Rechnungen empfangen, lesen und korrekt archivieren."
+    ],
+    [
+      "li",
+      "ZUGFeRD oder XRechnung: Welches Format brauchen Sie? Wenn Sie ab 2027 E-Rechnungen ausstellen müssen – oder Ihre Kunden Sie dazu auffordern –, stehen Sie vor einer konkreten Frage: ZUGFeRD oder XRechnung? Die kurze Antwort: Beide Formate erfüllen die europäische Norm EN 16931 und sind im B2B-Verkehr zulässig. Welche Wahl sinnvoll ist, hängt davon ab, an wen Sie rechnen."
+    ],
+    [
+      "li",
+      "E-Rechnungen richtig archivieren (GoBD) Rechnungen sind Buchungsbelege. Die gesetzliche Aufbewahrungsfrist dafür beträgt **8 Jahre** (§ 147 AO, § 14b UStG) – gerechnet ab dem Ende des Kalenderjahres, in dem die Rechnung ausgestellt bzw. empfangen wurde. Wie elektronisch aufbewahrt werden muss, regeln die GoBD (Grundsätze zur ordnungsmäßigen Führung und Aufbewahrung von Büchern, Aufzeichnungen und Unterlagen in elektronischer Form sowie zum Datenzugriff). Das gilt für ausgehende und eingehende Rechnungen gleichermaßen."
+    ],
+    [
+      "h2",
+      "Weitere Ratgeber"
+    ],
+    [
+      "li",
+      "PDF-Rechnung in E-Rechnung umwandeln"
+    ],
+    [
+      "li",
+      "XRechnung erstellen aus PDF mit Leitweg-ID"
+    ],
+    [
+      "li",
+      "E-Rechnung prüfen – Validator"
+    ],
+    [
+      "li",
+      "E-Rechnung für Freiberufler"
+    ],
+    [
+      "li",
+      "E-Rechnung für Kleinunternehmen"
+    ],
+    [
+      "li",
+      "ZUGFeRD-Rechnung erstellen"
+    ],
+    [
+      "li",
+      "Leitweg-ID"
+    ],
+    [
+      "a",
+      "Impressum"
+    ],
+    [
+      "a",
+      "Datenschutz"
+    ],
+    [
+      "a",
+      "AGB"
+    ],
+    [
+      "a",
+      "AVV"
+    ],
+    [
+      "a",
+      "Kontakt"
+    ],
+    [
+      "a",
+      "Über KiteLedger"
+    ],
+    [
+      "a",
+      "API-Dokumentation"
+    ],
+    [
+      "a",
+      "Sicherheit"
+    ],
+    [
+      "a",
+      "ZUGFeRD-Rechnung erstellen"
+    ],
+    [
+      "a",
+      "Leitweg-ID"
+    ],
+    [
+      "a",
+      "E-Rechnung prüfen"
+    ]
+  ],
+  "https://kiteledger.de/ratgeber/zugferd-oder-xrechnung": [
+    [
+      "a",
+      "KiteLedger"
+    ],
+    [
+      "a",
+      "So funktioniert&#x27;s"
+    ],
+    [
+      "a",
+      "Preise"
+    ],
+    [
+      "a",
+      "FAQ"
+    ],
+    [
+      "a",
+      "Ratgeber"
+    ],
+    [
+      "a",
+      "E-Rechnung prüfen"
+    ],
+    [
+      "a",
+      "PDF zu ZUGFeRD"
+    ],
+    [
+      "a",
+      "Ratgeber ZUGFeRD oder XRechnung: Welches Format brauchen Sie? Wenn Sie ab 2027 E-Rechnungen ausstellen müssen – oder Ihre Kunden Sie dazu auffordern –, stehen Sie vor einer konkreten Frage: ZUGFeRD oder XRechnung? Die kurze Antwort: Beide Formate erfüllen die europäische Norm EN 16931 und sind im B2B-Verkehr zulässig. Welche Wahl sinnvoll ist, hängt davon ab, an wen Sie rechnen. Was beide Formate gemeinsam haben Beide sind konform zur europäischen Norm EN 16931, die den Aufbau elektronischer Rechnungen standardisiert. Das bedeutet: Beide enthalten dieselben Pflichtangaben in einer festgelegten Struktur, auch wenn die XML-Syntax unterschiedlich sein kann. Pflichtinhalte wie Rechnungsnummer, Rechnungsdatum, Positionen, Steuersätze und Beträge sind in beiden Varianten strukturiert hinterlegt – nicht nur als Text, sondern als maschinenlesbare Daten. ZUGFeRD: PDF mit eingebetteter XML ZUGFeRD ist ein hybrides Format. Die Rechnung besteht aus einem sichtbaren PDF (technisch PDF/A-3) und einer eingebetteten CII-XML-Datei. Wer das Dokument öffnet, sieht eine normale, lesbare Rechnung. Im Hintergrund enthält die Datei dieselben Daten als strukturierte XML. Wichtig: Als E-Rechnung im Sinne der Pflicht gilt ZUGFeRD ab Version 2.0.1. Die Profile MINIMUM und BASIC-WL sind für die E-Rechnungspflicht nicht ausreichend – sie enthalten nicht alle Pflichtdaten der Norm. Sie benötigen mindestens das Profil EN 16931 (auch als COMFORT bezeichnet) oder höher. ZUGFeRD eignet sich besonders, wenn Ihre Rechnungen sowohl von Menschen gelesen als auch von Systemen verarbeitet werden. Der Empfänger kann die Rechnung sofort lesen – ohne spezielle Software – und gleichzeitig die XML-Daten automatisiert auslesen. XRechnung: Reine XML Die XRechnung ist eine reine XML-Datei ohne menschlich lesbares PDF. Sie ist der Standard für öffentliche Auftraggeber in Deutschland (B2G) und verwendet in vielen Fällen eine Leitweg-ID zur Identifikation der empfangenden Stelle. Wer an Behörden liefert, wird in der Regel XRechnung benötigen. Im B2B-Bereich ist XRechnung ebenfalls zulässig, aber weniger verbreitet, weil der Empfänger dann über eine Software verfügen muss, um die XML-Daten anzuzeigen. Entscheidungshilfe: Welches Format wann? Empfänger Empfohlenes Format Hinweis Firma (B2B), keine Präferenz ZUGFeRD (EN 16931/COMFORT) Lesbar für Mensch und Maschine Behörde / öffentliche Hand (B2G) XRechnung Meist Pflicht, oft mit Leitweg-ID Empfänger wünscht XRechnung XRechnung Format des Empfängers beachten Empfänger wünscht ZUGFeRD ZUGFeRD (ab 2.0.1, COMFORT) Profil prüfen Unsicher, welcher Standard gilt Beim Empfänger nachfragen Nicht zwei Rechnungen für denselben Vorgang senden Was sollten Sie tun? Wenn Sie Rechnungen sowohl im B2B- als auch im B2G-Bereich stellen, empfiehlt es sich, beide Formate produzieren zu können. Die gute Nachricht: Sie müssen keine XML-Datei von Hand schreiben. KiteLedger wandelt eine vorhandene PDF-Rechnung in beide Zielformate um: als ZUGFeRD-PDF (Profil EN 16931/COMFORT) oder als XRechnung mit Leitweg-ID. Der Ablauf: Sie laden Ihre bestehende PDF hoch, prüfen die erkannten Rechnungsdaten, korrigieren falls nötig und laden das geprüfte Ergebnis herunter. Vor dem Download führt KiteLedger eine technische Prüfung der XML gegen XSD und Schematron durch, inklusive Summenabgleich – das Ergebnis erhalten Sie als Prüfbericht. Drei Konvertierungen pro Kalendermonat sind kostenlos möglich, ohne Registrierung. FAQ Muss ich XRechnung verwenden, wenn ich nur an Privatpersonen liefere? Nein. Die E-Rechnungspflicht betrifft das inländische B2B-Geschäft (Geschäfte zwischen Unternehmen). Rechnungen an Verbraucher (B2C) sind nicht betroffen. Kann ich eine bestehende PDF-Rechnung einfach in XML umwandeln? Ja. Tools wie KiteLedger lesen die Daten aus einer PDF aus und erzeugen daraus eine konforme ZUGFeRD- oder XRechnung-Datei. Wichtig ist, dass das Ergebnis die volle EN 16931-Konformität erfüllt – ein reines PDF ohne eingebettete XML reicht nicht. Was passiert, wenn mein Kunde beides akzeptiert? Dann können Sie das Format wählen, das Ihrem internen Workflow am besten passt. ZUGFeRD hat den Vorteil, dass der Empfänger die Rechnung auch ohne E-Rechnungs-Software lesen kann. E-Rechnungspflicht 2027"
+    ],
+    [
+      "a",
+      "PDF umwandeln"
+    ],
+    [
+      "p",
+      "Hinweis: keine Steuer- oder Rechtsberatung."
+    ],
+    [
+      "a",
+      "Impressum"
+    ],
+    [
+      "a",
+      "Datenschutz"
+    ],
+    [
+      "a",
+      "AGB"
+    ],
+    [
+      "a",
+      "AVV"
+    ],
+    [
+      "a",
+      "Kontakt"
+    ],
+    [
+      "a",
+      "Über KiteLedger"
+    ],
+    [
+      "a",
+      "API-Dokumentation"
+    ],
+    [
+      "a",
+      "Sicherheit"
+    ],
+    [
+      "a",
+      "ZUGFeRD-Rechnung erstellen"
+    ],
+    [
+      "a",
+      "Leitweg-ID"
+    ],
+    [
+      "a",
+      "E-Rechnung prüfen"
+    ]
+  ],
+  "https://kiteledger.de/ratgeber/e-rechnung-empfangen": [
+    [
+      "li",
+      "E-Rechnung empfangen und lesen: XRechnung und ZUGFeRD öffnen KiteLedger So funktioniert&#x27;s Preise FAQ Ratgeber E-Rechnung prüfen PDF zu ZUGFeRD Sprache de en Ratgeber E-Rechnung empfangen und lesen: XRechnung und ZUGFeRD öffnen Seit dem 1. Januar 2025 sind alle Unternehmen in Deutschland verpflichtet, E-Rechnungen empfangen zu können – unabhängig von der Größe, der Rechtsform oder ob Sie Kleinunternehmer nach § 19 UStG sind. Diese Pflicht gilt für das Inlands-B2B-Geschäft. Wer eine Rechnung erhält, muss sie auch prüfen und aufbewahren können, genau wie eine Papierrechnung. Doch was ist, wenn die Rechnung als XRechnung oder ZUGFeRD ankommt und Sie bisher nur Papier- oder PDF-Rechnungen gewohnt sind? Dieser Ratgeber erklärt, wie Sie E-Rechnungen empfangen, lesen und korrekt archivieren. Was ist eine E-Rechnung – und was nicht? Eine E-Rechnung ist eine Rechnung in einem strukturierten elektronischen Format, das maschinell lesbar ist. Die europäische Norm EN 16931 legt fest, welche Datenfelder enthalten sein müssen und wie sie strukturiert sind. Ein normales PDF, das Sie per E-Mail erhalten haben, ist keine E-Rechnung – auch wenn es optisch eine Rechnung darstellt. Erst wenn die Rechnungsdaten als strukturierte XML vorliegen (als eigene Datei oder in das PDF eingebettet), liegt eine E-Rechnung vor. Die zwei wichtigsten Formate in Deutschland sind XRechnung und ZUGFeRD . Beide basieren auf EN 16931, unterscheiden sich aber im Aufbau: XRechnung ist eine reine XML-Datei. Sie enthält alle Rechnungsdaten in strukturierter Form, ist aber für Menschen ohne Viewer nicht bequem lesbar. Wer eine XRechnung erhält, braucht eine Software, die das XML parsen und anzeigen kann."
+    ],
+    [
+      "li",
+      "ZUGFeRD (ab Version 2.0.1) ist ein PDF mit einer eingebetteten XML-Datei. Das PDF können Sie wie eine normale Rechnung lesen und ausdrucken. Maßgeblich ist die XML; das PDF ist nur die lesbare Ansicht."
+    ],
+    [
+      "h2",
+      "Empfangsweg: ein E-Mail-Postfach reicht"
+    ],
+    [
+      "p",
+      "Es gibt keine zentrale staatliche Empfangsinstanz für E-Rechnungen. Unternehmen können den Empfangsweg selbst bestimmen. In der Praxis bedeutet das: Ein ganz normales E-Mail-Postfach reicht aus, um E-Rechnungen zu empfangen. Sie müssen keine spezielle Software installieren, um E-Rechnungen überhaupt zu erhalten. Um den Inhalt zu prüfen und die Rechnung zu archivieren, brauchen Sie mindestens einen Viewer oder eine Buchhaltungssoftware, die E-Rechnungen verarbeiten kann."
+    ],
+    [
+      "h2",
+      "Möglichkeiten zum Anzeigen von E-Rechnungen"
+    ],
+    [
+      "p",
+      "Wie Sie eine eingehende E-Rechnung öffnen, hängt davon ab, welche Software Sie bereits nutzen:"
+    ],
+    [
+      "li",
+      "Buchhaltungssoftware: Viele moderne Buchhaltungsprogramme können XRechnungen und ZUGFeRD-Rechnungen automatisch einlesen, die Daten übernehmen und die Rechnung archivieren. Wenn Ihre Software dies unterstützt, ist das der einfachste Weg."
+    ],
+    [
+      "li",
+      "Kostenlose Viewer: Es gibt kostenlose Viewer-Tools, mit denen Sie eine XRechnung öffnen und den Inhalt lesen können, ohne eine teure Software zu kaufen. Diese Viewer zeigen Ihnen die Rechnungsdaten in einer lesbaren Form an."
+    ],
+    [
+      "li",
+      "ZUGFeRD-PDFs: Diese können Sie in jedem gängigen PDF-Reader öffnen. Der lesbare Teil der Rechnung ist sofort sichtbar. Für einen schnellen Blick reicht das PDF. Maßgeblich für die Buchung ist aber die eingebettete XML; PDF-Ansicht und XML sollten übereinstimmen."
+    ],
+    [
+      "h2",
+      "Eingehende Rechnung prüfen"
+    ],
+    [
+      "p",
+      "Bevor Sie eine eingehende E-Rechnung buchen, sollten Sie einige Checks durchführen – genau wie bei einer Papierrechnung:"
+    ],
+    [
+      "li",
+      "Rechnungsdaten vollständig? Prüfen Sie, ob Verkäufer, Käufer, Rechnungsdatum, Rechnungsnummer, Leistungsdatum bzw. Leistungszeitraum, Positionen, Nettopreise, Steuersätze und Bruttobetrag vorhanden sind."
+    ],
+    [
+      "li",
+      "Steuern korrekt? Kontrollieren Sie, ob die ausgewiesene Umsatzsteuer den Positionen zugeordnet ist und ob die Steuersätze plausibel sind."
+    ],
+    [
+      "li",
+      "Summenabgleich: Addieren Sie die Positionen und prüfen Sie, ob die Summen mit dem Rechnungsbetrag übereinstimmen."
+    ],
+    [
+      "li",
+      "Formale Anforderungen: Bei XRechnung und ZUGFeRD kann eine technische Prüfung der XML gegen die zugrunde liegenden Schemata (XSD und Schematron) Aufschluss darüber geben, ob die Rechnung syntaktisch korrekt ist."
+    ],
+    [
+      "h2",
+      "Archivierung: 8 Jahre im Originalformat"
+    ],
+    [
+      "p",
+      "E-Rechnungen unterliegen denselben Aufbewahrungspflichten wie Papierrechnungen. Rechnungen sind 8 Jahre aufzubewahren (§ 14b UStG, § 147 AO); wie das geschehen muss, regeln die GoBD. Wichtig: Die Rechnung muss im Originalformat archiviert werden. Bei einer XRechnung ist das die XML-Datei, bei einer ZUGFeRD-Rechnung ist das das PDF mit der eingebetteten XML. Ein Ausdruck der Rechnung auf Papier reicht nicht aus."
+    ],
+    [
+      "p",
+      "Das bedeutet konkret: Sie brauchen ein Ablagesystem, das die Originaldateien (XML oder ZUGFeRD-PDF) langfristig speichert. Viele Buchhaltungssoftware-Lösungen bieten eine solch konforme Archivierung. Wenn Sie keine solche Lösung nutzen, sollten Sie sicherstellen, dass Ihre Dateiablage die Dateien in der Originalform bewahrt und nicht konvertiert."
+    ],
+    [
+      "h2",
+      "KiteLedger: E-Rechnungen selbst erstellen"
+    ],
+    [
+      "p",
+      "Wenn Sie nicht nur E-Rechnungen empfangen, sondern auch eigene Rechnungen im korrekten Format ausstellen müssen, können Sie KiteLedger (kiteledger.de) nutzen. KiteLedger wandelt eine bestehende PDF-Rechnung in eine ZUGFeRD-Rechnung um (Profil EN 16931, COMFORT; optional XRechnung mit Leitweg-ID) und prüft die XML vor dem Download gegen XSD und Schematron. Kostenlos sind 3 Konvertierungen pro Kalendermonat ohne Registrierung möglich. KiteLedger ist kein Viewer zum Öffnen eingehender E-Rechnungen – es ist ein Werkzeug, um Ihre eigenen Ausgangsrechnungen in ein E-Rechnungsformat zu bringen."
+    ],
+    [
+      "h2",
+      "FAQ"
+    ],
+    [
+      "p",
+      "Muss ich als Kleinunternehmer E-Rechnungen empfangen können? Ja. Die Empfangspflicht gilt seit dem 1. Januar 2025 für alle Unternehmen in Deutschland, unabhängig von der Umsatzsteuerpflicht oder der Rechtsform. Kleinunternehmer nach § 19 UStG sind von der Ausstellungs pflicht ausgenommen, aber nicht von der Empfangspflicht."
+    ],
+    [
+      "p",
+      "Kann ich eine XRechnung einfach per Doppelklick öffnen? Nein. Eine XRechnung ist eine reine XML-Datei und wird von einem normalen PDF-Reader oder Textverarbeitungsprogramm nicht als Rechnung angezeigt. Sie brauchen einen Viewer oder eine Software, die XRechnungen parsen und anzeigen kann."
+    ],
+    [
+      "p",
+      "Wie viele Jahre muss ich eine E-Rechnung aufbewahren? 8 Jahre (§ 14b UStG, § 147 AO). Die Aufbewahrung muss im Originalformat erfolgen – also die XML-Datei bei einer XRechnung oder das PDF mit eingebetteter XML bei einer ZUGFeRD-Rechnung. Ein Ausdruck reicht nicht aus."
+    ],
+    [
+      "a",
+      "E-Rechnungspflicht 2027"
+    ],
+    [
+      "a",
+      "PDF umwandeln"
+    ],
+    [
+      "p",
+      "Hinweis: keine Steuer- oder Rechtsberatung."
+    ],
+    [
+      "a",
+      "Impressum"
+    ],
+    [
+      "a",
+      "Datenschutz"
+    ],
+    [
+      "a",
+      "AGB"
+    ],
+    [
+      "a",
+      "AVV"
+    ],
+    [
+      "a",
+      "Kontakt"
+    ],
+    [
+      "a",
+      "Über KiteLedger"
+    ],
+    [
+      "a",
+      "API-Dokumentation"
+    ],
+    [
+      "a",
+      "Sicherheit"
+    ],
+    [
+      "a",
+      "ZUGFeRD-Rechnung erstellen"
+    ],
+    [
+      "a",
+      "Leitweg-ID"
+    ],
+    [
+      "a",
+      "E-Rechnung prüfen"
+    ]
+  ],
+  "https://kiteledger.de/ratgeber/e-rechnung-archivieren": [
+    [
+      "li",
+      "E-Rechnungen richtig archivieren (GoBD) KiteLedger So funktioniert&#x27;s Preise FAQ Ratgeber E-Rechnung prüfen PDF zu ZUGFeRD Sprache de en Ratgeber E-Rechnungen richtig archivieren (GoBD) Warum die Aufbewahrungsfrist 8 Jahre beträgt Rechnungen sind Buchungsbelege. Die gesetzliche Aufbewahrungsfrist dafür beträgt 8 Jahre (§ 147 AO, § 14b UStG) – gerechnet ab dem Ende des Kalenderjahres, in dem die Rechnung ausgestellt bzw. empfangen wurde. Wie elektronisch aufbewahrt werden muss, regeln die GoBD (Grundsätze zur ordnungsmäßigen Führung und Aufbewahrung von Büchern, Aufzeichnungen und Unterlagen in elektronischer Form sowie zum Datenzugriff). Das gilt für ausgehende und eingehende Rechnungen gleichermaßen. Das Originalformat ist Pflicht Das ist der Punkt, an dem viele Unternehmen scheitern: Eine E-Rechnung muss im Originalformat archiviert werden. Bei einer XRechnung ist das die XML-Datei. Bei einer ZUGFeRD-Rechnung ist das die Hybrid-PDF, die die XML eingebettet enthält. Was nicht ausreicht: Ein Ausdruck der E-Rechnung auf Papier"
+    ],
+    [
+      "li",
+      "Ein Screenshot oder eine Bilddatei (PNG, JPG)"
+    ],
+    [
+      "li",
+      "Eine vom Rechnungsprogramm konvertierte oder &quot;vereinfachte&quot; Fassung"
+    ],
+    [
+      "p",
+      "Der Grund: Nur im Originalformat ist die Rechnung gleichzeitig unveränderbar, maschinell auswertbar und auditierbar . Genau das verlangt die GoBD."
+    ],
+    [
+      "h2",
+      "Vier Anforderungen aus den GoBD, einfach erklärt"
+    ],
+    [
+      "p",
+      "Jede archivierte Rechnung sollte diese Bedingungen erfüllen:"
+    ],
+    [
+      "li",
+      "Unveränderbar: Nach der Ablage darf der Inhalt nicht mehr verändert werden. Kein nachträgliches Korrigieren in der Ablage."
+    ],
+    [
+      "li",
+      "Maschinell auswertbar: Die Aufbewahrungsformate müssen so strukturiert sein, dass sie bei einer Betriebsprüfung automatisch ausgelesen werden können."
+    ],
+    [
+      "li",
+      "Auffindbar: Sie müssen innerhalb angemessener Zeit auf jede einzelne Rechnung zugreifen können – sortiert nach Datum, Kunde, Betrag oder anderen Kriterien."
+    ],
+    [
+      "li",
+      "Vollständig: Der Inhalt muss vollständig und lesbar sein, inklusive aller Positionen, Steuerangaben und Metadaten."
+    ],
+    [
+      "h2",
+      "Praktische Tipps für die Ablage"
+    ],
+    [
+      "p",
+      "Feste Ordnerstruktur festlegen. Ein bewährtes Muster: Jahr &gt; Monat &gt; Kunde oder Rechnungsnummer. Wichtig ist, dass die Struktur logisch bleibt und auch in 8 Jahren noch verständlich ist."
+    ],
+    [
+      "p",
+      "Einheitliche Dateinamen verwenden. Zum Beispiel: 2027-03_MuellerGmbH_R-2027-0042.xml . Das erleichtert die Suche und verhindert Verwechslungen."
+    ],
+    [
+      "p",
+      "Backup ernst nehmen. Die Aufbewahrung muss auch einen Ausfall von Hardware überstehen. Eine regelmäßige Sicherung, etwa bei einem externen Backup-Dienst oder als zweite physische Kopie, ist dringend zu empfehlen."
+    ],
+    [
+      "p",
+      "Verfahrensdokumentation erstellen. Die GoBD verlangen, dass Sie dokumentieren, wie Sie Bücher und Belege elektronisch führen und aufbewahren. Das klingt aufwendiger als es ist: Für kleine Betriebe genügt oft eine kurze, aber vollständige Beschreibung Ihres Archivierungsverfahrens."
+    ],
+    [
+      "p",
+      "Empfang und Versand gleich behandeln. Viele Unternehmen archivieren eingehende E-Rechnungen sorgfältig, vergessen aber die ausgehenden. Beides sind Buchungsbelege – beide brauchen 8 Jahre Aufbewahrung im Originalformat."
+    ],
+    [
+      "h2",
+      "Was bedeutet das für Ihr Rechnungsprogramm?"
+    ],
+    [
+      "p",
+      "Wenn Sie derzeit Rechnungen in Word, Excel oder einem einfachen Buchhaltungsprogramm erstellen, prüfen Sie jetzt: Kann Ihr Programm E-Rechnungen im Originalformat speichern? Wenn nicht, brauchen Sie entweder ein anderes Programm oder ein Tool, das Ihre bestehenden PDF-Rechnungen in ein E-Rechnungsformat bringt – zum Beispiel KiteLedger, das aus einer PDF-Rechnung eine ZUGFeRD-Datei (EN 16931) erstellt. Archivieren müssen Sie die Datei anschließend selbst."
+    ],
+    [
+      "p",
+      "Hinweis: Dieser Artikel ist allgemeine Information und keine Steuerberatung. Klären Sie Einzelfragen mit Ihrer Steuerberatung."
+    ],
+    [
+      "h2",
+      "Häufige Fragen"
+    ],
+    [
+      "p",
+      "Muss ich auch eine empfangene E-Rechnung 8 Jahre aufbewahren? Ja. Sowohl gesendete als auch empfangene Rechnungen sind Buchungsbelege und unterliegen der gleichen 8-jährigen Aufbewahrungsfrist."
+    ],
+    [
+      "p",
+      "Reicht ein PDF-Ausdruck der E-Rechnung als Archiv? Nein. Bei einer XRechnung brauchen Sie die XML-Datei, bei einer ZUGFeRD-Rechnung die vollständige Hybrid-PDF mit eingebetteter XML. Ein reiner Ausdruck oder eine Bilddatei erfüllt die GoBD-Anforderungen nicht."
+    ],
+    [
+      "p",
+      "Gilt die Aufbewahrungspflicht auch für Kleinunternehmer? Ja. Die Aufbewahrungspflicht für Rechnungen gilt auch für Kleinunternehmer nach § 19 UStG."
+    ],
+    [
+      "a",
+      "E-Rechnungspflicht 2027"
+    ],
+    [
+      "a",
+      "PDF umwandeln"
+    ],
+    [
+      "p",
+      "Hinweis: keine Steuer- oder Rechtsberatung."
+    ],
+    [
+      "a",
+      "Impressum"
+    ],
+    [
+      "a",
+      "Datenschutz"
+    ],
+    [
+      "a",
+      "AGB"
+    ],
+    [
+      "a",
+      "AVV"
+    ],
+    [
+      "a",
+      "Kontakt"
+    ],
+    [
+      "a",
+      "Über KiteLedger"
+    ],
+    [
+      "a",
+      "API-Dokumentation"
+    ],
+    [
+      "a",
+      "Sicherheit"
+    ],
+    [
+      "a",
+      "ZUGFeRD-Rechnung erstellen"
+    ],
+    [
+      "a",
+      "Leitweg-ID"
+    ],
+    [
+      "a",
+      "E-Rechnung prüfen"
+    ]
+  ],
+  "https://kiteledger.de/ratgeber/e-rechnung-handwerk": [
+    [
+      "li",
+      "E-Rechnung im Handwerk: Was Betriebe 2027 und 2028 wissen müssen KiteLedger So funktioniert&#x27;s Preise FAQ Ratgeber E-Rechnung prüfen PDF zu ZUGFeRD Sprache de en Ratgeber E-Rechnung im Handwerk: Was Betriebe 2027 und 2028 wissen müssen Ab wann gilt was? Die E-Rechnungspflicht kommt in zwei Stufen. Seit dem 1. Januar 2025 müssen alle Unternehmen in Deutschland E-Rechnungen empfangen können – auch Kleinunternehmer. Das heißt: Wenn Ihnen ein Lieferant oder Geschäftskunde eine E-Rechnung schickt, müssen Sie diese annehmen und verarbeiten können. Beim Versenden sieht es anders aus. Ab dem 1. Januar 2027 gilt die Pflicht, E-Rechnungen im inländischen B2B-Geschäft auszustellen, wenn Ihr Umsatz im Vorjahr mehr als 800.000 Euro betrug. Ab dem 1. Januar 2028 dann für alle Unternehmen – unabhängig von der Umsatzhöhe. Wer ist ausgenommen? Nicht jeder Handwerksbetrieb ist direkt von der Ausstellungspflicht betroffen: Kleinunternehmer nach § 19 UStG müssen keine E-Rechnungen ausstellen, wohl aber empfangen können."
+    ],
+    [
+      "li",
+      "Kleinbetragsrechnungen bis 250 Euro (brutto) sind von der Pflicht ausgenommen."
+    ],
+    [
+      "li",
+      "Rechnungen an Privatkunden (B2C) sind nicht betroffen – wenn Sie also ausschließlich Endkunden verrechnen, ändert sich für Sie beim Ausstellen zunächst nichts."
+    ],
+    [
+      "h2",
+      "Typische Fälle im Handwerksbetrieb"
+    ],
+    [
+      "p",
+      "Rechnung an einen Privatkunden: Ein Schreiner stellt einer Familie eine Rechnung für den Einbau einer Küche. Das ist B2C – keine E-Rechnungspflicht."
+    ],
+    [
+      "p",
+      "Rechnung an ein Gewerbeunternehmen: Derselbe Schreiner liefert Einbaumöbel an ein Bürogebäude. Das ist B2B – ab 2027 (bei Umsatz über 800.000 €) oder ab 2028 (alle) müssen Sie eine E-Rechnung ausstellen."
+    ],
+    [
+      "p",
+      "Rechnung an einen öffentlichen Auftraggeber: Baufirmen, die für Kommunen oder Bundesbehörden arbeiten, benötigen in der Regel die XRechnung mit Leitweg-ID. Hier lohnt es sich, die Anforderungen frühzeitig zu klären."
+    ],
+    [
+      "h2",
+      "Was tun, wenn Rechnungen in Word oder Excel entstehen?"
+    ],
+    [
+      "p",
+      "Viele Handwerksbetriebe erstellen Rechnungen weiterhin in Word, Excel oder einem einfachen Programmpaket. Diese Programme geben in der Regel keine strukturierten E-Rechnungsformate aus. Eine XRechnung oder ZUGFeRD-Rechnung zu erzeugen, ist damit ohne Zusatzwerkzeug nicht möglich."
+    ],
+    [
+      "p",
+      "Eine praktische Lösung: Sie erstellen die Rechnung wie gewohnt als PDF und wandeln sie anschließend in ein E-Rechnungsformat um. KiteLedger (kiteledger.de) macht genau das – Sie laden eine bestehende PDF-Rechnung hoch, das Tool liest die Rechnungsdaten aus (Verkäufer, Käufer, Positionen, Beträge, Steuer, Bankverbindung), Sie prüfen und korrigieren das Ergebnis, und laden dann die ZUGFeRD-PDF herunter. Vor dem Download führt KiteLedger eine technische Prüfung der XML gegen XSD und Schematron durch, inklusive Summenabgleich. Das Ergebnis erhalten Sie als Prüfbericht."
+    ],
+    [
+      "p",
+      "Der kostenlose Plan umfasst 3 Konvertierungen pro Kalendermonat, ohne Registrierung. Bezahlpläne sind Einmalkäufe ohne automatische Verlängerung (ab 0,90 € pro Dokument)."
+    ],
+    [
+      "h2",
+      "Was zählt als E-Rechnung?"
+    ],
+    [
+      "p",
+      "Eine E-Rechnung ist eine Rechnung in einem strukturierten elektronischen Format nach der europäischen Norm EN 16931. Ein normales PDF – auch per E-Mail – ist keine E-Rechnung. Gültige Formate sind:"
+    ],
+    [
+      "li",
+      "XRechnung: reines XML, für Menschen ohne Viewer nicht direkt lesbar."
+    ],
+    [
+      "li",
+      "ZUGFeRD ab Version 2.0.1: ein PDF mit eingebetteter XML. Das PDF ist für Menschen lesbar, maßgeblich für die Verarbeitung ist aber die XML. Die Profile MINIMUM und BASIC-WL reichen für die Pflicht nicht aus."
+    ],
+    [
+      "h2",
+      "Archivierung: 8 Jahre im Originalformat"
+    ],
+    [
+      "p",
+      "E-Rechnungen müssen im Originalformat aufbewahrt werden – also die XML-Datei bzw. die ZUGFeRD-PDF mit eingebetteter XML. Die Aufbewahrungsfrist beträgt 8 Jahre (GoBD). Ein Ausdruck auf Papier reicht als Aufbewahrung nicht aus. Stellen Sie also sicher, dass Ihre Ablage oder Buchhaltungssoftware das kann, bevor die Pflicht greift."
+    ],
+    [
+      "h2",
+      "FAQ"
+    ],
+    [
+      "p",
+      "Muss mein Handwerksbetrieb 2027 schon E-Rechnungen ausstellen? Nur wenn Ihr Vorjahresumsatz über 800.000 Euro lag. Kleinunternehmer nach § 19 UStG sind von der Ausstellungspflicht ausgenommen. Ab 2028 gilt die Pflicht für alle Unternehmen im inländischen B2B."
+    ],
+    [
+      "p",
+      "Kann ich eine Word- oder Excel-Rechnung nicht einfach als PDF verschicken? Ein PDF ist keine E-Rechnung, weil das strukturierte XML-Format fehlt. Im Jahr 2027 dürfen Betriebe bis 800.000 Euro Vorjahresumsatz noch Papierrechnungen oder – mit Zustimmung des Empfängers – PDF-Rechnungen schicken. Ab 2028 brauchen Sie im inländischen B2B ein gültiges Format wie ZUGFeRD oder XRechnung – entweder direkt aus dem Rechnungsprogramm oder mit einem Konvertierungstool wie KiteLedger."
+    ],
+    [
+      "p",
+      "Wie lange muss ich E-Rechnungen aufbewahren? 8 Jahre im Originalformat (GoBD). Das bedeutet: die XML-Datei oder die ZUGFeRD-PDF mit eingebetteter XML. Ein Ausdruck reicht nicht."
+    ],
+    [
+      "a",
+      "E-Rechnungspflicht 2027"
+    ],
+    [
+      "a",
+      "PDF umwandeln"
+    ],
+    [
+      "p",
+      "Hinweis: keine Steuer- oder Rechtsberatung."
+    ],
+    [
+      "a",
+      "Impressum"
+    ],
+    [
+      "a",
+      "Datenschutz"
+    ],
+    [
+      "a",
+      "AGB"
+    ],
+    [
+      "a",
+      "AVV"
+    ],
+    [
+      "a",
+      "Kontakt"
+    ],
+    [
+      "a",
+      "Über KiteLedger"
+    ],
+    [
+      "a",
+      "API-Dokumentation"
+    ],
+    [
+      "a",
+      "Sicherheit"
+    ],
+    [
+      "a",
+      "ZUGFeRD-Rechnung erstellen"
+    ],
+    [
+      "a",
+      "Leitweg-ID"
+    ],
+    [
+      "a",
+      "E-Rechnung prüfen"
+    ]
+  ],
+  "https://kiteledger.de/so-funktionierts": [
+    [
+      "li",
+      "So funktioniert KiteLedger | KiteLedger KiteLedger So funktioniert&#x27;s Preise FAQ Ratgeber E-Rechnung prüfen PDF zu ZUGFeRD Sprache de en So funktioniert KiteLedger KiteLedger wandelt Ihre bestehende PDF-Rechnung in eine E-Rechnung im ZUGFeRD-Format um – in drei Schritten, direkt im Browser. Schritt 1: PDF hochladen Ziehen Sie Ihre vorhandene PDF-Rechnung per Drag &amp; Drop in das Upload-Feld auf kiteledger.de. Es funktioniert ohne Registrierung: Sie laden das Dokument hoch und starten direkt. Die 3 kostenlosen Konvertierungen pro Kalendermonat stehen jedem zur Verfügung."
+    ],
+    [
+      "li",
+      "Schritt 2: Rechnungsdaten prüfen und korrigieren KiteLedger liest automatisch die wichtigsten Rechnungsdaten aus Ihrem PDF: Verkäufer, Käufer, Positionsangaben, Beträge, Steuer und Bankverbindung. Sie sehen alle erkannten Felder und können sie prüfen, ergänzen oder korrigieren, bevor die E-Rechnung erzeugt wird. So stellen Sie sicher, dass jede Information exakt stimmt."
+    ],
+    [
+      "li",
+      "Schritt 3: ZUGFeRD-PDF herunterladen Nach Ihrer Bestätigung erzeugt KiteLedger eine ZUGFeRD-PDF im Profil EN 16931 (COMFORT). Diese enthält ein lesbares PDF und eine eingebettete XML-Struktur nach CII-Standard. Optional können Sie auch ein XRechnung-Profil mit Leitweg-ID erzeugen. Die fertige Datei steht sofort zum Download bereit."
+    ],
+    [
+      "h2",
+      "Was geprüft wird"
+    ],
+    [
+      "p",
+      "Vor dem Download führt KiteLedger eine technische Prüfung Ihrer E-Rechnung durch: Die XML-Struktur wird gegen das offizielle XSD-Schema validiert, Schematron-Regeln prüfen die geschäftlichen Konsistenzen, und ein Summenabgleich kontrolliert, ob Positionen, Zwischensumme, Steuer und Gesamtbetrag rechnerisch korrekt sind. Das Ergebnis erhalten Sie als Prüfbericht. Bitte beachten: Eine unabhängige PDF/A-3-Konformitätsprüfung bietet KiteLedger nicht an."
+    ],
+    [
+      "h2",
+      "Was Sie bekommen"
+    ],
+    [
+      "p",
+      "Sie erhalten eine ZUGFeRD-PDF (EN 16931), die die Anforderungen an eine E-Rechnung erfüllt, sofern die Rechnungsdaten vollständig und korrekt sind. Abhängig von Ihrem Plan können Sie zusätzlich einen DATEV-CSV-Export (SKR03/04) nutzen, ein Verkäuferprofil speichern oder über die API konvertieren. Die Bezahlpläne sind einmalig und verlängern sich nicht automatisch."
+    ],
+    [
+      "h2",
+      "Ihre Daten"
+    ],
+    [
+      "p",
+      "Gastvorgänge laufen 60 Minuten nach dem Upload ab. Angemeldete Konten behalten Ihre Dateien bis zu 30 Tage im Verlauf, danach werden sie entfernt."
+    ],
+    [
+      "a",
+      "PDF jetzt umwandeln →"
+    ],
+    [
+      "a",
+      "Impressum"
+    ],
+    [
+      "a",
+      "Datenschutz"
+    ],
+    [
+      "a",
+      "AGB"
+    ],
+    [
+      "a",
+      "AVV"
+    ],
+    [
+      "a",
+      "Kontakt"
+    ],
+    [
+      "a",
+      "Über KiteLedger"
+    ],
+    [
+      "a",
+      "API-Dokumentation"
+    ],
+    [
+      "a",
+      "Sicherheit"
+    ],
+    [
+      "a",
+      "ZUGFeRD-Rechnung erstellen"
+    ],
+    [
+      "a",
+      "Leitweg-ID"
+    ],
+    [
+      "a",
+      "E-Rechnung prüfen"
+    ]
+  ],
+  "https://kiteledger.de/preise": [
+    [
+      "li",
+      "Preise für ZUGFeRD und XRechnung | KiteLedger KiteLedger So funktioniert&#x27;s Preise FAQ Ratgeber E-Rechnung prüfen PDF zu ZUGFeRD Sprache de en Klar kalkuliert Preise Wählen Sie das Kontingent, das zu Ihren Dokumenten passt. Kostenlos 0,00 € 3 Konvertierungen pro Kalendermonat Kostenlos starten Einzeln 0,90 € 1 Credit pro Dokument Checkout wird geprüft … Nur für Unternehmer (§ 14 BGB). Mit Klick auf „Jetzt kaufen&quot; gelten unsere AGB (/agb) und der AV-Vertrag (/avv). Starter 4,90 € 20 Dokumente in 30 Tagen Checkout wird geprüft … Nur für Unternehmer (§ 14 BGB). Mit Klick auf „Jetzt kaufen&quot; gelten unsere AGB (/agb) und der AV-Vertrag (/avv). Pro 9,90 € 150 Dokumente in 30 Tagen Checkout wird geprüft … Nur für Unternehmer (§ 14 BGB). Mit Klick auf „Jetzt kaufen&quot; gelten unsere AGB (/agb) und der AV-Vertrag (/avv). Business 19,90 € 250 Dokumente in 30 Tagen Checkout wird geprüft … Nur für Unternehmer (§ 14 BGB). Mit Klick auf „Jetzt kaufen&quot; gelten unsere AGB (/agb) und der AV-Vertrag (/avv). In allen Plänen enthalten: Dokumente (Rechnungen erstellen oder PDFs umwandeln)"
+    ],
+    [
+      "li",
+      "XRechnung-Profil mit Leitweg-ID"
+    ],
+    [
+      "li",
+      "Prüfbericht für Konvertierungen"
+    ],
+    [
+      "li",
+      "DATEV-CSV-Export mit SKR03/04"
+    ],
+    [
+      "li",
+      "Gespeichertes Verkäuferprofil"
+    ],
+    [
+      "li",
+      "API-Zugang"
+    ],
+    [
+      "p",
+      "Gemäß § 19 UStG wird keine Umsatzsteuer berechnet. Kein Abo: Sie zahlen einmal, nichts verlängert sich automatisch."
+    ],
+    [
+      "a",
+      "Zurück zum Konverter"
+    ],
+    [
+      "a",
+      "Impressum"
+    ],
+    [
+      "a",
+      "Datenschutz"
+    ],
+    [
+      "a",
+      "AGB"
+    ],
+    [
+      "a",
+      "AVV"
+    ],
+    [
+      "a",
+      "Kontakt"
+    ],
+    [
+      "a",
+      "Über KiteLedger"
+    ],
+    [
+      "a",
+      "API-Dokumentation"
+    ],
+    [
+      "a",
+      "Sicherheit"
+    ],
+    [
+      "a",
+      "ZUGFeRD-Rechnung erstellen"
+    ],
+    [
+      "a",
+      "Leitweg-ID"
+    ],
+    [
+      "a",
+      "E-Rechnung prüfen"
+    ]
+  ],
+  "https://kiteledger.de/pdf-rechnung-in-e-rechnung-umwandeln": [
+    [
+      "li",
+      "PDF-Rechnung in E-Rechnung umwandeln – kostenlos | KiteLedger KiteLedger So funktioniert&#x27;s Preise FAQ Ratgeber E-Rechnung prüfen PDF zu ZUGFeRD Sprache de en KiteLedger Ratgeber PDF-Rechnung in E-Rechnung umwandeln Eine Rechnung als PDF per E-Mail zu verschicken, ist keine E-Rechnung – sondern weiterhin eine herkömmliche Rechnung im PDF-Format. Ab dem 1. Januar 2027 müssen Unternehmen mit mehr als 800.000 € Vorjahresumsatz im inländischen B2B-Geschäft E-Rechnungen im strukturierten Format ausstellen, ab 2028 alle. Wenn Sie Ihre Rechnungen in Word, Excel oder einem einfachen Rechnungsprogramm erstellen, hilft KiteLedger dabei, aus dem bestehenden PDF eine konforme E-Rechnung zu machen. So funktioniert es in 3 Schritten 1. PDF hochladen. Sie ziehen Ihre bestehende PDF-Rechnung per Drag &amp; Drop in das Tool unter kiteledger.de. Keine Registrierung nötig. 2. Daten prüfen, ergänzen oder korrigieren. KiteLedger liest die Rechnungsdaten aus Ihrem PDF – Verkäufer, Käufer, Positionen, Beträge, Steuer und Bankverbindung. Sie kontrollieren das Ergebnis und können einzelne Felder anpassen, falls die automatische Erkennung etwas nicht richtig erfasst hat. 3. E-Rechnung herunterladen. Nach Ihrer Bestätigung laden Sie die konvertierte ZUGFeRD-PDF herunter. Diese enthält die strukturierte XML-Datenkomponente im Profil EN 16931 (COMFORT). Vor dem Download führt KiteLedger eine technische Prüfung durch: Die XML wird gegen XSD und Schematron validiert, die Summen werden abgeglichen. Das Ergebnis erhalten Sie als Prüfbericht mit herunter. Optional können Sie auch ein XRechnung-Profil mit Leitweg-ID generieren, falls Sie im B2G-Bereich Rechnungen stellen. Was Sie erhalten Format: ZUGFeRD-PDF – ein herkömmliches PDF mit eingebetteter CII-XML nach EN 16931. Das PDF bleibt für Menschen lesbar, die XML-Komponente erfüllt die europäischen Anforderungen an eine E-Rechnung."
+    ],
+    [
+      "li",
+      "Technische Prüfung: Vor jedem Download wird die XML gegen das XSD-Schema und Schematron-Regeln validiert. Zusätzlich wird ein Summenabgleich durchgeführt."
+    ],
+    [
+      "li",
+      "Prüfbericht: Sie erhalten ein dokumentiertes Prüfergebnis, das Sie als Nachweis der technischen Prüfung aufbewahren können."
+    ],
+    [
+      "p",
+      "Ehrliche Einordnung: Eine unabhängige PDF/A-3-Konformitätsprüfung bietet KiteLedger nicht an. Das Tool prüft die XML-Struktur und die rechnerische Korrektheit – nicht die PDF/A-3-Metadaten des umgebenden Dokuments."
+    ],
+    [
+      "h2",
+      "Was KiteLedger nicht macht"
+    ],
+    [
+      "li",
+      "Keine Buchhaltung – KiteLedger verbucht keine Rechnungen, keine EÜR, keine USt-Voranmeldung."
+    ],
+    [
+      "li",
+      "Keine Archivierung – Die Aufbewahrungspflicht (8 Jahre, § 147 AO / § 14b UStG) liegt bei Ihnen."
+    ],
+    [
+      "li",
+      "Kein Rechnungsversand – KiteLedger verschickt keine E-Mails oder Briefe."
+    ],
+    [
+      "li",
+      "Keine Steuerberatung – Das Tool konvertiert Formate; es prüft nicht, ob Ihre Rechnung steuerlich korrekt ist."
+    ],
+    [
+      "h2",
+      "Kosten"
+    ],
+    [
+      "p",
+      "Bezahlpläne sind Einmalkäufe – kein Abo, keine automatische Verlängerung. Wer höchstens drei E-Rechnungen pro Monat erstellt, kann dauerhaft kostenlos konvertieren. Bezahlpläne enthalten zusätzlich ein gespeichertes Verkäuferprofil und API-Zugang."
+    ],
+    [
+      "h2",
+      "Häufige Fragen"
+    ],
+    [
+      "p",
+      "Nein. Eine E-Rechnung muss in einem strukturierten elektronischen Format nach EN 16931 vorliegen – zum Beispiel XRechnung (reines XML) oder ZUGFeRD ab Version 2.0.1 (PDF mit eingebetteter XML). Ein normales PDF, egal wie es versendet wird, erfüllt diese Anforderung nicht."
+    ],
+    [
+      "p",
+      "KiteLedger konvertiert zu ZUGFeRD (Profil EN 16931 COMFORT) oder optional zu XRechnung mit Leitweg-ID. Welches Format Sie benötigen, hängt davon ab, wer Ihr Geschäftspartner ist: Im B2B-Bereich wird meist ZUGFeRD verwendet, öffentliche Auftraggeber verlangen häufig XRechnung."
+    ],
+    [
+      "p",
+      "Gastvorgänge (ohne Registrierung) werden nach 60 Minuten gelöscht. Angemeldete Konten behalten Dateien bis zu 30 Tage im Verlauf."
+    ],
+    [
+      "p",
+      "Nein. Drei Konvertierungen pro Kalendermonat stehen ohne Registrierung zur Verfügung."
+    ],
+    [
+      "p",
+      "Nein. KiteLedger konvertiert eine vorhandene PDF-Rechnung in ein E-Rechnungsformat. Wenn Ihr Rechnungsprogramm selbst keine ZUGFeRD- oder XRechnung-Ausgabe unterstützt, können Sie die fertige PDF-Rechnung daraus nachträglich konvertieren."
+    ],
+    [
+      "p",
+      "Hinweis: keine Steuer- oder Rechtsberatung."
+    ],
+    [
+      "p",
+      "Preise ansehen"
+    ],
+    [
+      "a",
+      "Impressum"
+    ],
+    [
+      "a",
+      "Datenschutz"
+    ],
+    [
+      "a",
+      "AGB"
+    ],
+    [
+      "a",
+      "AVV"
+    ],
+    [
+      "a",
+      "Kontakt"
+    ],
+    [
+      "a",
+      "Über KiteLedger"
+    ],
+    [
+      "a",
+      "API-Dokumentation"
+    ],
+    [
+      "a",
+      "Sicherheit"
+    ],
+    [
+      "a",
+      "ZUGFeRD-Rechnung erstellen"
+    ],
+    [
+      "a",
+      "Leitweg-ID"
+    ],
+    [
+      "a",
+      "E-Rechnung prüfen"
+    ]
+  ]
+}

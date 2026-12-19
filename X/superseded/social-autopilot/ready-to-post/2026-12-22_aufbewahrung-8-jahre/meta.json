@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-22",
+  "topic": "aufbewahrung-8-jahre",
+  "facts_used": [
+    "Retention 8 years in original format (§147 AO, §14b UStG)",
+    "A printout does not replace the original e-invoice",
+    "KiteLedger delivers ZUGFeRD PDF with embedded CII-XML and report"
+  ],
+  "status": "ready",
+  "assets": {
+    "instagram": "instagram.png",
+    "linkedin": "linkedin.png",
+    "tiktok": "tiktok.mp4"
+  }
+}

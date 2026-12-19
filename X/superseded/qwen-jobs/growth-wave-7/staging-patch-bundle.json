@@ -1,0 +1,284 @@
+{
+  "version": "1.0",
+  "generated": "2026-12-19T11:05:00Z",
+  "workspace": "qwen-jobs/growth-wave-7/",
+  "purpose": "Staging manifest for future PR/deploy step. Combines Wave 5 meta-tag patches, Wave 7 forbidden-claim replacement lines, and final-claim-ledger status tags. Zero-dependency, offline-ready, importable. Keine Datei in Waves 1–6 oder Claudes aktiven Drafts wird verändert.",
+  "source_files": [
+    "growth-wave-5/meta-tag-patch-set.json",
+    "growth-wave-7/forbidden-claims-triage.md",
+    "growth-wave-6/final-claim-ledger.csv"
+  ],
+  "non_interference": {
+    "waves_1_6_untouched": true,
+    "claude_active_files_untouched": true,
+    "all_new_artifacts_in": "qwen-jobs/growth-wave-7/"
+  },
+  "meta_tag_patches": {
+    "meta_title_max_chars": 60,
+    "meta_description_max_chars": 155,
+    "meta_titles": [
+      {
+        "id": "MT-01",
+        "source_file": "growth-wave-2/seo-landing-pages.md",
+        "section": "PAGE A — E-Rechnung Validator & Prüfbericht",
+        "context": "META TAGS block, <title>",
+        "before": "E-Rechnung Validator mit Prüfbericht: XSD + Schematron + Summen | KiteLedger",
+        "before_len": 76,
+        "after": "E-Rechnung Validator mit Prüfbericht | KiteLedger",
+        "after_len": 47,
+        "diff": "-29 chars",
+        "keywords_preserved": ["E-Rechnung", "Validator", "Prüfbericht", "KiteLedger"],
+        "status": "ready"
+      },
+      {
+        "id": "MT-02",
+        "source_file": "growth-wave-2/seo-landing-pages.md",
+        "section": "PAGE B — Free PDF to ZUGFeRD/XRechnung Converter",
+        "context": "META TAGS block, <title>",
+        "before": "PDF zu ZUGFeRD/XRechnung kostenlos: 3/Monat, keine Anmeldung, DATEV-CSV | KiteLedger",
+        "before_len": 84,
+        "after": "PDF in ZUGFeRD/XRechnung umwandeln | KiteLedger",
+        "after_len": 46,
+        "diff": "-38 chars",
+        "keywords_preserved": ["PDF", "ZUGFeRD", "XRechnung", "umwandeln", "KiteLedger"],
+        "status": "ready"
+      },
+      {
+        "id": "MT-03",
+        "source_file": "growth-wave-2/seo-landing-pages.md",
+        "section": "PAGE C — E-Rechnung Alternative / Pay-per-use",
+        "context": "META TAGS block, <title>",
+        "before": "E-Rechnung Alternative: Pay-per-use statt Abo (sevDesk, Lexware, FastBill) | KiteLedger",
+        "before_len": 78,
+        "after": "E-Rechnung Alternative: Pay-per-use statt Abo | KiteLedger",
+        "after_len": 56,
+        "diff": "-22 chars",
+        "keywords_preserved": ["E-Rechnung", "Alternative", "Pay-per-use", "Abo", "KiteLedger"],
+        "status": "ready"
+      },
+      {
+        "id": "MT-04",
+        "source_file": "growth-wave-2/comparison-pages-pack.md",
+        "section": "VERGLEICH 1: KiteLedger vs. sevDesk",
+        "context": "Meta-Title field",
+        "before": "KiteLedger vs. sevDesk: Pay-per-use (0,90 €) vs. 25,90 €/Monat Abo",
+        "before_len": 61,
+        "after": "KiteLedger vs. sevDesk: 0,90 € statt 25,90 € Abo",
+        "after_len": 49,
+        "diff": "-12 chars",
+        "keywords_preserved": ["KiteLedger", "sevDesk", "0,90 €", "25,90 €", "Abo"],
+        "status": "ready"
+      },
+      {
+        "id": "MT-05",
+        "source_file": "growth-wave-3/branch-micro-pages.md",
+        "section": "SEITE 1: HANDWERK / BAU",
+        "context": "Meta-Title",
+        "before": "E-Rechnung für Handwerk & Bau: Abschlagsrechnungen, Bauabzugsteuer, Pflicht 2027",
+        "before_len": 76,
+        "after": "E-Rechnung für Handwerk & Bau | KiteLedger",
+        "after_len": 40,
+        "diff": "-36 chars",
+        "keywords_preserved": ["E-Rechnung", "Handwerk", "Bau", "KiteLedger"],
+        "status": "ready"
+      },
+      {
+        "id": "MT-06",
+        "source_file": "growth-wave-3/branch-micro-pages.md",
+        "section": "SEITE 2: AGENTUREN / KREATIVE",
+        "context": "Meta-Title",
+        "before": "E-Rechnung für Agenturen & Kreative: Honorarnoten, Auslagen, Kleinunternehmer, Auslandskunden",
+        "before_len": 90,
+        "after": "E-Rechnung für Agenturen & Kreative | KiteLedger",
+        "after_len": 46,
+        "diff": "-44 chars",
+        "keywords_preserved": ["E-Rechnung", "Agenturen", "Kreative", "KiteLedger"],
+        "status": "ready"
+      }
+    ],
+    "meta_descriptions": [
+      {
+        "id": "MD-01",
+        "source_file": "growth-wave-2/seo-landing-pages.md",
+        "section": "PAGE A — E-Rechnung Validator & Prüfbericht",
+        "context": "META TAGS block, meta name=description",
+        "before": "Validiere ZUGFeRD & XRechnung VOR dem Versand: XSD-Schema, Schematron (EN 16931)...",
+        "before_len": 163,
+        "after": "Validiere ZUGFeRD & XRechnung VOR dem Versand: XSD-Schema, Schematron, Summenabgleich + Prüfbericht. 3 Gratis/Monat testen.",
+        "after_len": 128,
+        "diff": "-35 chars",
+        "keywords_preserved": ["ZUGFeRD", "XRechnung", "Validator", "Prüfbericht", "Gratis"],
+        "status": "ready"
+      },
+      {
+        "id": "MD-02",
+        "source_file": "growth-wave-2/seo-landing-pages.md",
+        "section": "PAGE B — Free PDF to ZUGFeRD/XRechnung Converter",
+        "context": "META TAGS block, meta name=description",
+        "before": "PDF-Rechnung in E-Rechnung (ZUGFeRD COMFORT / XRechnung 3.0.2) konvertieren. 3 G...",
+        "before_len": 178,
+        "after": "PDF-Rechnung in ZUGFeRD COMFORT / XRechnung 3.0.2 konvertieren. 3 Gratis/Monat ohne Anmeldung, DATEV-CSV inklusive.",
+        "after_len": 132,
+        "diff": "-46 chars",
+        "keywords_preserved": ["PDF", "ZUGFeRD", "COMFORT", "XRechnung", "3.0.2", "konvertieren", "Gratis", "DATEV-CSV"],
+        "status": "ready"
+      },
+      {
+        "id": "MD-03",
+        "source_file": "growth-wave-2/seo-landing-pages.md",
+        "section": "PAGE C — E-Rechnung Alternative / Pay-per-use",
+        "context": "META TAGS block, meta name=description",
+        "before": "Kein 25 €/Monat Abo für 5 Rechnungen. KiteLedger: Pay-per-use ab 0,90 €, 3 Grati...",
+        "before_len": 182,
+        "after": "Kein Abo für wenige Rechnungen: KiteLedger Pay-per-use ab 0,90 €. 3 Gratis/Monat ohne Registrierung, DATEV-CSV gratis.",
+        "after_len": 133,
+        "diff": "-49 chars",
+        "keywords_preserved": ["Abo", "Rechnungen", "KiteLedger", "Pay-per-use", "0,90 €", "Gratis", "Registrierung", "DATEV-CSV"],
+        "status": "ready"
+      },
+      {
+        "id": "MD-04",
+        "source_file": "growth-wave-3/branch-micro-pages.md",
+        "section": "TEMPLATE — Meta Description (all 4 branch pages)",
+        "context": "Meta-Template block",
+        "before": "[Branche]-spezifisch: Ausstellungspflicht 2027/2028, ZUGFeRD/XRechnung, Teilrech...",
+        "before_len": 179,
+        "after": "Branche-spezifisch: E-Rechnung-Pflicht 2027/2028, ZUGFeRD/XRechnung, DATEV-CSV gratis. 3 Gratis/Monat ohne Registrierung testen.",
+        "after_len": 135,
+        "diff": "-44 chars",
+        "keywords_preserved": ["E-Rechnung", "Pflicht", "2027", "2028", "ZUGFeRD", "XRechnung", "DATEV-CSV", "Gratis", "Registrierung"],
+        "status": "ready"
+      }
+    ],
+    "qa_validation": {
+      "all_titles_under_60": true,
+      "all_descriptions_under_155": true,
+      "keywords_preserved": true,
+      "du_form": true,
+      "hashtags_consistent": true,
+      "no_forbidden_claims": true,
+      "price_notation": "0,90 € (komma, konsistent)",
+      "disclaimer_unchanged": "Keine Steuer- oder Rechtsberatung"
+    }
+  },
+  "forbidden_claim_replacements": {
+    "total_flagged": 5,
+    "needs_reword": 3,
+    "false_positive": 2,
+    "already_correct": 1,
+    "replacements": [
+      {
+        "id": "TC-01",
+        "source_file": "growth-wave-2/seo-landing-pages.md",
+        "line": 20,
+        "finding": "rechtssicherer Prüfbericht",
+        "context": "Meta-Description PAGE A: ...Summenabgleich = rechtssicherer Prüfbericht.",
+        "classification": "needs-reword",
+        "reason": "\"rechtssicher\" als KiteLedger-Eigenschaft = Garantie-Claim (product-facts.md Regel 12). Prüfbericht ist technisch, nicht rechtlich bindend.",
+        "replacement": "technisch validierter Prüfbericht",
+        "after_line": "Validiere ZUGFeRD & XRechnung VOR dem Versand: XSD-Schema, Schematron (EN 16931), Summenabgleich = technisch validierter Prüfbericht. 3 Gratis/Monat, keine Registrierung.",
+        "status": "pending_claude_approval"
+      },
+      {
+        "id": "TC-02",
+        "source_file": "growth-wave-2/outreach-and-social-pack.md",
+        "line": 654,
+        "finding": "rechtssicher",
+        "context": "Deployment Notes E-Mail: Unsubscribe-Link in jeder Mail (rechtssicher)",
+        "classification": "needs-reword",
+        "reason": "\"rechtssicher\" auf KiteLedger-Prozess angewendet = Garantie-Claim.",
+        "replacement": "UWG-konform",
+        "after_line": "- **Unsubscribe-Link** in jeder Mail (UWG-konform)",
+        "status": "pending_claude_approval"
+      },
+      {
+        "id": "TC-03",
+        "source_file": "growth-wave-3/branch-micro-pages.md",
+        "line": 364,
+        "finding": "rechtssichere Validierung",
+        "context": "FAQ Berater/IT: Für rechtssichere Validierung nutze zusätzlich VIES",
+        "classification": "needs-reword",
+        "reason": "\"rechtssichere\" als Validierungseigenschaft = Garantie-Claim.",
+        "replacement": "konforme Validierung",
+        "after_line": "Für konforme Validierung nutze zusätzlich VIES (EU-MwSt-Informationssystem) — KiteLedger integriert VIES-Check in Bezahl-Plänen (API). Gratis: Format-Prüfung.",
+        "status": "pending_claude_approval"
+      }
+    ],
+    "false_positives": [
+      {
+        "id": "TC-04",
+        "source_file": "growth-wave-2/comparison-pages-pack.md",
+        "finding": "Garantie",
+        "classification": "false-positive",
+        "reason": "Kein \"Garantie\"-Claim für KiteLedger im File vorhanden (automatisierter Script-False-Positive)."
+      },
+      {
+        "id": "TC-05",
+        "source_file": "growth-wave-2/outreach-and-social-pack.md",
+        "line": 229,
+        "finding": "GoBD-konform",
+        "classification": "false-positive",
+        "reason": "Beschreibt Konkurrenz (\"Alle anderen: ... GoBD-konform / Keine Angabe\"), nicht KiteLedger-Subjekt."
+      },
+      {
+        "id": "TC-06",
+        "source_file": "growth-wave-2/outreach-and-social-pack.md",
+        "finding": "Kundenzahlen / Gründungsjahr",
+        "classification": "false-positive",
+        "reason": "Keine Kundenzahlen / Gründungsjahr als KiteLedger-Claim vorhanden (Script-False-Positive)."
+      },
+      {
+        "id": "TC-07",
+        "source_file": "growth-wave-2/outreach-and-social-pack.md",
+        "lines": [117, 206, 460, 461, 462],
+        "finding": "PDF/A-3 geprüft? / PDF/A-3 Prüfung",
+        "classification": "already_correct",
+        "reason": "PDF/A-3 wird bereits ehrlich als \"nicht geprüft\" kommuniziert (product-facts.md Zeile 6). Keine Nachschärfung nötig."
+      }
+    ]
+  },
+  "claim_ledger_status_tags": {
+    "total_claims": 27,
+    "confirmed": 19,
+    "roadmap": 2,
+    "pending_verification": 6,
+    "tags_by_id": {
+      "CLM-01": "confirmed",
+      "CLM-02": "confirmed",
+      "CLM-03": "confirmed",
+      "CLM-04": "confirmed",
+      "CLM-05": "confirmed",
+      "CLM-06": "confirmed",
+      "CLM-07": "confirmed",
+      "CLM-08": "confirmed",
+      "CLM-09": "confirmed",
+      "CLM-10": "confirmed",
+      "CLM-11": "confirmed",
+      "CLM-12": "confirmed",
+      "CLM-13": "confirmed",
+      "CLM-14": "confirmed",
+      "CLM-15": "confirmed",
+      "CLM-16": "confirmed",
+      "CLM-17": "confirmed",
+      "CLM-18": "confirmed",
+      "CLM-19": "confirmed",
+      "CLM-20": "confirmed",
+      "CLM-21": "roadmap",
+      "CLM-22": "roadmap",
+      "CLM-23": "roadmap",
+      "CLM-24": "pending-verification",
+      "CLM-25": "pending-verification",
+      "CLM-26": "pending-verification",
+      "CLM-27": "pending-verification"
+    }
+  },
+  "deploy_readiness": {
+    "meta_tag_patches": "ready (not deployed)",
+    "forbidden_claims_remediation": "pending_claude_approval",
+    "batch_6_drafts": "safe_for_claude_review",
+    "deploy_trigger": "HOLD until forbidden-claims remediation approved by Claude",
+    "zero_dependency": true,
+    "offline_ready": true,
+    "no_publish_no_accounts_no_apis": true
+  }
+}

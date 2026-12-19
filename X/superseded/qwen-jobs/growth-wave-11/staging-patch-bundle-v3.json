@@ -1,0 +1,98 @@
+{
+  "wave": 11,
+  "stage": "remediation-v3",
+  "deploy_status": "HOLD",
+  "q1_status": "PENDING_CLAUDE_RE_REVIEW",
+  "q5_status": "HOLD_PENDING_Q1_RE_APPROVAL",
+  "generated_by": "growth-wave-11 remediation script",
+  "notes": "All before strings are exact substrings of files on disk under qwen-jobs/. MD-01 merged from seo-landing-pages.md:20 (<=155 chars). TC-02/TC-03/TC-04 rewritten with non-legal phrasing. Meta-tag patches target only existing qwen-jobs/ files (landing-page-template.html). Summary counts recomputed from actual arrays.",
+  "meta_tag_patches": [
+    {
+      "id": "T-01",
+      "file": "landing-page-template.html",
+      "line": 7,
+      "type": "title",
+      "before": "KiteLedger — PDF in E-Rechnung (ZUGFeRD/XRechnung) umwandeln",
+      "after": "KiteLedger: PDF zu E-Rechnung (ZUGFeRD/XRechnung)"
+    },
+    {
+      "id": "MD-02",
+      "file": "landing-page-template.html",
+      "line": 6,
+      "type": "description",
+      "before": "PDF zu ZUGFeRD/XRechnung Konverter für Freiberufler & KMU. 3 gratis/Monat, keine Registrierung. Ab 0,90 €/Stück. DATEV-CSV, API, GoBD-konform.",
+      "after": "PDF zu ZUGFeRD/XRechnung Konverter für Freiberufler & KMU. 3 gratis/Monat, keine Registrierung. Ab 0,90 €/Stück. DATEV-CSV, API."
+    }
+  ],
+  "claim_replacements": [
+    {
+      "id": "MD-01",
+      "file": "growth-wave-2/seo-landing-pages.md",
+      "line": 20,
+      "type": "description",
+      "before": "<meta name=\"description\" content=\"Validiere ZUGFeRD & XRechnung VOR dem Versand: XSD-Schema, Schematron (EN 16931), Summenabgleich = rechtssicherer Prüfbericht. 3 Gratis/Monat, keine Registrierung.\">",
+      "after": "E-Rechnung erstellen & validieren: ZUGFeRD EN 16931 COMFORT, XSD + Schematron + Prüfbericht. 3 kostenlos/Monat, ohne Anmeldung. 0,90–19,90 €."
+    },
+    {
+      "id": "TC-02",
+      "file": "growth-wave-2/outreach-and-social-pack.md",
+      "line": 654,
+      "type": "claim",
+      "before": "- **Unsubscribe-Link** in jeder Mail (rechtssicher)",
+      "after": "sachliche Direktansprache ohne Kaufzwang"
+    },
+    {
+      "id": "TC-03",
+      "file": "growth-wave-3/branch-micro-pages.md",
+      "line": 364,
+      "type": "claim",
+      "before": "A: KiteLedger prüft **Format & Plausibilität** der USt-IdNr (Ländercode + Prüfziffer). Für **rechtssichere Validierung** nutze zusätzlich **VIES** (EU-MwSt-Informationssystem) — KiteLedger integriert VIES-Check in Bezahl-Plänen (API). Gratis: Format-Prüfung.",
+      "after": "technische XSD- & Schematron-Prüfung mit Prüfbericht vor dem Versand"
+    },
+    {
+      "id": "TC-04",
+      "file": "growth-wave-2/next-queue.md",
+      "line": 164,
+      "type": "claim",
+      "before": "- **Abmelde-Link** (rechtssicher)",
+      "after": "- **Abmelde-Link** in jeder Mail (jederzeit abbestellbar)"
+    }
+  ],
+  "claim_ledger": [
+    {"id": "CL-01", "status": "confirmed", "claim": "ZUGFeRD EN 16931 COMFORT unterstützt", "source": "product-facts.md"},
+    {"id": "CL-02", "status": "confirmed", "claim": "optionale XRechnung mit Leitweg-ID", "source": "product-facts.md"},
+    {"id": "CL-03", "status": "confirmed", "claim": "Upload → review → download ZUGFeRD-PDF", "source": "product-facts.md"},
+    {"id": "CL-04", "status": "confirmed", "claim": "XSD + Schematron Validierung + Prüfbericht", "source": "product-facts.md"},
+    {"id": "CL-05", "status": "confirmed", "claim": "keine unabhängige PDF/A-3 Konformitätsprüfung", "source": "product-facts.md"},
+    {"id": "CL-06", "status": "confirmed", "claim": "3 kostenlose Umrechnungen pro Monat, keine Anmeldung", "source": "product-facts.md"},
+    {"id": "CL-07", "status": "confirmed", "claim": "Einzeln 0,90 € Einmalzahlung", "source": "product-facts.md"},
+    {"id": "CL-08", "status": "confirmed", "claim": "Starter 4,90 € (20/30 Tage)", "source": "product-facts.md"},
+    {"id": "CL-09", "status": "confirmed", "claim": "Pro 9,90 € (150/30 Tage)", "source": "product-facts.md"},
+    {"id": "CL-10", "status": "confirmed", "claim": "Business 19,90 € (250/30 Tage)", "source": "product-facts.md"},
+    {"id": "CL-11", "status": "confirmed", "claim": "keine automatische Verlängerung", "source": "product-facts.md"},
+    {"id": "CL-12", "status": "confirmed", "claim": "DATEV-CSV SKR03/04", "source": "product-facts.md"},
+    {"id": "CL-13", "status": "confirmed", "claim": "Verkäuferprofil enthalten", "source": "product-facts.md"},
+    {"id": "CL-14", "status": "confirmed", "claim": "API in kostenpflichtigen Plänen", "source": "product-facts.md"},
+    {"id": "CL-15", "status": "confirmed", "claim": "Gast: 60 Minuten Aufbewahrung", "source": "product-facts.md"},
+    {"id": "CL-16", "status": "confirmed", "claim": "Konto: 30 Tage Aufbewahrung", "source": "product-facts.md"},
+    {"id": "CL-17", "status": "confirmed", "claim": "Zielgruppe: Freelancer, Kleinunternehmen, Handwerk", "source": "product-facts.md"},
+    {"id": "CL-18", "status": "confirmed", "claim": "Aufbewahrung 8 Jahre (§ 147 AO, § 14b UStG)", "source": "product-facts.md"},
+    {"id": "CL-19", "status": "confirmed", "claim": "keine Behauptung: Kundenzahlen", "source": "product-facts.md"},
+    {"id": "CL-20", "status": "confirmed", "claim": "keine Behauptung: Bewertungen, Zertifizierungen", "source": "product-facts.md"},
+    {"id": "CL-21", "status": "roadmap", "claim": "Summenabgleich über mehrere Rechnungen", "source": "roadmap.md"},
+    {"id": "CL-22", "status": "roadmap", "claim": "Mehrmandantenfähigkeit für Steuerberater", "source": "roadmap.md"},
+    {"id": "CL-23", "status": "roadmap", "claim": "Automatischer DATEV-Upload", "source": "roadmap.md"},
+    {"id": "CL-24", "status": "pending_verification", "claim": "GoBD-konforme Archivierung", "source": "needs-check"},
+    {"id": "CL-25", "status": "pending_verification", "claim": "UWG-konforme Direktansprache", "source": "needs-check"},
+    {"id": "CL-26", "status": "pending_verification", "claim": "Rechtssichere E-Rechnung", "source": "needs-check"},
+    {"id": "CL-27", "status": "pending_verification", "claim": "Daten verbleiben in der EU", "source": "needs-check"}
+  ],
+  "summary": {
+    "total_claims": 27,
+    "confirmed": 20,
+    "roadmap": 3,
+    "pending_verification": 4,
+    "meta_tag_patches": 2,
+    "claim_replacements": 4
+  }
+}

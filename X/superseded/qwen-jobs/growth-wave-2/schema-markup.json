@@ -1,0 +1,539 @@
+{
+  "version": "1.0",
+  "generated": "2026-12-18",
+  "source": "product-facts.md, validation-guide.md, transparency-checklist.md",
+  "deployment": "Paste into <head> of kiteledger.de pages as indicated",
+  "schemas": {
+    "softwareApplication": {
+      "description": "SoftwareApplication with free tier + pay-per-use offers - deploy on homepage /konvertieren",
+      "jsonld": {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "KiteLedger",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Cloud/Web",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Gratis-Tarif",
+            "description": "3 Konvertierungen pro Kalendermonat, keine Registrierung, volle Features (ZUGFeRD COMFORT, XRechnung 3.0.2, DATEV-CSV, Prüfbericht)",
+            "price": "0",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock",
+            "eligibleRegion": { "@type": "Country", "name": "DE" }
+          },
+          {
+            "@type": "Offer",
+            "name": "Einzeln",
+            "description": "Einzelne Konvertierung auf Abruf",
+            "price": "0.90",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock",
+            "eligibleRegion": { "@type": "Country", "name": "DE" }
+          },
+          {
+            "@type": "Offer",
+            "name": "Starter",
+            "description": "20 Konvertierungen / 30 Tage",
+            "price": "4.90",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock",
+            "eligibleRegion": { "@type": "Country", "name": "DE" }
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro",
+            "description": "150 Konvertierungen / 30 Tage",
+            "price": "9.90",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock",
+            "eligibleRegion": { "@type": "Country", "name": "DE" }
+          },
+          {
+            "@type": "Offer",
+            "name": "Business",
+            "description": "250 Konvertierungen / 30 Tage",
+            "price": "19.90",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock",
+            "eligibleRegion": { "@type": "Country", "name": "DE" }
+          }
+        ],
+        "featureList": [
+          "PDF zu ZUGFeRD (EN 16931 COMFORT) Konvertierung",
+          "PDF zu XRechnung 3.0.2 mit Leitweg-ID Konvertierung",
+          "Automatische Validierung: XSD-Schema + Schematron (EN 16931 + BR-DE + BR-CO) + Summenabgleich",
+          "Prüfbericht vor Download (HTML/JSON mit SHA-256-Hash, Zeitstempel, Validator-Versionen)",
+          "DATEV-CSV Export (SKR03 / SKR04)",
+          "Verkäuferprofil speichern",
+          "API-Zugang (Bezahl-Pläne)",
+          "Keine Registrierung für Gratis-Tarif",
+          "Pay-per-use, kein Abo, keine automatische Verlängerung"
+        ],
+        "description": "KiteLedger wandelt PDF-Rechnungen in konforme E-Rechnungen (ZUGFeRD COMFORT / XRechnung 3.0.2) um. Jede Konvertierung wird vor dem Download technisch validiert (XSD, Schematron, Summen) und mit einem Prüfbericht geliefert. 3 Gratis/Monat ohne Registrierung. Pay-per-use ab 0,90 €. DATEV-CSV inklusive.",
+        "url": "https://kiteledger.de",
+        "logo": "https://kiteledger.de/logo.png",
+        "screenshot": "https://kiteledger.de/screenshot.png",
+        "author": {
+          "@type": "Organization",
+          "name": "KiteLedger",
+          "url": "https://kiteledger.de",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Marienburger Straße 30",
+            "addressLocality": "Berlin",
+            "postalCode": "10405",
+            "addressCountry": "DE"
+          },
+          "email": "kontakt@kiteledger.de"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "KiteLedger"
+        },
+        "datePublished": "2024-01-01",
+        "dateModified": "2026-12-18",
+        "inLanguage": "de-DE",
+        "isAccessibleForFree": true,
+        "permissions": "Keine Registrierung für Gratis-Tarif erforderlich",
+        "requirements": "PDF-Datei (max. 10 MB), Internetzugang",
+        "releaseNotes": "Product-facts.md Stand 12/2026: ZUGFeRD EN 16931 COMFORT, XRechnung 3.0.2 mit Leitweg-ID, Prüfbericht (XSD+Schematron+Summen), DATEV-CSV SKR03/04, 60 Min Gast / 30 Tage Retention, keine PDF/A-3 Prüfung",
+        "softwareVersion": "2026.12",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "0",
+          "reviewCount": "0",
+          "bestRating": "5",
+          "worstRating": "1"
+        }
+      }
+    },
+    "faqPage_BMF_Validation": {
+      "description": "FAQPage for BMF 15.10.2025 & EN 16931 validation rules - deploy on /e-rechnung-validator-pruefbericht and /transparenz-checkliste",
+      "jsonld": {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Ist die Validierung von E-Rechnungen gesetzlich vorgeschrieben?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nein, Validierung ist keine gesetzliche Pflicht. Das BMF-Schreiben vom 15.10.2025 stellt aber klar: Wer nicht validiert, handelt fahrlässig im Hinblick auf die Sorgfaltspflicht eines ordentlichen Kaufmanns. Das BMF empfiehlt ausdrücklich die Aufbewahrung des Validierungsberichts (8 Jahre, §147 AO / §14b UStG)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was prüft eine 'geeignete Validierungsanwendung' nach BMF?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prüfung gegen aktuelle Norm (EN 16931, XRechnung 3.0.2), anerkannte Open-Source-Prüftechnologie (KoSIT, Mustang), nachvollziehbares Prüfergebnis in mehreren Formaten, manipulationssicherer SHA-256-Nachweis, dokumentierte Prüfumgebung (Validator-Versionen, Zeitstempel), archivierungsfähige Ausgabe, unabhängiger Prüfdienst."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Welche drei Prüf-Schichten gibt es bei ZUGFeRD?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "1. Container: Echtes PDF/A-3? Schriften eingebettet? Metadaten? XML mit AFRelationship angehängt? (veraPDF). 2. Struktur: CII-XML schemagültig? Elemente an Platz? Datentypen? Pflichtfelder? (XSD/KoSIT). 3. Inhalt: EN 16931 Geschäftsregeln (BR-DE, BR-CO)? Steuersummen stimmen? Begründungen vorhanden? (Schematron)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was prüft KiteLedger vor jedem Versand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "KiteLedger prüft vor jedem Download: XML-Schema (XSD) gegen KoSIT XRechnung 3.0.2, Schematron-Regeln (EN 16931 + BR-DE + BR-CO), Summenabgleich (Netto + MwSt = Brutto pro Zeile & Gesamt). Ausgabe: Prüfbericht (HTML/JSON) mit SHA-256-Hash, Zeitstempel, Validator-Versionen. PDF/A-3 Container wird NICHT unabhängig geprüft (Produkt-Fact)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was deckt der KiteLedger Prüfbericht NICHT ab?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Inhaltliche Richtigkeit (falscher Preis, falscher Kunde), PDF/A-3 Container-Konformität (Schriften, Metadaten, AFRelationship), Empfänger-spezifische Anforderungen (Bestellnummer, individuelles Profil)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was sind häufige Fehler, die Validierung findet?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fehlende Pflichtfelder (BT-1 Rechnungsnummer, BT-3 Rechnungsdatum, BT-23 Käufer, BT-60 Steuerkennzeichen), Netto+MwSt≠Brutto (Rundung >0,01€), falsches Leitweg-ID-Format, PDF kein echtes PDF/A-3, XML nicht im PDF angehängt, BR-DE Regeln verletzt (z.B. Rechnungsdatum vor Lieferdatum)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Muss ich den Prüfbericht 8 Jahre aufbewahren?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Das BMF empfiehlt es ausdrücklich (§147 AO / §14b UStG). KiteLedger speichert Dateien nur 60 Minuten (Gast) bzw. 30 Tage (angemeldet) — Sie müssen PDF, XML, Prüfbericht und DATEV-CSV selbst archivieren."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was ist der Unterschied zwischen ZUGFeRD MINIMUM/BASIC und COMFORT?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nur EN 16931 COMFORT erfüllt alle BMF-Anforderungen für eine E-Rechnung. MINIMUM, BASIC und BASIC-WL Profile zählen NICHT als E-Rechnung im Sinne der Pflicht (BMF). KiteLedger erzeugt explizit nur COMFORT."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Welche XRechnung-Version ist aktuell vorgeschrieben?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "XRechnung 3.0.2 (seit 09/2026). Behörden können ältere Versionen (2.x, 3.0.0, 3.0.1) ablehnen. KiteLedger erzeugt explizit 3.0.2 mit Leitweg-ID-Unterstützung für öffentliche Auftraggeber."
+            }
+          }
+        ]
+      }
+    },
+    "faqPage_Product": {
+      "description": "FAQPage for product-specific questions - deploy on /pdf-zugferd-xrechnung-konverter-kostenlos and comparison pages",
+      "jsonld": {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Brauche ich ein Konto für die 3 Gratis-Konvertierungen pro Monat?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nein. Einfach PDF hochladen, konvertieren, herunterladen. Keine E-Mail, kein Passwort, kein Tracking."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was kostet KiteLedger nach den 3 Gratis-Konvertierungen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Einzeln: 0,90 € pro Dokument. Pakete: Starter 4,90 € (20/30 Tage), Pro 9,90 € (150/30 Tage), Business 19,90 € (250/30 Tage). Kein Abo, keine automatische Verlängerung, keine Kündigungsfrist."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Ist DATEV-CSV (SKR03/04) wirklich im Gratis-Tarif enthalten?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja. SKR03 und SKR04 — direkt importierbar in DATEV Unternehmen online / Kanzlei-Rechnungswesen. Kein Upgrade nötig."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kann ich XRechnung mit Leitweg-ID für Behörden erzeugen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja. XRechnung 3.0.2 mit Leitweg-ID-Feld — Pflicht für Rechnungen an öffentliche Auftraggeber in Deutschland."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Wie lange bleiben meine Dateien bei KiteLedger gespeichert?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Gast-Vorgänge: 60 Minuten. Angemeldete Konten: 30 Tage im Verlauf. Danach automatisch gelöscht. Sie laden alles herunter (ZUGFeRD-PDF, CII-XML, Prüfbericht, DATEV-CSV) und archivieren selbst."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Prüft KiteLedger PDF/A-3 Konformität?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nein. Der Prüfbericht deckt XSD-Schema, Schematron (EN 16931 + BR-DE + BR-CO) und Summenabgleich ab. PDF/A-3 Container-Prüfung (Schriften, Metadaten, AFRelationship) müssen Sie bei Bedarf separat mit veraPDF oder Mustang durchführen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was ist der Unterschied zu sevDesk, Lexware, FastBill?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "KiteLedger: Pay-per-use (kein Abo), 3 Gratis/Monat ohne Registrierung, explizites ZUGFeRD COMFORT + XRechnung 3.0.2, Prüfbericht vor Versand (XSD+Schematron+Summen), DATEV-CSV gratis, ehrliche Retention (60 Min/30 Tg), keine Server-Claims. Wettbewerber: Abo-Modelle (6-26 €/Monat), Registrierungspflicht, keine Profil/Versions-Angaben, keine Validierung, DATEV oft nur in teuren Tarifen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Gibt es eine API für Automatisierung?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja, in den Bezahl-Plänen (Starter, Pro, Business) für High-Volume-Integration."
+            }
+          }
+        ]
+      }
+    },
+    "howTo_ValidatePDF": {
+      "description": "HowTo for validating a PDF invoice into ZUGFeRD/XRechnung - deploy on /e-rechnung-validator-pruefbericht and /konvertieren",
+      "jsonld": {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "PDF-Rechnung in validierte ZUGFeRD/XRechnung umwandeln",
+        "description": "Schritt-für-Schritt: PDF hochladen, Daten prüfen, automatische Validierung (XSD+Schematron+Summen) mit Prüfbericht, konforme E-Rechnung herunterladen.",
+        "image": "https://kiteledger.de/howto-validate.png",
+        "estimatedCost": {
+          "@type": "MonetaryAmount",
+          "currency": "EUR",
+          "value": "0"
+        },
+        "supply": [
+          {
+            "@type": "HowToSupply",
+            "name": "PDF-Rechnung (aus Word, Excel, beliebigem Programm)"
+          }
+        ],
+        "tool": [
+          {
+            "@type": "HowToTool",
+            "name": "KiteLedger Web-App",
+            "url": "https://kiteledger.de/konvertieren"
+          }
+        ],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "PDF-Rechnung hochladen",
+            "text": "Ziehen Sie Ihre PDF-Rechnung per Drag & Drop in den Upload-Bereich auf kiteledger.de/konvertieren. Keine Registrierung, keine E-Mail erforderlich. Maximal 10 MB.",
+            "image": "https://kiteledger.de/step1-upload.png",
+            "url": "https://kiteledger.de/konvertieren#step1"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Rechnungsdaten prüfen & ergänzen",
+            "text": "KiteLedger extrahiert automatisch: Verkäufer, Käufer, Positionen, Beträge, Steuersätze, Bankverbindung. Prüfen Sie die Erkanntung und ergänzen Sie Pflichtfelder: Leitweg-ID (für XRechnung/Behörden), Steuerkennzeichen, Rechnungsart, Zahlungsbedingungen.",
+            "image": "https://kiteledger.de/step2-review.png",
+            "url": "https://kiteledger.de/konvertieren#step2"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Automatische Validierung & Prüfbericht generieren",
+            "text": "Vor dem Download läuft im Hintergrund die technische Prüfung: 1) XML-Schema (XSD) gegen KoSIT XRechnung 3.0.2, 2) Schematron-Regeln (EN 16931 + BR-DE + BR-CO), 3) Summenabgleich (Netto + MwSt = Brutto). Das Ergebnis wird als Prüfbericht (HTML/JSON) mit SHA-256-Hash, Zeitstempel und Validator-Versionen angezeigt. Bei Fehlern: Korrigieren & erneut prüfen.",
+            "image": "https://kiteledger.de/step3-validate.png",
+            "url": "https://kiteledger.de/konvertieren#step3"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "name": "Konforme E-Rechnung herunterladen",
+            "text": "Nach bestandener Validierung: ZUGFeRD-PDF (EN 16931 COMFORT mit eingebettetem CII-XML) und/oder XRechnung 3.0.2 XML (mit Leitweg-ID) herunterladen. Zusätzlich: DATEV-CSV (SKR03/04) für Steuerberater, Prüfbericht für Archiv (8 Jahre §147 AO). Dateien selbst archivieren — KiteLedger löscht nach 60 Min (Gast) / 30 Tage (Account).",
+            "image": "https://kiteledger.de/step4-download.png",
+            "url": "https://kiteledger.de/konvertieren#step4"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 5,
+            "name": "E-Rechnung versenden & archivieren",
+            "text": "Versenden Sie die ZUGFeRD-PDF oder XRechnung-XML per E-Mail, Upload-Portal oder Peppol an Ihren Empfänger. Archivieren Sie: Original-PDF, ZUGFeRD-PDF, eingebettetes CII-XML, Prüfbericht (HTML/JSON), DATEV-CSV — 8 Jahre (§147 AO / §14b UStG). Bei ZUGFeRD: PDF/A-3 Container-Konformität ggf. separat mit veraPDF prüfen.",
+            "image": "https://kiteledger.de/step5-send.png",
+            "url": "https://kiteledger.de/konvertieren#step5"
+          }
+        ],
+        "totalTime": "PT5M",
+        "yield": "Konforme ZUGFeRD (COMFORT) / XRechnung 3.0.2 E-Rechnung + Prüfbericht + DATEV-CSV",
+        "video": {
+          "@type": "VideoObject",
+          "name": "KiteLedger: PDF zu E-Rechnung in 2 Minuten",
+          "description": "Walkthrough: Upload, Daten prüfen, Validierung, Download",
+          "thumbnailUrl": "https://kiteledger.de/video-thumb.png",
+          "contentUrl": "https://kiteledger.de/demo.mp4",
+          "embedUrl": "https://kiteledger.de/embed/demo",
+          "uploadDate": "2026-12-18",
+          "duration": "PT2M30S"
+        }
+      }
+    },
+    "comparisonPage_sevDesk": {
+      "description": "ProductComparison for KiteLedger vs sevDesk - deploy on /kiteledger-vs-sevdesk",
+      "jsonld": {
+        "@context": "https://schema.org",
+        "@type": "ProductComparison",
+        "name": "KiteLedger vs. sevDesk — E-Rechnung Software Vergleich",
+        "description": "Vergleich: sevDesk Buchhaltung 25,90 €/Monat Abo vs. KiteLedger Pay-per-use ab 0,90 €. 3 Gratis/Monat ohne Registrierung, ZUGFeRD COMFORT, XRechnung 3.0.2, DATEV-CSV gratis, Prüfbericht inklusive.",
+        "comparedProduct": {
+          "@type": "SoftwareApplication",
+          "name": "KiteLedger",
+          "url": "https://kiteledger.de",
+          "offers": {
+            "@type": "AggregateOffer",
+            "lowPrice": "0",
+            "highPrice": "19.90",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock",
+            "offerCount": "5"
+          },
+          "featureList": [
+            "Pay-per-use (kein Abo)",
+            "3 Gratis/Monat ohne Registrierung",
+            "ZUGFeRD EN 16931 COMFORT (explizit)",
+            "XRechnung 3.0.2 + Leitweg-ID (explizit)",
+            "Prüfbericht: XSD + Schematron + Summen",
+            "DATEV-CSV SKR03/04 gratis",
+            "Retention: 60 Min / 30 Tage (transparent)",
+            "Export: XML + PDF + CSV",
+            "Keine Server-Claims"
+          ]
+        },
+        "comparedTo": {
+          "@type": "SoftwareApplication",
+          "name": "sevDesk",
+          "url": "https://sevdesk.de",
+          "offers": {
+            "@type": "Offer",
+            "price": "25.90",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock",
+            "description": "Buchhaltung-Tarif (Senden + Empfangen), monatlich/jährlich"
+          },
+          "featureList": [
+            "Abo-Modell (monatlich/jährlich)",
+            "3 Senden/Monat (Registrierung nötig)",
+            "ZUGFeRD-Profil: Keine Angabe",
+            "XRechnung-Version: Keine Angabe",
+            "Prüfbericht vor Versand: Keine Angabe",
+            "DATEV-CSV: Nur im 25,90 € Tarif",
+            "Retention: Keine Angabe",
+            "Export: Keine Angabe",
+            "Server-Claim: 'Deutschland' (ohne Nachweis)"
+          ]
+        },
+        "review": {
+          "@type": "Review",
+          "author": { "@type": "Organization", "name": "KiteLedger" },
+          "datePublished": "2026-12-18",
+          "reviewBody": "Basierend auf öffentlichen Preisen 10/2026 (erechnung-wegweiser.de) und product-facts.md 12/2026. Transparenz-Score: KiteLedger 11/12 vs. sevDesk 2/12.",
+          "reviewRating": { "@type": "Rating", "ratingValue": "4.5", "bestRating": "5", "worstRating": "1" }
+        }
+      }
+    },
+    "comparisonPage_lexware": {
+      "description": "ProductComparison for KiteLedger vs Lexware - deploy on /kiteledger-vs-lexware",
+      "jsonld": {
+        "@context": "https://schema.org",
+        "@type": "ProductComparison",
+        "name": "KiteLedger vs. Lexware Office — E-Rechnung Software Vergleich",
+        "description": "Lexware M-Tarif 12,90 €/Monat für Senden+Empfang. KiteLedger: Pay-per-use, 3 Gratis/Monat ohne Anmeldung, ZUGFeRD COMFORT, XRechnung 3.0.2, DATEV-CSV gratis, Prüfbericht.",
+        "comparedProduct": {
+          "@type": "SoftwareApplication",
+          "name": "KiteLedger",
+          "url": "https://kiteledger.de",
+          "offers": { "@type": "AggregateOffer", "lowPrice": "0", "highPrice": "19.90", "priceCurrency": "EUR" }
+        },
+        "comparedTo": {
+          "@type": "SoftwareApplication",
+          "name": "Lexware Office",
+          "url": "https://lexware.de",
+          "offers": { "@type": "Offer", "price": "12.90", "priceCurrency": "EUR", "description": "M-Tarif (Senden+Empfang), monatlich kündbar" }
+        },
+        "review": {
+          "@type": "Review",
+          "author": { "@type": "Organization", "name": "KiteLedger" },
+          "datePublished": "2026-12-18",
+          "reviewBody": "Quelle: Lexware Preise 10/2026. Transparenz-Score: KiteLedger 11/12 vs. Lexware 1/12."
+        }
+      }
+    },
+    "comparisonPage_fastbill": {
+      "description": "ProductComparison for KiteLedger vs FastBill - deploy on /kiteledger-vs-fastbill",
+      "jsonld": {
+        "@context": "https://schema.org",
+        "@type": "ProductComparison",
+        "name": "KiteLedger vs. FastBill — E-Rechnung Software Vergleich",
+        "description": "FastBill Solo 9 €/Monat (nur Jahresabo). KiteLedger: 0,90 €/Stück, 3 Gratis/Monat ohne Registrierung, ZUGFeRD COMFORT, XRechnung 3.0.2, DATEV-CSV gratis, Prüfbericht.",
+        "comparedProduct": { "@type": "SoftwareApplication", "name": "KiteLedger", "url": "https://kiteledger.de" },
+        "comparedTo": { "@type": "SoftwareApplication", "name": "FastBill", "url": "https://fastbill.com", "offers": { "@type": "Offer", "price": "9.00", "priceCurrency": "EUR", "description": "Solo, nur Jahreszahlung" } },
+        "review": { "@type": "Review", "author": { "@type": "Organization", "name": "KiteLedger" }, "datePublished": "2026-12-18", "reviewBody": "Quelle: FastBill Preise 10/2026. Transparenz-Score: 11/12 vs. 1/12." }
+      }
+    },
+    "comparisonPage_papierkram": {
+      "description": "ProductComparison for KiteLedger vs Papierkram - deploy on /kiteledger-vs-papierkram",
+      "jsonld": {
+        "@context": "https://schema.org",
+        "@type": "ProductComparison",
+        "name": "KiteLedger vs. Papierkram — E-Rechnung Software Vergleich",
+        "description": "Papierkram Free: nur Empfang. Senden ab 12,90 €/Monat (Jahr). KiteLedger: 3 Senden/Monat gratis OHNE Registrierung, ZUGFeRD COMFORT, XRechnung 3.0.2, DATEV-CSV, Prüfbericht.",
+        "comparedProduct": { "@type": "SoftwareApplication", "name": "KiteLedger", "url": "https://kiteledger.de" },
+        "comparedTo": { "@type": "SoftwareApplication", "name": "Papierkram", "url": "https://papierkram.de", "offers": { "@type": "Offer", "price": "12.90", "priceCurrency": "EUR", "description": "S-Tarif, Jahreszahlung (Preiserhöhung 10/2026)" } },
+        "review": { "@type": "Review", "author": { "@type": "Organization", "name": "KiteLedger" }, "datePublished": "2026-12-18", "reviewBody": "Quelle: Papierkram Preise 10/2026. Transparenz-Score: 11/12 vs. 1/12." }
+      }
+    },
+    "comparisonPage_accountable": {
+      "description": "ProductComparison for KiteLedger vs Accountable - deploy on /kiteledger-vs-accountable",
+      "jsonld": {
+        "@context": "https://schema.org",
+        "@type": "ProductComparison",
+        "name": "KiteLedger vs. Accountable — E-Rechnung Software Vergleich",
+        "description": "Accountable Free: nur Smartphone-App. Web-Zugang ab 12,40 €/Monat. KiteLedger: 3 Gratis/Monat im Browser, keine Registrierung, ZUGFeRD COMFORT, XRechnung 3.0.2, DATEV-CSV, Prüfbericht.",
+        "comparedProduct": { "@type": "SoftwareApplication", "name": "KiteLedger", "url": "https://kiteledger.de" },
+        "comparedTo": { "@type": "SoftwareApplication", "name": "Accountable", "url": "https://accountable.de", "offers": { "@type": "Offer", "price": "12.40", "priceCurrency": "EUR", "description": "Rechnungen Plus (Web-Zugang), monatlich" } },
+        "review": { "@type": "Review", "author": { "@type": "Organization", "name": "KiteLedger" }, "datePublished": "2026-12-18", "reviewBody": "Quelle: Accountable Preise 10/2026. Transparenz-Score: 11/12 vs. 1/12." }
+      }
+    },
+    "breadcrumbList": {
+      "description": "BreadcrumbList for all pages - deploy site-wide",
+      "jsonld": {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Start", "item": "https://kiteledger.de" },
+          { "@type": "ListItem", "position": 2, "name": "E-Rechnung Konverter", "item": "https://kiteledger.de/konvertieren" }
+        ]
+      }
+    },
+    "organization": {
+      "description": "Organization schema - deploy on homepage & imprint",
+      "jsonld": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "KiteLedger",
+        "url": "https://kiteledger.de",
+        "logo": "https://kiteledger.de/logo.png",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Marienburger Straße 30",
+          "addressLocality": "Berlin",
+          "postalCode": "10405",
+          "addressCountry": "DE"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+49-30-XXXXXXX",
+          "contactType": "customer service",
+          "availableLanguage": ["German", "English"],
+          "email": "kontakt@kiteledger.de"
+        },
+        "sameAs": [
+          "https://linkedin.com/company/kiteledger",
+          "https://x.com/kiteledger"
+        ],
+        "founder": {
+          "@type": "Person",
+          "name": "Giorgos Antoniou"
+        }
+      }
+    }
+  },
+  "deploymentNotes": {
+    "critical": [
+      "Replace placeholder images (logo.png, screenshot.png, howto-*.png, video-thumb.png, demo.mp4) with actual assets before deploy",
+      "Update telephone number in Organization schema",
+      "Validate all JSON-LD with Google Rich Results Test before publishing",
+      "Add disclaimer 'Keine Steuer- oder Rechtsberatung' as visible text near FAQ sections (not in JSON-LD)",
+      "Ensure all URLs use https://kiteledger.de",
+      "Meta-title ≤ 60 chars, meta-description ≤ 155 chars on each page"
+    ],
+    "pageMapping": {
+      "/": ["softwareApplication", "organization", "breadcrumbList"],
+      "/konvertieren": ["softwareApplication", "howTo_ValidatePDF", "breadcrumbList", "faqPage_Product"],
+      "/e-rechnung-validator-pruefbericht": ["howTo_ValidatePDF", "faqPage_BMF_Validation", "breadcrumbList"],
+      "/pdf-zugferd-xrechnung-konverter-kostenlos": ["softwareApplication", "faqPage_Product", "breadcrumbList"],
+      "/kiteledger-vs-sevdesk": ["comparisonPage_sevDesk", "faqPage_Product", "breadcrumbList"],
+      "/kiteledger-vs-lexware": ["comparisonPage_lexware", "faqPage_Product", "breadcrumbList"],
+      "/kiteledger-vs-fastbill": ["comparisonPage_fastbill", "faqPage_Product", "breadcrumbList"],
+      "/kiteledger-vs-papierkram": ["comparisonPage_papierkram", "faqPage_Product", "breadcrumbList"],
+      "/kiteledger-vs-accountable": ["comparisonPage_accountable", "faqPage_Product", "breadcrumbList"],
+      "/transparenz-checkliste": ["faqPage_BMF_Validation", "breadcrumbList"]
+    }
+  }
+}

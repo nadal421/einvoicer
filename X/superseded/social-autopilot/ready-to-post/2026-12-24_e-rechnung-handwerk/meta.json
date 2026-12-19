@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-24",
+  "topic": "e-rechnung-handwerk",
+  "facts_used": [
+    "Receiving required since 2025-01-01 for all businesses",
+    "Issuing 2027 for >800k prior-year turnover domestic B2B; 2028 all domestic B2B",
+    "KiteLedger converts PDF to ZUGFeRD EN16931 (COMFORT), 3 free/month, no registration",
+    "Target includes Handwerk"
+  ],
+  "status": "ready",
+  "assets": {
+    "instagram": "instagram.png",
+    "linkedin": "linkedin.png",
+    "tiktok": "tiktok.mp4"
+  }
+}

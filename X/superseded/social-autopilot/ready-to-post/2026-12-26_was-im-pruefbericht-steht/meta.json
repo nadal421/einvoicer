@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-26",
+  "topic": "was-im-pruefbericht-steht",
+  "facts_used": [
+    "KiteLedger validates XML against XSD and Schematron before download, plus sum check",
+    "Validation result shown as report",
+    "No independent PDF/A-3 conformity check claimed"
+  ],
+  "status": "ready",
+  "assets": {
+    "instagram": "instagram.png",
+    "linkedin": "linkedin.png",
+    "tiktok": "tiktok.mp4"
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "version": "1.0",
+  "generated": "2026-12-18T13:48:00Z",
+  "source": "growth-wave-4/consistency-report.md",
+  "purpose": "Pre-deploy meta-tag patches for 6 title and 4 description overshots flagged in Wave 4 QA. Read-only patch set — source files in growth-wave-2/ and growth-wave-3/ are NOT modified.",
+  "targets": {
+    "meta_title_max_chars": 60,
+    "meta_description_max_chars": 155
+  },
+  "patches": {
+    "meta_titles": [
+      {
+        "id": "MT-01",
+        "source_file": "growth-wave-2/seo-landing-pages.md",
+        "section": "PAGE A — E-Rechnung Validator & Prüfbericht",
+        "context": "META TAGS block, <title>",
+        "before": "E-Rechnung Validator mit Prüfbericht: XSD + Schematron + Summen | KiteLedger",
+        "before_len": 76,
+        "after": "E-Rechnung Validator mit Prüfbericht | KiteLedger",
+        "after_len": 47,
+        "diff": "-29 chars",
+        "keywords_preserved": ["E-Rechnung", "Validator", "Prüfbericht", "KiteLedger"],
+        "status": "ready"
+      },
+      {
+        "id": "MT-02",
+        "source_file": "growth-wave-2/seo-landing-pages.md",
+        "section": "PAGE B — Free PDF to ZUGFeRD/XRechnung Converter",
+        "context": "META TAGS block, <title>",
+        "before": "PDF zu ZUGFeRD/XRechnung kostenlos: 3/Monat, keine Anmeldung, DATEV-CSV | KiteLedger",
+        "before_len": 84,
+        "after": "PDF in ZUGFeRD/XRechnung umwandeln | KiteLedger",
+        "after_len": 46,
+        "diff": "-38 chars",
+        "keywords_preserved": ["PDF", "ZUGFeRD", "XRechnung", "umwandeln", "KiteLedger"],
+        "status": "ready"
+      },
+      {
+        "id": "MT-03",
+        "source_file": "growth-wave-2/seo-landing-pages.md",
+        "section": "PAGE C — E-Rechnung Alternative / Pay-per-use",
+        "context": "META TAGS block, <title>",
+        "before": "E-Rechnung Alternative: Pay-per-use statt Abo (sevDesk, Lexware, FastBill) | KiteLedger",
+        "before_len": 78,
+        "after": "E-Rechnung Alternative: Pay-per-use statt Abo | KiteLedger",
+        "after_len": 56,
+        "diff": "-22 chars",
+        "keywords_preserved": ["E-Rechnung", "Alternative", "Pay-per-use", "Abo", "KiteLedger"],
+        "status": "ready"
+      },
+      {
+        "id": "MT-04",
+        "source_file": "growth-wave-2/comparison-pages-pack.md",
+        "section": "VERGLEICH 1: KiteLedger vs. sevDesk",
+        "context": "Meta-Title field",
+        "before": "KiteLedger vs. sevDesk: Pay-per-use (0,90 €) vs. 25,90 €/Monat Abo",
+        "before_len": 61,
+        "after": "KiteLedger vs. sevDesk: 0,90 € statt 25,90 € Abo",
+        "after_len": 49,
+        "diff": "-12 chars",
+        "keywords_preserved": ["KiteLedger", "sevDesk", "0,90 €", "25,90 €", "Abo"],
+        "status": "ready"
+      },
+      {
+        "id": "MT-05",
+        "source_file": "growth-wave-3/branch-micro-pages.md",
+        "section": "SEITE 1: HANDWERK / BAU",
+        "context": "Meta-Title",
+        "before": "E-Rechnung für Handwerk & Bau: Abschlagsrechnungen, Bauabzugsteuer, Pflicht 2027",
+        "before_len": 76,
+        "after": "E-Rechnung für Handwerk & Bau | KiteLedger",
+        "after_len": 40,
+        "diff": "-36 chars",
+        "keywords_preserved": ["E-Rechnung", "Handwerk", "Bau", "KiteLedger"],
+        "status": "ready"
+      },
+      {
+        "id": "MT-06",
+        "source_file": "growth-wave-3/branch-micro-pages.md",
+        "section": "SEITE 2: AGENTUREN / KREATIVE",
+        "context": "Meta-Title",
+        "before": "E-Rechnung für Agenturen & Kreative: Honorarnoten, Auslagen, Kleinunternehmer, Auslandskunden",
+        "before_len": 90,
+        "after": "E-Rechnung für Agenturen & Kreative | KiteLedger",
+        "after_len": 46,
+        "diff": "-44 chars",
+        "keywords_preserved": ["E-Rechnung", "Agenturen", "Kreative", "KiteLedger"],
+        "status": "ready"
+      }
+    ],
+    "meta_descriptions": [
+      {
+        "id": "MD-01",
+        "source_file": "growth-wave-2/seo-landing-pages.md",
+        "section": "PAGE A — E-Rechnung Validator & Prüfbericht",
+        "context": "META TAGS block, meta name=description",
+        "before": "Validiere ZUGFeRD & XRechnung VOR dem Versand: XSD-Schema, Schematron (EN 16931)...",
+        "before_len": 163,
+        "after": "Validiere ZUGFeRD & XRechnung VOR dem Versand: XSD-Schema, Schematron, Summenabgleich + Prüfbericht. 3 Gratis/Monat testen.",
+        "after_len": 128,
+        "diff": "-35 chars",
+        "keywords_preserved": ["ZUGFeRD", "XRechnung", "Validator", "Prüfbericht", "Gratis"],
+        "status": "ready"
+      },
+      {
+        "id": "MD-02",
+        "source_file": "growth-wave-2/seo-landing-pages.md",
+        "section": "PAGE B — Free PDF to ZUGFeRD/XRechnung Converter",
+        "context": "META TAGS block, meta name=description",
+        "before": "PDF-Rechnung in E-Rechnung (ZUGFeRD COMFORT / XRechnung 3.0.2) konvertieren. 3 G...",
+        "before_len": 178,
+        "after": "PDF-Rechnung in ZUGFeRD COMFORT / XRechnung 3.0.2 konvertieren. 3 Gratis/Monat ohne Anmeldung, DATEV-CSV inklusive.",
+        "after_len": 132,
+        "diff": "-46 chars",
+        "keywords_preserved": ["PDF", "ZUGFeRD", "COMFORT", "XRechnung", "3.0.2", "konvertieren", "Gratis", "DATEV-CSV"],
+        "status": "ready"
+      },
+      {
+        "id": "MD-03",
+        "source_file": "growth-wave-2/seo-landing-pages.md",
+        "section": "PAGE C — E-Rechnung Alternative / Pay-per-use",
+        "context": "META TAGS block, meta name=description",
+        "before": "Kein 25 €/Monat Abo für 5 Rechnungen. KiteLedger: Pay-per-use ab 0,90 €, 3 Grati...",
+        "before_len": 182,
+        "after": "Kein Abo für wenige Rechnungen: KiteLedger Pay-per-use ab 0,90 €. 3 Gratis/Monat ohne Registrierung, DATEV-CSV gratis.",
+        "after_len": 133,
+        "diff": "-49 chars",
+        "keywords_preserved": ["Abo", "Rechnungen", "KiteLedger", "Pay-per-use", "0,90 €", "Gratis", "Registrierung", "DATEV-CSV"],
+        "status": "ready"
+      },
+      {
+        "id": "MD-04",
+        "source_file": "growth-wave-3/branch-micro-pages.md",
+        "section": "TEMPLATE — Meta Description (all 4 branch pages)",
+        "context": "Meta-Template block",
+        "before": "[Branche]-spezifisch: Ausstellungspflicht 2027/2028, ZUGFeRD/XRechnung, Teilrech...",
+        "before_len": 179,
+        "after": "Branche-spezifisch: E-Rechnung-Pflicht 2027/2028, ZUGFeRD/XRechnung, DATEV-CSV gratis. 3 Gratis/Monat ohne Registrierung testen.",
+        "after_len": 135,
+        "diff": "-44 chars",
+        "keywords_preserved": ["E-Rechnung", "Pflicht", "2027", "2028", "ZUGFeRD", "XRechnung", "DATEV-CSV", "Gratis", "Registrierung"],
+        "status": "ready"
+      }
+    ],
+    "qa_validation": {
+      "all_titles_under_60": true,
+      "all_descriptions_under_155": true,
+      "keywords_preserved": true,
+      "du_form": true,
+      "hashtags_consistent": true,
+      "no_forbidden_claims": true,
+      "price_notation": "0,90 € (komma, konsistent)",
+      "disclaimer_unchanged": "Keine Steuer- oder Rechtsberatung"
+    }
+  }
+}

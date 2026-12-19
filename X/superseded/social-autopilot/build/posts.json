@@ -1,0 +1,295 @@
+[
+  {
+    "folder": "2026-12-15_pdf-ist-keine-e-rechnung",
+    "date": "2026-12-15",
+    "topic": "pdf-ist-keine-e-rechnung",
+    "eyebrow": "E-RECHNUNG 2027",
+    "headline": "PDF ist keine\nE-Rechnung.",
+    "sub": "Für Freiberufler und kleine Unternehmen: ohne Softwarewechsel starten.",
+    "bullets": [
+      "Ab 2027: Ausstellungspflicht bei > 800.000 € Vorjahresumsatz (inländisches B2B).",
+      "Ab 2028: Ausstellungspflicht für alle im inländischen B2B.",
+      "Empfangen müssen alle Unternehmen schon seit 1.1.2025.",
+      "PDF hochladen → prüfen → ZUGFeRD mit Prüfbericht laden."
+    ],
+    "facts": [
+      "Issuing 2027 for >800k prior-year turnover domestic B2B; 2028 all domestic B2B",
+      "Receiving required since 2025-01-01 for all businesses",
+      "Normal PDF is not an e-invoice; valid: XRechnung or ZUGFeRD >=2.0.1 EN 16931",
+      "KiteLedger: PDF upload, check data, download ZUGFeRD EN16931 (COMFORT), XSD+Schematron+sum check, 3 free/month, no registration"
+    ],
+    "instagram": "PDF ist keine E-Rechnung.\n\nWenn du deine Rechnungen in Word oder Excel schreibst, brauchst du trotzdem eine Lösung für die E-Rechnung.\n\nSo geht's mit KiteLedger:\n1. PDF hochladen\n2. Daten prüfen\n3. ZUGFeRD-PDF mit Prüfbericht herunterladen\n\n✅ 3 Konvertierungen pro Monat kostenlos\n✅ Ohne Registrierung\n✅ Für Freiberufler und Kleinunternehmen\n\nLink in der Bio: kiteledger.de\n\n#ERechnung #ZUGFeRD #XRechnung #Freiberufler #Kleinunternehmen #Selbstständig #Buchhaltung #Rechnung",
+    "linkedin": "PDF ist keine E-Rechnung.\n\nSeit 1. Januar 2025 müssen Unternehmen E-Rechnungen empfangen können. Ab 1. Januar 2027 gilt die Ausstellungspflicht für Unternehmen mit mehr als 800.000 € Vorjahresumsatz im inländischen B2B, ab 1. Januar 2028 für alle.\n\nWer in Word oder Excel rechnet, muss nicht sofort das Programm wechseln: PDF hochladen, Daten prüfen, ZUGFeRD-PDF mit technischem Prüfbericht herunterladen (XSD + Schematron).\n\n3 Konvertierungen pro Kalendermonat kostenlos, ohne Registrierung.\nhttps://kiteledger.de\n\n#ERechnung #ZUGFeRD #XRechnung #Freiberufler #Kleinunternehmen",
+    "tiktok": "PDF ist keine E-Rechnung! So machst du aus deiner Word/Excel-Rechnung eine ZUGFeRD-E-Rechnung in 3 Schritten. 3x pro Monat kostenlos. Link im Profil. #ERechnung #ZUGFeRD #Freelancer #Buchhaltung #Selbstständig #Kleinunternehmen",
+    "tip": "Tipp: Starte mit einer bestehenden PDF-Rechnung – kein Softwarewechsel nötig.",
+    "status": "ready"
+  },
+  {
+    "folder": "2026-12-16_word-excel-zu-zugferd",
+    "date": "2026-12-16",
+    "topic": "word-excel-zu-zugferd",
+    "eyebrow": "OHNE SOFTWAREWECHSEL",
+    "headline": "Word/Excel reicht\nals Start.",
+    "sub": "Aus deiner bestehenden PDF-Rechnung wird eine ZUGFeRD-E-Rechnung.",
+    "bullets": [
+      "Rechnung wie gewohnt in Word oder Excel schreiben.",
+      "PDF bei KiteLedger hochladen und Daten prüfen.",
+      "ZUGFeRD-PDF (EN 16931, COMFORT) herunterladen.",
+      "Prüfbericht inklusive: XSD + Schematron + Summenabgleich."
+    ],
+    "facts": [
+      "KiteLedger converts existing PDF invoices to ZUGFeRD EN 16931 (COMFORT)",
+      "3 free conversions per calendar month, no registration",
+      "XSD+Schematron validation + sum check; report downloadable",
+      "DATEV CSV export (SKR03/04) also in free plan"
+    ],
+    "instagram": "Du schreibst Rechnungen in Word oder Excel?\n\nDann brauchst du keinen großen Softwarewechsel.\n\nSo geht's:\n1. PDF hochladen\n2. Daten prüfen\n3. ZUGFeRD-PDF laden\n\nMit technischem Prüfbericht. 3x/Monat kostenlos. Ohne Registrierung.\n\nLink in der Bio: kiteledger.de\n\n#ERechnung #ZUGFeRD #Word #Excel #Freiberufler #Handwerk #Selbstständig #Rechnung",
+    "linkedin": "Du schreibst Rechnungen in Word oder Excel? Dafür brauchst du keine neue Buchhaltungssoftware.\n\nSo funktioniert's mit KiteLedger:\n1. PDF-Rechnung hochladen\n2. Erkannte Daten prüfen und ergänzen\n3. ZUGFeRD-PDF herunterladen – mit technischem Prüfbericht (XSD + Schematron, Summenabgleich)\n\n3 Konvertierungen pro Kalendermonat kostenlos. Ohne Registrierung. DATEV-CSV-Export (SKR03/04) auch im kostenlosen Plan.\n\nhttps://kiteledger.de\n\n#ERechnung #ZUGFeRD #Freiberufler #Handwerk #Kleinunternehmen",
+    "tiktok": "Rechnungen in Word/Excel? Kein neues Programm nötig. PDF hochladen → prüfen → ZUGFeRD-E-Rechnung runterladen. 3x gratis/Monat. Link im Profil. #ERechnung #Excel #Word #Freelancer #Buchhaltung #Selbstständig",
+    "tip": "Tipp: Die PDF aus Word/Excel ist der Start – die XML-Daten machen die E-Rechnung.",
+    "status": "ready"
+  },
+  {
+    "folder": "2026-12-17_xrechnung-vs-zugferd",
+    "date": "2026-12-17",
+    "topic": "xrechnung-vs-zugferd",
+    "eyebrow": "FORMAT-WISSEN",
+    "headline": "XRechnung oder\nZUGFeRD?",
+    "sub": "Beides kann gültig sein. Der Unterschied ist einfach.",
+    "bullets": [
+      "XRechnung: reines XML – maschinenlesbar.",
+      "ZUGFeRD: PDF mit eingebettetem XML – lesbar und maschinenlesbar.",
+      "Gültig: ZUGFeRD-Profile ab EN 16931 (COMFORT).",
+      "MINIMUM und BASIC-WL reichen für die Pflicht nicht aus."
+    ],
+    "facts": [
+      "XRechnung = pure XML; ZUGFeRD = PDF with embedded XML (CII), EN 16931 profile",
+      "Valid: XRechnung or ZUGFeRD >=2.0.1 EN16931; MINIMUM/BASIC-WL not sufficient",
+      "KiteLedger produces ZUGFeRD EN16931 (COMFORT), optional XRechnung profile with Leitweg-ID"
+    ],
+    "instagram": "XRechnung vs. ZUGFeRD – kurz erklärt\n\nXRechnung = nur XML (Maschine liest)\nZUGFeRD = PDF + eingebettetes XML (Mensch + Maschine)\n\nWichtig: Nur ZUGFeRD ab Profil EN 16931 (COMFORT) ist gültig. MINIMUM/BASIC-WL reicht nicht.\n\nKiteLedger macht aus deiner PDF eine ZUGFeRD-E-Rechnung mit Prüfbericht.\n\nLink in der Bio: kiteledger.de\n\n#ERechnung #ZUGFeRD #XRechnung #Freiberufler #Buchhaltung #Selbstständig",
+    "linkedin": "XRechnung oder ZUGFeRD – was ist der Unterschied?\n\nXRechnung ist eine reine XML-Datei. Maschinen können sie lesen, Menschen ohne Viewer nicht.\n\nZUGFeRD ist ein PDF mit eingebetteter XML-Datei. Das PDF sieht aus wie immer – maßgeblich sind die eingebetteten XML-Daten.\n\nWichtig: Für die E-Rechnungspflicht reicht ZUGFeRD nur ab Profil EN 16931 (COMFORT). MINIMUM und BASIC-WL reichen nicht.\n\nKiteLedger erzeugt ZUGFeRD (EN 16931) aus deiner PDF-Rechnung und prüft XML gegen XSD und Schematron.\n\nhttps://kiteledger.de\n\n#ERechnung #ZUGFeRD #XRechnung #EN16931",
+    "tiktok": "XRechnung vs ZUGFeRD – der einfache Unterschied. Und warum MINIMUM nicht reicht. Link im Profil. #ERechnung #ZUGFeRD #XRechnung #Buchhaltung #Freelancer",
+    "tip": "Tipp: Für die meisten Freiberufler ist ZUGFeRD der einfachere Einstieg.",
+    "status": "ready"
+  },
+  {
+    "folder": "2026-12-18_pruefbericht-xsd-schematron",
+    "date": "2026-12-18",
+    "topic": "pruefbericht-xsd-schematron",
+    "eyebrow": "VOR DEM VERSAND",
+    "headline": "Warum der\nPrüfbericht zählt.",
+    "sub": "Eine E-Rechnung muss technisch stimmen – nicht nur gut aussehen.",
+    "bullets": [
+      "XSD-Prüfung: ist die XML-Struktur korrekt?",
+      "Schematron: sind die Geschäftsregeln erfüllt?",
+      "Summenabgleich: stimmen Netto, Steuer, Brutto?",
+      "KiteLedger zeigt das Ergebnis als Prüfbericht vor dem Download."
+    ],
+    "facts": [
+      "KiteLedger validates XML against XSD and Schematron before download, plus sum check",
+      "Validation result shown as report",
+      "No independent PDF/A-3 conformity check claimed"
+    ],
+    "instagram": "Warum ein Prüfbericht wichtig ist:\n\nEine ZUGFeRD-Rechnung sieht aus wie ein normales PDF. Entscheidend ist aber die eingebettete XML.\n\nKiteLedger prüft vor dem Download:\n• XSD (Struktur)\n• Schematron (Regeln)\n• Summenabgleich\n\nErgebnis: Prüfbericht zum Download.\n\nLink in der Bio: kiteledger.de\n\n#ERechnung #ZUGFeRD #XRechnung #Freiberufler #Buchhaltung #Selbstständig",
+    "linkedin": "Eine ZUGFeRD-Rechnung sieht aus wie ein normales PDF. Maßgeblich sind aber die eingebetteten XML-Daten.\n\nDeshalb prüft KiteLedger vor dem Download:\n• XML gegen XSD (Struktur)\n• XML gegen Schematron (Geschäftsregeln)\n• Summenabgleich (Netto, Steuer, Brutto)\n\nDas Ergebnis gibt es als Prüfbericht. Eine unabhängige PDF/A-3-Konformitätsprüfung gibt es nicht.\n\nhttps://kiteledger.de\n\n#ERechnung #ZUGFeRD #EN16931 #Buchhaltung",
+    "tiktok": "E-Rechnung verschickt, aber falsch aufgebaut? Darum zählt der Prüfbericht: XSD, Schematron, Summencheck. Link im Profil. #ERechnung #ZUGFeRD #Buchhaltung #Freelancer #Selbstständig",
+    "tip": "Tipp: Prüf den Prüfbericht vor dem Versand – nicht erst beim Empfänger.",
+    "status": "ready"
+  },
+  {
+    "folder": "2026-12-19_kleinunternehmer-empfangen-ausstellen",
+    "date": "2026-12-19",
+    "topic": "kleinunternehmer-empfangen-ausstellen",
+    "eyebrow": "KLEINUNTERNEHMER",
+    "headline": "§ 19 UStG: Was gilt\nfür dich?",
+    "sub": "Kleinunternehmer müssen empfangen – ausstellen ist anders geregelt.",
+    "bullets": [
+      "Ausstellung: für Kleinunternehmer nach § 19 UStG ausgenommen.",
+      "Empfang: seit 1.1.2025 Pflicht – E-Mail-Postfach reicht.",
+      "Aufbewahrung: 8 Jahre im Originalformat (§ 147 AO, § 14b UStG).",
+      "Freiwillig: PDF hochladen → ZUGFeRD laden (3×/Monat gratis)."
+    ],
+    "facts": [
+      "Small businesses under §19 UStG exempt from issuing e-invoices",
+      "Receiving required for all businesses since 2025-01-01",
+      "Retention 8 years original format §147 AO §14b UStG"
+    ],
+    "instagram": "Kleinunternehmer (§ 19 UStG) & E-Rechnung:\n\nAusstellen? Ausgenommen.\nEmpfangen? Pflicht seit 2025.\nAufbewahren? 8 Jahre im Originalformat.\n\nDu willst trotzdem ZUGFeRD senden? KiteLedger macht's aus deiner PDF. 3x/Monat kostenlos.\n\nLink in der Bio: kiteledger.de\n\n#Kleinunternehmer #ERechnung #ZUGFeRD #Freiberufler #Selbstständig #Steuern #Buchhaltung",
+    "linkedin": "Kleinunternehmer nach § 19 UStG: Was gilt bei der E-Rechnung?\n\nAusstellung: von der Pflicht ausgenommen (Kleinunternehmer nach § 19 UStG).\nEmpfangen: seit 1.1.2025 Pflicht – ein E-Mail-Postfach reicht.\nAufbewahren: 8 Jahre im Originalformat (§ 147 AO, § 14b UStG).\n\nWenn du freiwillig auf ZUGFeRD umstellen willst oder Kunden es anfordern: KiteLedger wandelt deine PDF-Rechnung in eine ZUGFeRD-E-Rechnung (EN 16931) um – 3 Konvertierungen pro Monat kostenlos.\n\nhttps://kiteledger.de\n\n#ERechnung #Kleinunternehmer #Freiberufler #ZUGFeRD #Steuern",
+    "tiktok": "Kleinunternehmer: musst du E-Rechnungen schicken? Empfangen ja (seit 2025), ausstellen ausgenommen. Link im Profil. #Kleinunternehmer #ERechnung #Steuern #Freelancer #Selbstständig",
+    "tip": "Tipp: Empfang und Ausstellung sind zwei verschiedene Pflichten.",
+    "status": "ready"
+  },
+  {
+    "folder": "2026-12-20_datev-export-auch-gratis",
+    "date": "2026-12-20",
+    "topic": "datev-export-auch-gratis",
+    "eyebrow": "AUCH IM GRATIS-PLAN",
+    "headline": "DATEV-Export\ninklusive.",
+    "sub": "ZUGFeRD konvertieren und die Buchungsdaten als CSV mitnehmen.",
+    "bullets": [
+      "DATEV-CSV-Export (SKR03/SKR04) auch im kostenlosen Plan.",
+      "3 Konvertierungen pro Kalendermonat kostenlos.",
+      "Ohne Registrierung starten.",
+      "Für Freiberufler und kleine Unternehmen, die mit DATEV arbeiten."
+    ],
+    "facts": [
+      "DATEV CSV export (SKR03/04) is also in the free plan",
+      "3 conversions per calendar month free, no registration"
+    ],
+    "instagram": "DATEV-Export auch im kostenlosen Plan.\n\nMit KiteLedger kannst du deine PDF-Rechnung in ZUGFeRD umwandeln und die Buchungsdaten als DATEV-CSV (SKR03/SKR04) exportieren.\n\n3 Konvertierungen pro Kalendermonat kostenlos. Ohne Registrierung.\n\nLink in der Bio: kiteledger.de\n\n#ERechnung #DATEV #ZUGFeRD #Buchhaltung #Freiberufler #Kleinunternehmen #Selbstständig",
+    "linkedin": "DATEV-Export ist auch im kostenlosen Plan von KiteLedger enthalten.\n\nAblauf:\n1. PDF-Rechnung hochladen\n2. Daten prüfen\n3. ZUGFeRD-PDF herunterladen + DATEV-CSV (SKR03/SKR04) exportieren\n\n3 Konvertierungen pro Kalendermonat kostenlos, ohne Registrierung.\n\nhttps://kiteledger.de\n\n#ERechnung #DATEV #ZUGFeRD #Buchhaltung #Freiberufler",
+    "tiktok": "DATEV-Export auch gratis. PDF hochladen, ZUGFeRD bekommen, DATEV-CSV (SKR03/SKR04) mitnehmen. Link im Profil. #ERechnung #DATEV #Buchhaltung #Freelancer #ZUGFeRD",
+    "tip": "Tipp: DATEV-CSV (SKR03/SKR04) kannst du auch im kostenlosen Plan exportieren.",
+    "status": "ready"
+  },
+  {
+    "folder": "2026-12-21_empfangspflicht-seit-2025",
+    "date": "2026-12-21",
+    "topic": "empfangspflicht-seit-2025",
+    "eyebrow": "SCHON SEIT 2025",
+    "headline": "Empfangen können\nist Pflicht.",
+    "sub": "Auch wenn du noch keine E-Rechnung ausstellst: empfangen musst du sie können.",
+    "bullets": [
+      "Empfangspflicht seit 1.1.2025 – gilt für alle Unternehmen.",
+      "Ein E-Mail-Postfach reicht für den Empfang.",
+      "Aufbewahrung: 8 Jahre im Originalformat (§ 147 AO, § 14b UStG).",
+      "Ausstellung: ab 2027 (> 800.000 €) bzw. 2028 (alle, B2B)."
+    ],
+    "facts": [
+      "Receiving e-invoices required since 2025-01-01 for all businesses",
+      "Email inbox is sufficient for receiving",
+      "Retention 8 years original format §147 AO §14b UStG",
+      "Issuing 2027 for >800k turnover domestic B2B; 2028 all domestic B2B"
+    ],
+    "instagram": "Empfangen können ist schon Pflicht. Seit 1.1.2025.\n\nAuch wenn du noch keine E-Rechnungen schreibst: empfangen können musst du sie.\n\n✅ Ein E-Mail-Postfach reicht\n✅ 8 Jahre im Originalformat aufbewahren\n✅ Kleinunternehmer: Empfang ja, Ausstellung anders geregelt\n\nWenn du ausstellen musst: kiteledger.de wandelt deine PDF in ZUGFeRD um (3x/Monat gratis).\n\nLink in der Bio: kiteledger.de\n\n#ERechnung #Kleinunternehmer #Freiberufler #Selbstständig #ZUGFeRD #Buchhaltung",
+    "linkedin": "E-Rechnungen empfangen können: Das gilt schon seit dem 1. Januar 2025 – für alle Unternehmen, auch Kleinunternehmer.\n\nEin E-Mail-Postfach reicht. Wichtig: Die Datei muss 8 Jahre im Originalformat aufbewahrt werden (§ 147 AO, § 14b UStG). Ein Ausdruck reicht nicht.\n\nWenn du selbst E-Rechnungen ausstellen musst, kann KiteLedger aus deiner PDF-Rechnung eine ZUGFeRD-E-Rechnung (EN 16931) machen – mit Prüfbericht.\n\nhttps://kiteledger.de\n\n#ERechnung #ZUGFeRD #Kleinunternehmer #Freiberufler #Buchhaltung",
+    "tiktok": "Seit 2025 muss jede Firma E-Rechnungen empfangen können. Auch Kleinunternehmer. Link im Profil. #ERechnung #Kleinunternehmer #Freelancer #Selbstständig #Buchhaltung #ZUGFeRD",
+    "tip": "Tipp: E-Rechnungen immer im Originalformat aufbewahren, nicht nur als Ausdruck.",
+    "status": "ready"
+  },
+  {
+    "folder": "2026-12-22_frist-2027-2028",
+    "date": "2026-12-22",
+    "topic": "frist-2027-2028",
+    "eyebrow": "FRISTEN",
+    "headline": "2027 oder 2028 –\nwann musst du?",
+    "sub": "Die E-Rechnungspflicht kommt in Stufen. Hier ist der Überblick.",
+    "bullets": [
+      "Seit 1.1.2025: Empfangspflicht für alle Unternehmen.",
+      "Ab 1.1.2027: Ausstellungspflicht bei > 800.000 € Vorjahresumsatz (inländisches B2B).",
+      "Ab 1.1.2028: Ausstellungspflicht für alle im inländischen B2B.",
+      "Ausnahmen: § 19 UStG (Ausstellen), Kleinbeträge bis 250 €, Fahrausweise, B2C."
+    ],
+    "facts": [
+      "Receiving since 2025-01-01 all businesses",
+      "Issuing 2027-01-01 for >800k prior-year turnover domestic B2B",
+      "Issuing 2028-01-01 for all domestic B2B",
+      "Exceptions: §19 UStG issuing exempt, small amounts <=250 EUR, tickets, B2C"
+    ],
+    "instagram": "E-Rechnung: Wann musst du wirklich?\n\n2025: Empfangen können (alle).\n2027: Ausstellungspflicht bei > 800.000 € Vorjahresumsatz (inländisches B2B).\n2028: Ausstellungspflicht für alle (inländisches B2B).\n\nAusnahmen beim Ausstellen: § 19 UStG, Kleinbeträge bis 250 €, Fahrausweise, B2C.\n\nVorbereiten ohne Softwarewechsel: kiteledger.de\n\nLink in der Bio.\n\n#ERechnung #ZUGFeRD #Freiberufler #Kleinunternehmen #Selbstständig #Buchhaltung",
+    "linkedin": "E-Rechnung: Die Fristen im Überblick.\n\nSeit 1. Januar 2025: Empfangspflicht für alle Unternehmen.\nAb 1. Januar 2027: Ausstellungspflicht für Unternehmen mit mehr als 800.000 € Vorjahresumsatz im inländischen B2B.\nAb 1. Januar 2028: Ausstellungspflicht für alle Unternehmen im inländischen B2B.\n\nAusnahmen beim Ausstellen: Kleinunternehmer nach § 19 UStG, Kleinbetragsrechnungen bis 250 €, Fahrausweise, B2C.\n\nWer in Word oder Excel schreibt, kann mit KiteLedger bestehende PDF-Rechnungen in ZUGFeRD (EN 16931) umwandeln – 3 Konvertierungen pro Kalendermonat kostenlos.\n\nhttps://kiteledger.de\n\n#ERechnung #ZUGFeRD #XRechnung #Freiberufler",
+    "tiktok": "E-Rechnung Fristen: 2025 empfangen. 2027 >800k. 2028 alle. Link im Profil. #ERechnung #Freelancer #Selbstständig #Buchhaltung #ZUGFeRD",
+    "tip": "Tipp: Prüfe deinen Vorjahresumsatz – er entscheidet über den Start 2027 oder 2028.",
+    "status": "ready"
+  },
+  {
+    "folder": "2026-12-23_leitweg-id-b2g",
+    "date": "2026-12-23",
+    "topic": "leitweg-id-b2g",
+    "eyebrow": "B2G / XRECHNUNG",
+    "headline": "Leitweg-ID:\nwann brauchst du sie?",
+    "sub": "Wenn du an Behörden rechnest, braucht die XRechnung oft eine Leitweg-ID.",
+    "bullets": [
+      "Leitweg-ID = Routing-Adresse für Rechnungen an öffentliche Auftraggeber.",
+      "Sie wird vom öffentlichen Auftraggeber vergeben.",
+      "Bei B2G-Rechnungen wird sie in der XRechnung angegeben.",
+      "KiteLedger: XRechnung-Profil mit Leitweg-ID möglich."
+    ],
+    "facts": [
+      "KiteLedger supports XRechnung profile with Leitweg-ID (optional)",
+      "XRechnung is pure XML; used for B2G and also valid B2B format",
+      "No invented claims about specific authorities"
+    ],
+    "tip": "Tipp: Frag den Auftraggeber nach der Leitweg-ID, bevor du die Rechnung sendest.",
+    "status": "ready",
+    "instagram": "Leitweg-ID – wann brauchst du sie?\n\nWenn du eine Rechnung an eine Behörde stellst (B2G), braucht die XRechnung meist eine Leitweg-ID. Das ist die Routing-Adresse, damit die Rechnung beim richtigen Empfänger landet.\n\nWichtig:\n✅ Die Leitweg-ID bekommst du vom öffentlichen Auftraggeber\n✅ Sie wird in der XRechnung eingetragen\n\nMit KiteLedger kannst du deine PDF-Rechnung auch als XRechnung mit Leitweg-ID erstellen.\n\nLink in der Bio: kiteledger.de\n\n#ERechnung #XRechnung #LeitwegID #Freiberufler #Selbstständig #Buchhaltung",
+    "linkedin": "Leitweg-ID: Wann brauchst du sie?\n\nWenn du Rechnungen an öffentliche Auftraggeber stellst (B2G), wird für die XRechnung in der Regel eine Leitweg-ID benötigt. Sie dient als Routing-Adresse und wird vom öffentlichen Auftraggeber vergeben.\n\nPraktisch heißt das: Leitweg-ID vor dem Rechnungsversand beim Auftraggeber erfragen und in der XRechnung angeben.\n\nKiteLedger kann aus deiner PDF-Rechnung eine XRechnung mit Leitweg-ID erzeugen (optional auch ZUGFeRD EN 16931). 3 Konvertierungen pro Kalendermonat kostenlos.\n\nhttps://kiteledger.de\n\n#ERechnung #XRechnung #LeitwegID #Freiberufler #Kleinunternehmen",
+    "tiktok": "Rechnung an eine Behörde? Dann brauchst du oft eine Leitweg-ID für die XRechnung. Hol sie dir beim Auftraggeber. Link im Profil. #ERechnung #XRechnung #LeitwegID #Freelancer #Buchhaltung"
+  },
+  {
+    "folder": "2026-12-24_e-rechnung-handwerk",
+    "date": "2026-12-24",
+    "topic": "e-rechnung-handwerk",
+    "eyebrow": "HANDWERK",
+    "headline": "E-Rechnung\nim Handwerk.",
+    "sub": "Auch Handwerksbetriebe müssen E-Rechnungen empfangen und bald ausstellen.",
+    "bullets": [
+      "Seit 1.1.2025: E-Rechnungen empfangen können (alle Unternehmen).",
+      "Ab 2027/2028: Ausstellungspflicht im inländischen B2B (je nach Umsatz).",
+      "Rechnungen aus Word/Excel? Als PDF hochladen und umwandeln.",
+      "KiteLedger: ZUGFeRD (EN 16931) + Prüfbericht, 3×/Monat gratis."
+    ],
+    "facts": [
+      "Receiving required since 2025-01-01 for all businesses",
+      "Issuing 2027 for >800k prior-year turnover domestic B2B; 2028 all domestic B2B",
+      "KiteLedger converts PDF to ZUGFeRD EN16931 (COMFORT), 3 free/month, no registration",
+      "Target includes Handwerk"
+    ],
+    "tip": "Tipp: Prüfe jetzt, ob dein Betrieb 2027 oder erst 2028 ausstellen muss.",
+    "status": "ready",
+    "instagram": "E-Rechnung im Handwerk – was gilt?\n\nSeit 1.1.2025 müssen auch Handwerksbetriebe E-Rechnungen empfangen können. Ein E-Mail-Postfach reicht.\n\nFürs Ausstellen im inländischen B2B gilt:\n• ab 2027 bei > 800.000 € Vorjahresumsatz\n• ab 2028 für alle\n\nWenn du deine Rechnungen in Word oder Excel schreibst: PDF hochladen, Daten prüfen, ZUGFeRD-PDF mit Prüfbericht herunterladen. 3× pro Monat kostenlos.\n\nLink in der Bio: kiteledger.de\n\n#ERechnung #Handwerk #ZUGFeRD #Kleinunternehmen #Selbstständig #Buchhaltung #Rechnung",
+    "linkedin": "E-Rechnung im Handwerk: kurz eingeordnet\n\nSeit 1. Januar 2025 müssen auch Handwerksbetriebe E-Rechnungen empfangen können. Für das Ausstellen im inländischen B2B gilt: ab 2027 für Unternehmen mit mehr als 800.000 € Vorjahresumsatz, ab 2028 für alle.\n\nWer weiter in Word oder Excel schreibt, kann bestehende PDF-Rechnungen mit KiteLedger in ZUGFeRD (EN 16931) umwandeln – inklusive Prüfbericht (XSD, Schematron, Summenabgleich).\n\n3 Konvertierungen pro Kalendermonat kostenlos, ohne Registrierung.\n\nhttps://kiteledger.de\n\n#ERechnung #Handwerk #ZUGFeRD #Kleinunternehmen #Buchhaltung",
+    "tiktok": "Handwerk & E-Rechnung: Empfangen seit 2025 Pflicht. Ausstellen ab 2027/2028 je nach Umsatz. Link im Profil. #ERechnung #Handwerk #ZUGFeRD #Selbstständig #Buchhaltung"
+  },
+  {
+    "folder": "2026-12-25_kleinbetragsrechnung-250",
+    "date": "2026-12-25",
+    "topic": "kleinbetragsrechnung-250",
+    "eyebrow": "AUSNAHME",
+    "headline": "Kleinbetrags-\nrechnung bis 250 €.",
+    "sub": "Auch bei kleinen Beträgen lohnt sich ein Blick auf die E-Rechnungsregeln.",
+    "bullets": [
+      "Kleinbetragsrechnungen bis 250 € sind eine Ausnahme bei der Ausstellungspflicht.",
+      "Die Empfangspflicht seit 1.1.2025 gilt trotzdem für Unternehmen.",
+      "Andere Ausnahmen: B2C, Fahrausweise, § 19 UStG (Ausstellung).",
+      "Wenn du umstellst: KiteLedger macht aus PDF eine ZUGFeRD-E-Rechnung."
+    ],
+    "facts": [
+      "Small-amount invoices up to 250 EUR are an exception to issuing obligation (per product/roadmap rules context)",
+      "Receiving required since 2025-01-01 for all businesses",
+      "B2C and §19 UStG issuing exempt; tickets excluded",
+      "KiteLedger converts PDF to ZUGFeRD EN16931; 3 free/month"
+    ],
+    "tip": "Tipp: Prüfe pro Rechnung, ob wirklich eine Ausnahme greift – nicht pauschal.",
+    "status": "ready",
+    "instagram": "Kleinbetragsrechnung bis 250 € – was gilt?\n\nKleinbetragsrechnungen bis 250 € sind bei der E-Rechnungspflicht eine Ausnahme bei der Ausstellung.\n\nAber: Die Empfangspflicht seit 1.1.2025 gilt trotzdem für Unternehmen.\n\nWeitere Ausnahmen beim Ausstellen: B2C, Fahrausweise, Kleinunternehmer nach § 19 UStG.\n\nWenn du trotzdem digital umstellen willst: KiteLedger wandelt deine PDF in eine ZUGFeRD-E-Rechnung um (3×/Monat gratis).\n\nLink in der Bio: kiteledger.de\n\n#ERechnung #Kleinunternehmer #Freiberufler #ZUGFeRD #Buchhaltung #Selbstständig",
+    "linkedin": "Kleinbetragsrechnungen bis 250 € und die E-Rechnung\n\nKleinbetragsrechnungen bis 250 € sind eine Ausnahme bei der Ausstellungspflicht im B2B. Die Empfangspflicht seit 1. Januar 2025 gilt davon unabhängig für Unternehmen.\n\nWeitere Ausnahmen beim Ausstellen: B2C-Rechnungen, Fahrausweise und Kleinunternehmer nach § 19 UStG.\n\nWenn du freiwillig auf ZUGFeRD umstellen willst: KiteLedger wandelt bestehende PDF-Rechnungen in ZUGFeRD (EN 16931) um – mit Prüfbericht, 3 Konvertierungen pro Kalendermonat kostenlos.\n\nhttps://kiteledger.de\n\n#ERechnung #ZUGFeRD #Kleinunternehmen #Freiberufler #Buchhaltung",
+    "tiktok": "Kleinbetragsrechnung unter 250 €? Kann eine Ausnahme sein. Empfangspflicht gilt trotzdem. Link im Profil. #ERechnung #Freelancer #Buchhaltung #ZUGFeRD #Selbstständig"
+  },
+  {
+    "folder": "2026-12-26_was-im-pruefbericht-steht",
+    "date": "2026-12-26",
+    "topic": "was-im-pruefbericht-steht",
+    "eyebrow": "PRÜFBERICHT",
+    "headline": "Was im Prüfbericht\nwirklich steht.",
+    "sub": "Der Prüfbericht zeigt, ob die E-Rechnung technisch passt – vor dem Versand.",
+    "bullets": [
+      "XSD: Ist die XML-Struktur korrekt aufgebaut?",
+      "Schematron: Sind die Geschäftsregeln erfüllt?",
+      "Summenabgleich: Stimmen Netto, Steuer und Brutto?",
+      "KiteLedger zeigt den Prüfbericht vor dem Download an."
+    ],
+    "facts": [
+      "KiteLedger validates XML against XSD and Schematron before download, plus sum check",
+      "Validation result shown as report",
+      "No independent PDF/A-3 conformity check claimed"
+    ],
+    "tip": "Tipp: Ein sauberer Prüfbericht spart Rückfragen beim Empfänger.",
+    "status": "ready",
+    "instagram": "Was steht im Prüfbericht einer E-Rechnung?\n\nBevor du eine ZUGFeRD-E-Rechnung verschickst, solltest du die Technik prüfen.\n\nKiteLedger prüft:\n✅ XSD – stimmt die XML-Struktur?\n✅ Schematron – sind die Geschäftsregeln erfüllt?\n✅ Summenabgleich – stimmen Netto, Steuer, Brutto?\n\nDas Ergebnis siehst du als Prüfbericht vor dem Download.\n\nLink in der Bio: kiteledger.de\n\n#ERechnung #ZUGFeRD #Buchhaltung #Freiberufler #Selbstständig #Rechnung",
+    "linkedin": "Was im Prüfbericht einer E-Rechnung wirklich steht\n\nEine E-Rechnung muss technisch passen. KiteLedger prüft vor dem Download:\n• XSD: Ist die XML-Struktur korrekt?\n• Schematron: Sind die Geschäftsregeln erfüllt?\n• Summenabgleich: Stimmen Netto, Steuer und Brutto?\n\nDas Ergebnis wird als Prüfbericht angezeigt. Eine unabhängige PDF/A-3-Konformitätsprüfung bietet KiteLedger nicht.\n\nhttps://kiteledger.de\n\n#ERechnung #ZUGFeRD #EN16931 #Buchhaltung #Freiberufler",
+    "tiktok": "Was prüft der E-Rechnungs-Prüfbericht? XSD, Schematron, Summen. Kurz erklärt. Link im Profil. #ERechnung #ZUGFeRD #Buchhaltung #Freelancer #Selbstständig"
+  }
+]

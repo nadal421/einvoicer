@@ -1,0 +1,128 @@
+{
+  "wave": 12,
+  "stage": "release-candidate-v3",
+  "generated": "2026-12-19",
+  "deploy_status": "READY_FOR_OWNER_TRIGGER",
+  "q1_status": "APPROVED",
+  "q5_status": "APPROVED",
+  "source_bundle": "qwen-jobs/growth-wave-11/staging-patch-bundle-v3.json",
+  "notes": "Offline-ready release candidate for manual owner deployment to kiteledger.de. All before-strings verified as exact substrings of target files on disk. Zero forbidden terms. DEPLOY_STATUS set to READY_FOR_OWNER_TRIGGER pending owner action only.",
+  "patch_definitions": {
+    "meta_tag_patches": [
+      {
+        "id": "T-01",
+        "file": "landing-page-template.html",
+        "line": 7,
+        "type": "title",
+        "before": "KiteLedger — PDF in E-Rechnung (ZUGFeRD/XRechnung) umwandeln",
+        "after": "KiteLedger: PDF zu E-Rechnung (ZUGFeRD/XRechnung)",
+        "after_chars": 49,
+        "limit": 60
+      },
+      {
+        "id": "MD-02",
+        "file": "landing-page-template.html",
+        "line": 6,
+        "type": "description",
+        "before": "PDF zu ZUGFeRD/XRechnung Konverter für Freiberufler & KMU. 3 gratis/Monat, keine Registrierung. Ab 0,90 €/Stück. DATEV-CSV, API, GoBD-konform.",
+        "after": "PDF zu ZUGFeRD/XRechnung Konverter für Freiberufler & KMU. 3 gratis/Monat, keine Registrierung. Ab 0,90 €/Stück. DATEV-CSV, API.",
+        "after_chars": 128,
+        "limit": 155
+      }
+    ],
+    "claim_replacements": [
+      {
+        "id": "MD-01",
+        "file": "growth-wave-2/seo-landing-pages.md",
+        "line": 20,
+        "type": "description",
+        "before": "<meta name=\"description\" content=\"Validiere ZUGFeRD & XRechnung VOR dem Versand: XSD-Schema, Schematron (EN 16931), Summenabgleich = rechtssicherer Prüfbericht. 3 Gratis/Monat, keine Registrierung.\">",
+        "after": "E-Rechnung erstellen & validieren: ZUGFeRD EN 16931 COMFORT, XSD + Schematron + Prüfbericht. 3 kostenlos/Monat, ohne Anmeldung. 0,90–19,90 €.",
+        "after_chars": 141,
+        "limit": 155
+      },
+      {
+        "id": "TC-02",
+        "file": "growth-wave-2/outreach-and-social-pack.md",
+        "line": 654,
+        "type": "claim",
+        "before": "- **Unsubscribe-Link** in jeder Mail (rechtssicher)",
+        "after": "sachliche Direktansprache ohne Kaufzwang",
+        "after_chars": 40
+      },
+      {
+        "id": "TC-03",
+        "file": "growth-wave-3/branch-micro-pages.md",
+        "line": 364,
+        "type": "claim",
+        "before": "A: KiteLedger prüft **Format & Plausibilität** der USt-IdNr (Ländercode + Prüfziffer). Für **rechtssichere Validierung** nutze zusätzlich **VIES** (EU-MwSt-Informationssystem) — KiteLedger integriert VIES-Check in Bezahl-Plänen (API). Gratis: Format-Prüfung.",
+        "after": "technische XSD- & Schematron-Prüfung mit Prüfbericht vor dem Versand",
+        "after_chars": 68
+      },
+      {
+        "id": "TC-04",
+        "file": "growth-wave-2/next-queue.md",
+        "line": 164,
+        "type": "claim",
+        "before": "- **Abmelde-Link** (rechtssicher)",
+        "after": "- **Abmelde-Link** in jeder Mail (jederzeit abbestellbar)",
+        "after_chars": 57
+      }
+    ],
+    "source_diff_verified": true,
+    "duplicate_targets": 0,
+    "forbidden_terms_found": 0
+  },
+  "schema_markup_reference": {
+    "path": "qwen-jobs/growth-wave-2/schema-markup.json",
+    "line_count": 539,
+    "schemas": [
+      "softwareApplication",
+      "faqPage_BMF_Validation",
+      "faqPage_Product",
+      "howTo_ValidatePDF",
+      "comparisonPage_sevDesk",
+      "comparisonPage_lexware",
+      "comparisonPage_fastbill",
+      "comparisonPage_papierkram",
+      "comparisonPage_accountable",
+      "breadcrumbList",
+      "organization"
+    ],
+    "page_mapping": {
+      "/": ["softwareApplication", "organization", "breadcrumbList"],
+      "/konvertieren": ["softwareApplication", "howTo_ValidatePDF", "breadcrumbList", "faqPage_Product"],
+      "/e-rechnung-validator-pruefbericht": ["howTo_ValidatePDF", "faqPage_BMF_Validation", "breadcrumbList"],
+      "/pdf-zugferd-xrechnung-konverter-kostenlos": ["softwareApplication", "faqPage_Product", "breadcrumbList"],
+      "/kiteledger-vs-sevdesk": ["comparisonPage_sevDesk", "faqPage_Product", "breadcrumbList"],
+      "/kiteledger-vs-lexware": ["comparisonPage_lexware", "faqPage_Product", "breadcrumbList"],
+      "/kiteledger-vs-fastbill": ["comparisonPage_fastbill", "faqPage_Product", "breadcrumbList"],
+      "/kiteledger-vs-papierkram": ["comparisonPage_papierkram", "faqPage_Product", "breadcrumbList"],
+      "/kiteledger-vs-accountable": ["comparisonPage_accountable", "faqPage_Product", "breadcrumbList"],
+      "/transparenz-checkliste": ["faqPage_BMF_Validation", "breadcrumbList"]
+    }
+  },
+  "final_claim_ledger_reference": {
+    "path": "qwen-jobs/growth-wave-6/final-claim-ledger.csv",
+    "line_count": 28,
+    "header": "claim_id,claim,category,source_file,source_line,status,notes",
+    "total_claims": 27,
+    "status_breakdown": {
+      "confirmed": 20,
+      "roadmap": 3,
+      "pending_verification": 4
+    }
+  },
+  "summary": {
+    "total_claims": 27,
+    "confirmed": 20,
+    "roadmap": 3,
+    "pending_verification": 4,
+    "meta_tag_patches": 2,
+    "claim_replacements": 4
+  },
+  "non_interference": {
+    "waves_1_11_untouched": true,
+    "claude_active_files_untouched": true
+  }
+}

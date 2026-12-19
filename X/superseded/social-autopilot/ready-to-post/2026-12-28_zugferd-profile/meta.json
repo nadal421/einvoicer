@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-28",
+  "topic": "zugferd-profile",
+  "facts_used": [
+    "ZUGFeRD = PDF with embedded CII-XML, profile EN16931 COMFORT",
+    "MINIMUM and BASIC-WL profiles are not sufficient for the e-invoice obligation",
+    "XRechnung profile with Leitweg-ID available optionally"
+  ],
+  "status": "ready",
+  "assets": {
+    "instagram": "instagram.png",
+    "linkedin": "linkedin.png",
+    "tiktok": "tiktok.mp4"
+  }
+}

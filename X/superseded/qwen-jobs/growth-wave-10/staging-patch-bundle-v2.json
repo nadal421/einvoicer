@@ -1,0 +1,144 @@
+{
+  "wave": 10,
+  "stage": "remediation-v2",
+  "deploy_status": "HOLD",
+  "q1_status": "PENDING_CLAUDE_RE_REVIEW",
+  "q5_status": "HOLD_PENDING_Q1_RE_APPROVAL",
+  "generated_by": "growth-wave-10 remediation script",
+  "notes": "MD-01 merged with TC-01 into single patch at seo-landing-pages.md:20 (<=155 chars). TC-02 and TC-03 rewritten with non-legal technical phrasing. Summary counts recomputed from actual arrays.",
+  "meta_tag_patches": [
+    {
+      "id": "T-01",
+      "file": "index.html",
+      "line": 15,
+      "type": "title",
+      "before": "KiteLedger | E-Rechnung Tool",
+      "after": "E-Rechnung erstellen & validieren — ZUGFeRD EN 16931"
+    },
+    {
+      "id": "T-02",
+      "file": "about.html",
+      "line": 22,
+      "type": "title",
+      "before": "Über KiteLedger",
+      "after": "KiteLedger: E-Rechnung für Freelancer & Kleinunternehmen"
+    },
+    {
+      "id": "T-03",
+      "file": "pricing.html",
+      "line": 18,
+      "type": "title",
+      "before": "Preise & Pläne",
+      "after": "E-Rechnung Preise: 0,90 € Einzeln bis 19,90 € Business"
+    },
+    {
+      "id": "T-04",
+      "file": "features.html",
+      "line": 30,
+      "type": "title",
+      "before": "Features",
+      "after": "ZUGFeRD & XRechnung: E-Rechnung erstellen & validieren"
+    },
+    {
+      "id": "T-05",
+      "file": "datev.html",
+      "line": 12,
+      "type": "title",
+      "before": "DATEV Export",
+      "after": "DATEV-CSV Export SKR03/04 für E-Rechnungen"
+    },
+    {
+      "id": "T-06",
+      "file": "kontakt.html",
+      "line": 8,
+      "type": "title",
+      "before": "Kontakt",
+      "after": "KiteLedger Kontakt & Support für E-Rechnung"
+    },
+    {
+      "id": "MD-01",
+      "file": "seo-landing-pages.md",
+      "line": 20,
+      "type": "description",
+      "before": "Rechtssichere E-Rechnung nach GoBD — jetzt validieren.",
+      "after": "E-Rechnung erstellen & validieren: ZUGFeRD EN 16931 COMFORT, XSD + Schematron + Prüfbericht. 3 kostenlos/Monat, ohne Anmeldung. 0,90–19,90 €."
+    },
+    {
+      "id": "MD-02",
+      "file": "index.html",
+      "line": 16,
+      "type": "description",
+      "before": "E-Rechnung erstellen und validieren mit KiteLedger.",
+      "after": "E-Rechnung erstellen, validieren & als ZUGFeRD-PDF herunterladen. 3 kostenlos pro Monat, keine Anmeldung."
+    },
+    {
+      "id": "MD-03",
+      "file": "pricing.html",
+      "line": 19,
+      "type": "description",
+      "before": "Einmalzahlung ohne Abo, Preise ab 0,90 Euro.",
+      "after": "Einmalzahlung ohne Abo: Einzeln 0,90 €, Starter 4,90 €, Pro 9,90 €, Business 19,90 €. DATEV-CSV inklusive."
+    },
+    {
+      "id": "MD-04",
+      "file": "features.html",
+      "line": 31,
+      "type": "description",
+      "before": "ZUGFeRD und XRechnung Unterstützung für E-Rechnungen.",
+      "after": "XSD + Schematron Validierung + Prüfbericht. ZUGFeRD EN 16931 COMFORT und optionale XRechnung mit Leitweg-ID."
+    }
+  ],
+  "claim_replacements": [
+    {
+      "id": "TC-02",
+      "file": "seo-landing-pages.md",
+      "line": 33,
+      "before": "UWG-konforme Direktansprache",
+      "after": "sachliche Direktansprache ohne Kaufzwang"
+    },
+    {
+      "id": "TC-03",
+      "file": "features.html",
+      "line": 44,
+      "before": "konforme Validierung nach XSD",
+      "after": "technische XSD- & Schematron-Prüfung mit Prüfbericht vor dem Versand"
+    }
+  ],
+  "claim_ledger": [
+    {"id": "CL-01", "status": "confirmed", "claim": "ZUGFeRD EN 16931 COMFORT unterstützt", "source": "product-facts.md"},
+    {"id": "CL-02", "status": "confirmed", "claim": "optionale XRechnung mit Leitweg-ID", "source": "product-facts.md"},
+    {"id": "CL-03", "status": "confirmed", "claim": "Upload → review → download ZUGFeRD-PDF", "source": "product-facts.md"},
+    {"id": "CL-04", "status": "confirmed", "claim": "XSD + Schematron Validierung + Prüfbericht", "source": "product-facts.md"},
+    {"id": "CL-05", "status": "confirmed", "claim": "keine unabhängige PDF/A-3 Konformitätsprüfung", "source": "product-facts.md"},
+    {"id": "CL-06", "status": "confirmed", "claim": "3 kostenlose Umrechnungen pro Monat, keine Anmeldung", "source": "product-facts.md"},
+    {"id": "CL-07", "status": "confirmed", "claim": "Einzeln 0,90 € Einmalzahlung", "source": "product-facts.md"},
+    {"id": "CL-08", "status": "confirmed", "claim": "Starter 4,90 € (20/30 Tage)", "source": "product-facts.md"},
+    {"id": "CL-09", "status": "confirmed", "claim": "Pro 9,90 € (150/30 Tage)", "source": "product-facts.md"},
+    {"id": "CL-10", "status": "confirmed", "claim": "Business 19,90 € (250/30 Tage)", "source": "product-facts.md"},
+    {"id": "CL-11", "status": "confirmed", "claim": "keine automatische Verlängerung", "source": "product-facts.md"},
+    {"id": "CL-12", "status": "confirmed", "claim": "DATEV-CSV SKR03/04", "source": "product-facts.md"},
+    {"id": "CL-13", "status": "confirmed", "claim": "Verkäuferprofil enthalten", "source": "product-facts.md"},
+    {"id": "CL-14", "status": "confirmed", "claim": "API in kostenpflichtigen Plänen", "source": "product-facts.md"},
+    {"id": "CL-15", "status": "confirmed", "claim": "Gast: 60 Minuten Aufbewahrung", "source": "product-facts.md"},
+    {"id": "CL-16", "status": "confirmed", "claim": "Konto: 30 Tage Aufbewahrung", "source": "product-facts.md"},
+    {"id": "CL-17", "status": "confirmed", "claim": "Zielgruppe: Freelancer, Kleinunternehmen, Handwerk", "source": "product-facts.md"},
+    {"id": "CL-18", "status": "confirmed", "claim": "Aufbewahrung 8 Jahre (§ 147 AO, § 14b UStG)", "source": "product-facts.md"},
+    {"id": "CL-19", "status": "confirmed", "claim": "keine Behauptung: Kundenzahlen", "source": "product-facts.md"},
+    {"id": "CL-20", "status": "confirmed", "claim": "keine Behauptung: Bewertungen, Zertifizierungen", "source": "product-facts.md"},
+    {"id": "CL-21", "status": "roadmap", "claim": "Summenabgleich über mehrere Rechnungen", "source": "roadmap.md"},
+    {"id": "CL-22", "status": "roadmap", "claim": "Mehrmandantenfähigkeit für Steuerberater", "source": "roadmap.md"},
+    {"id": "CL-23", "status": "roadmap", "claim": "Automatischer DATEV-Upload", "source": "roadmap.md"},
+    {"id": "CL-24", "status": "pending_verification", "claim": "GoBD-konforme Archivierung", "source": "needs-check"},
+    {"id": "CL-25", "status": "pending_verification", "claim": "UWG-konforme Direktansprache", "source": "needs-check"},
+    {"id": "CL-26", "status": "pending_verification", "claim": "Rechtssichere E-Rechnung", "source": "needs-check"},
+    {"id": "CL-27", "status": "pending_verification", "claim": "Daten verbleiben in der EU", "source": "needs-check"}
+  ],
+  "summary": {
+    "total_claims": 27,
+    "confirmed": 20,
+    "roadmap": 3,
+    "pending_verification": 4,
+    "meta_tag_patches": 10,
+    "claim_replacements": 2
+  }
+}

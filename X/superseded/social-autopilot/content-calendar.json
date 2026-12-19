@@ -1,0 +1,250 @@
+[
+  {
+    "date": "2026-12-14",
+    "topic": "PDF ist keine E-Rechnung (3 Schritte)",
+    "type": "social",
+    "status": "ready",
+    "path": "posts/2026-12-14/post.md"
+  },
+  {
+    "date": "2026-12-15",
+    "topic": "PDF ist keine E-Rechnung",
+    "type": "social",
+    "status": "ready",
+    "path": "social-autopilot/ready-to-post/2026-12-15_pdf-ist-keine-e-rechnung"
+  },
+  {
+    "date": "2026-12-16",
+    "topic": "Word/Excel-Rechnungen ohne Softwarewechsel in ZUGFeRD umwandeln",
+    "type": "social",
+    "status": "ready",
+    "path": "social-autopilot/ready-to-post/2026-12-16_word-excel-zu-zugferd"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "XRechnung vs ZUGFeRD: was Freiberufler wissen müssen",
+    "type": "social",
+    "status": "ready",
+    "path": "social-autopilot/ready-to-post/2026-12-17_xrechnung-vs-zugferd"
+  },
+  {
+    "date": "2026-12-18",
+    "topic": "Prüfbericht: warum XSD+Schematron vor dem Versand wichtig ist",
+    "type": "social",
+    "status": "ready",
+    "path": "social-autopilot/ready-to-post/2026-12-18_pruefbericht-xsd-schematron"
+  },
+  {
+    "date": "2026-12-19",
+    "topic": "Kleinunternehmer (§ 19 UStG): empfangen ja, ausstellen wann?",
+    "type": "social",
+    "status": "ready",
+    "path": "social-autopilot/ready-to-post/2026-12-19_kleinunternehmer-empfangen-ausstellen"
+  },
+  {
+    "date": "2026-12-20",
+    "topic": "DATEV-CSV Export (SKR03/04) auch im kostenlosen Plan",
+    "type": "social",
+    "status": "ready",
+    "path": "social-autopilot/ready-to-post/2026-12-20_datev-export-auch-gratis"
+  },
+  {
+    "date": "2026-12-21",
+    "topic": "Empfangspflicht seit 2025",
+    "type": "social",
+    "status": "ready",
+    "path": "social-autopilot/ready-to-post/2026-12-21_empfangspflicht-seit-2025"
+  },
+  {
+    "date": "2026-12-22",
+    "topic": "Frist 2027 / 2028",
+    "type": "social",
+    "status": "ready",
+    "path": "social-autopilot/ready-to-post/2026-12-22_frist-2027-2028"
+  },
+  {
+    "date": "2026-12-23",
+    "topic": "Leitweg-ID B2G",
+    "type": "social",
+    "status": "ready",
+    "path": "social-autopilot/ready-to-post/2026-12-23_leitweg-id-b2g"
+  },
+  {
+    "date": "2026-12-24",
+    "topic": "E-Rechnung Handwerk",
+    "type": "social",
+    "status": "ready",
+    "path": "social-autopilot/ready-to-post/2026-12-24_e-rechnung-handwerk"
+  },
+  {
+    "date": "2026-12-25",
+    "topic": "Kleinbetragsrechnung 250 €",
+    "type": "social",
+    "status": "ready",
+    "path": "social-autopilot/ready-to-post/2026-12-25_kleinbetragsrechnung-250"
+  },
+  {
+    "date": "2026-12-26",
+    "topic": "Was im Prüfbericht steht",
+    "type": "social",
+    "status": "ready",
+    "path": "social-autopilot/ready-to-post/2026-12-26_was-im-pruefbericht-steht"
+  },
+  {
+    "date": "2026-12-27",
+    "topic": "Jahresend-Checkliste",
+    "type": "social",
+    "status": "ready",
+    "path": "social-autopilot/ready-to-post/2026-12-27_jahresend-checkliste"
+  },
+  {
+    "date": "2026-12-28",
+    "topic": "ZUGFeRD-Profil",
+    "type": "social",
+    "status": "ready",
+    "path": "social-autopilot/ready-to-post/2026-12-28_zugferd-profile"
+  },
+  {
+    "date": "2026-12-29",
+    "topic": "Empfangen ohne Software",
+    "type": "social",
+    "status": "ready",
+    "path": "social-autopilot/ready-to-post/2026-12-29_empfangen-ohne-software"
+  },
+  {
+    "date": "2026-12-30",
+    "topic": "E-Rechnung-Mythen",
+    "type": "social",
+    "status": "ready",
+    "path": "social-autopilot/ready-to-post/2026-12-30_e-rechnung-mythen"
+  },
+  {
+    "date": "2026-12-31",
+    "topic": "Kostenlos ohne Registrierung",
+    "type": "social",
+    "status": "ready",
+    "path": "social-autopilot/ready-to-post/2026-12-31_kostenlos-ohne-registrierung"
+  },
+  {
+    "date": "2027-01-01",
+    "topic": "Aufbewahrung 8 Jahre",
+    "type": "social",
+    "status": "ready",
+    "path": "social-autopilot/ready-to-post/2027-01-01_aufbewahrung-8-jahre"
+  },
+  {
+    "date": "2027-01-02",
+    "topic": "Daten prüfen",
+    "type": "social",
+    "status": "ready",
+    "path": "social-autopilot/ready-to-post/2027-01-02_daten-pruefen"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "E-Rechnung für Freiberufler",
+    "type": "seo-article",
+    "status": "verified OK",
+    "keywords": "e-rechnung freiberufler, e-rechnung sparen, e-rechnung umsetzen, e-rechnung kostenlos",
+    "outline": "H1: E-Rechnung für Freiberufler; kurze Antwort; H2: Was ist E-Rechnung; H2: Warum Freiberufler E-Rechnungen verwenden; H2: Wie funktioniert KiteLedger; H2: Vor dem Download Prüfung; H2: ZUGFeRD/EN16931; H2: Funktionen (DATEV-CSV, Verkäuferprofil, API); H2: Kosten; H2: FAQ; So geht's mit KiteLedger; Disclaimer; META-TITLE/DESCRIPTION",
+    "path": "qwen-jobs/out-seo-e-rechnung-f-r-freiberufler.md"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "Kleinbetragsrechnung bis 250 Euro E-Rechnung Pflicht",
+    "type": "seo-article",
+    "status": "verified OK",
+    "keywords": "kleinbetragsrechnung, 250 euro e-rechnung, e-rechnung pflicht kleinbetragsrechnung",
+    "outline": "H1: Kleinbetragsrechnung bis 250 Euro; H2: Was ist Kleinbetragsrechnung; H2: Was ist KiteLedger; H2: Wie funktioniert KiteLedger; H2: Technische Prüfung; H2: Kostenlose/bezahlte Pläne; H2: Weitere Funktionen; H2: FAQ; So geht's mit KiteLedger; Disclaimer; META-TITLE/DESCRIPTION",
+    "path": "qwen-jobs/out-seo-kleinbetragsrechnung-bis-250-euro-e-rechnung-pflic.md"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "Jahresend-Checkliste E-Rechnung 2026-2027",
+    "type": "seo-article",
+    "status": "verified OK",
+    "keywords": "jahresend-checkliste e-rechnung, e-rechnung aufbewahrung, jahresabschluss e-rechnung",
+    "outline": "H1: Jahresend-Checkliste; H2: Warum E-Rechnungen wichtig sind; H2: 4 Schritte zur Checkliste; H2: FAQ; H2: So geht's mit KiteLedger; Disclaimer; META-TITLE/DESCRIPTION",
+    "path": "qwen-jobs/out-seo-jahresend-checkliste-e-rechnung-2026-2027.md"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "ZUGFeRD EN 16931 COMFORT Profil erklärt",
+    "type": "seo-article",
+    "status": "verified OK",
+    "keywords": "zugferd en 16931, comfort profil, zugferd erklärung, en 16931",
+    "outline": "H1: ZUGFeRD EN 16931 COMFORT; H2: Was ist das Profil; H2: Was macht es aus; H2: Wie funktioniert; H2: So geht's mit KiteLedger; H2: FAQ; Disclaimer; META-TITLE/DESCRIPTION",
+    "path": "qwen-jobs/out-seo-zugferd-en-16931-comfort-profil-erkl-rt.md"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "E-Rechnung für Hausverwaltung",
+    "type": "seo-article",
+    "status": "verified OK",
+    "keywords": "e-rechnung hausverwaltung, hausverwaltung e-rechnung, e-rechnung wohnverwaltung",
+    "outline": "H1: E-Rechnung für Hausverwaltung; H2: Was ist E-Rechnung; H2: Warum Hausverwaltung betroffen; H2: Wie funktioniert KiteLedger; H2: Technische Prüfung; H2: Kosten; H2: FAQ; So geht's mit KiteLedger; Disclaimer; META-TITLE/DESCRIPTION",
+    "path": "qwen-jobs/out-seo-e-rechnung-fur-hausverwaltung.md"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "E-Rechnung JTL Wawi Integration",
+    "type": "seo-article",
+    "status": "verified OK",
+    "keywords": "e-rechnung jtl, jtl wawi, e-rechnung wawi integration, jtl e-rechnung",
+    "outline": "H1: E-Rechnung JTL/Wawi; H2: Was ist E-Rechnung; H2: Warum JTL/Wawi relevant; H2: Wie funktioniert KiteLedger; H2: Technische Prüfung; H2: Kosten; H2: FAQ; So geht's mit KiteLedger; Disclaimer; META-TITLE/DESCRIPTION",
+    "path": "qwen-jobs/out-seo-e-rechnung-jtl-wawi-integration.md"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "E-Rechnung QR Code auf Rechnung",
+    "type": "seo-article",
+    "status": "verified OK",
+    "keywords": "e-rechnung qr code, qr code e-rechnung, qr code rechnung",
+    "outline": "H1: E-Rechnung QR Code; H2: Was ist QR Code; H2: Warum wichtig; H2: So geht's mit KiteLedger; H2: Kostenlose/bezahlte Pläne; H2: FAQ; Disclaimer; META-TITLE/DESCRIPTION",
+    "path": "qwen-jobs/out-seo-e-rechnung-qr-code-rechnung.md"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "E-Rechnung Quittung",
+    "type": "seo-article",
+    "status": "verified OK",
+    "keywords": "e-rechnung quittung, quittung e-rechnung, e-rechnung rechnung",
+    "outline": "H1: E-Rechnung Quittung; H2: Was ist Quittung; H2: Wie funktioniert KiteLedger; H2: Technische Prüfung; H2: Kosten; H2: FAQ; So geht mit KiteLedger; Disclaimer; META-TITLE/DESCRIPTION",
+    "path": "qwen-jobs/out-seo-e-rechnung-quittung.md"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "E-Rechnung Jahresumsatz 800k",
+    "type": "seo-article",
+    "status": "verified OK",
+    "keywords": "e-rechnung jahresumsatz, 800k umsatz, e-rechnung pflicht umsatz",
+    "outline": "H1: E-Rechnung Jahresumsatz; H2: Was ist der 800k-Schwellenwert; H2: Wie funktioniert KiteLedger; H2: Technische Prüfung; H2: Kosten; H2: FAQ; So geht mit KiteLedger; Disclaimer; META-TITLE/DESCRIPTION",
+    "path": "qwen-jobs/out-seo-e-rechnung-jahresumsatz-800000-euro.md"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "E-Rechnung Java",
+    "type": "seo-article",
+    "status": "verified OK",
+    "keywords": "e-rechnung java, java e-rechnung, java zugferd",
+    "outline": "H1: E-Rechnung Java; H2: Was ist E-Rechnung; H2: Java und EN 16931; H2: Wie funktioniert KiteLedger; H2: Technische Prüfung; H2: Kosten; H2: FAQ; So geht mit KiteLedger; Disclaimer; META-TITLE/DESCRIPTION",
+    "path": "qwen-jobs/out-seo-e-rechnung-java.md"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "E-Rechnung JSON",
+    "type": "seo-article",
+    "status": "verified OK",
+    "keywords": "e-rechnung json, json e-rechnung, json zugferd",
+    "outline": "H1: E-Rechnung JSON; H2: Was ist JSON; H2: JSON und EN 16931; H2: Wie funktioniert KiteLedger; H2: Technische Prüfung; H2: Kosten; H2: FAQ; So geht mit KiteLedger; Disclaimer; META-TITLE/DESCRIPTION",
+    "path": "qwen-jobs/out-seo-e-rechnung-json.md"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "E-Rechnung Qonto",
+    "type": "seo-article",
+    "status": "verified OK",
+    "keywords": "e-rechnung qonto, qonto e-rechnung, qonto rechnungen",
+    "outline": "H1: E-Rechnung Qonto; H2: Was ist Qonto; H2: Qonto und E-Rechnung; H2: Wie funktioniert KiteLedger; H2: Technische Prüfung; H2: Kosten; H2: FAQ; So geht mit KiteLedger; Disclaimer; META-TITLE/DESCRIPTION",
+    "path": "qwen-jobs/out-seo-e-rechnung-qonto.md"
+  }
+]

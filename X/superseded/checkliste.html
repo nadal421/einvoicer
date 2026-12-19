@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>E-Rechnung 2027 – Checkliste | KiteLedger</title>
+<style>
+  @page { size: A4; margin: 16mm 16mm 18mm; }
+  :root { --bg:#F3F4ED; --ink:#1D2924; --muted:#5B6660; --line:#D9DCCF; --accent:#2F5D4A; --soft:#E6E9DF; }
+  * { box-sizing: border-box; }
+  body { font-family: Inter, "Segoe UI", Arial, sans-serif; color: var(--ink); font-size: 10.2pt; line-height: 1.5; margin: 0; }
+  .cover { background: var(--bg); border-radius: 10px; padding: 22px 26px 20px; margin-bottom: 18px; }
+  .brand { font-weight: 700; letter-spacing: .02em; font-size: 11pt; color: var(--accent); }
+  .eyebrow { text-transform: uppercase; letter-spacing: .08em; font-size: 8pt; color: var(--muted); margin-top: 14px; }
+  h1 { font-size: 22pt; line-height: 1.15; margin: 4px 0 8px; }
+  .sub { color: var(--muted); margin: 0; }
+  .note { font-size: 8.5pt; color: var(--muted); border-left: 3px solid var(--line); padding-left: 10px; margin: 0 0 14px; }
+  .dates { display: flex; gap: 10px; margin: 0 0 18px; }
+  .date { flex: 1; border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+  .date b { display: block; font-size: 13pt; color: var(--accent); }
+  .date span { font-size: 8.8pt; color: var(--muted); }
+  h2 { font-size: 12.5pt; margin: 18px 0 8px; padding-bottom: 4px; border-bottom: 2px solid var(--soft); break-after: avoid; }
+  h2 small { color: var(--accent); font-weight: 600; font-size: 9pt; margin-left: 6px; }
+  ul.check { list-style: none; padding: 0; margin: 0; }
+  ul.check > li { position: relative; padding: 5px 0 5px 26px; break-inside: avoid; }
+  ul.check > li::before { content: ""; position: absolute; left: 0; top: 8px; width: 13px; height: 13px; border: 1.6px solid var(--accent); border-radius: 3px; }
+  ul.check > li > b { display: block; }
+  ul.check ul { margin: 3px 0 0; padding-left: 16px; color: var(--ink); }
+  .warn { background: #FBF3E4; border-radius: 6px; padding: 6px 10px; margin-top: 5px; font-size: 9.4pt; }
+  ol.plan { padding-left: 18px; margin: 4px 0; }
+  ol.plan li { margin: 4px 0; }
+  .cta { background: var(--accent); color: #fff; border-radius: 10px; padding: 16px 22px; margin-top: 20px; break-inside: avoid; }
+  .cta h3 { margin: 0 0 6px; font-size: 12.5pt; }
+  .cta p { margin: 0 0 8px; color: #E6EEE9; }
+  .cta a { color: #fff; font-weight: 700; font-size: 11.5pt; text-decoration: none; }
+  .foot { font-size: 8pt; color: var(--muted); margin-top: 12px; }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="brand">KiteLedger</div>
+  <div class="eyebrow">Kostenloser Leitfaden · Stand Dezember 2026</div>
+  <h1>E-Rechnung 2027: Die Checkliste für Freelancer, Kreative und kleine Unternehmen</h1>
+  <p class="sub">In 5 Minuten wissen Sie, ob die Pflicht Sie betrifft, ab wann, und was Sie jetzt tun müssen.</p>
+</div>
+
+<div class="dates">
+  <div class="date"><b>Seit 01.01.2025</b><span>Alle Unternehmen müssen E-Rechnungen empfangen können.</span></div>
+  <div class="date"><b>Ab 01.01.2027</b><span>Versandpflicht bei über 800.000 € Vorjahresumsatz.</span></div>
+  <div class="date"><b>Ab 01.01.2028</b><span>Versandpflicht für alle Unternehmen im B2B-Bereich.</span></div>
+</div>
+
+<p class="note">Diese Checkliste ersetzt keine steuerliche Beratung. Klären Sie Einzelfälle mit Ihrer Steuerberaterin oder Ihrem Steuerberater.</p>
+
+<h2>Teil 1 – Betrifft mich das überhaupt?</h2>
+<ul class="check">
+  <li><b>Ich stelle Rechnungen an andere Unternehmen in Deutschland (B2B).</b>Nur dann gilt die E-Rechnungspflicht. Rechnungen an Privatpersonen (B2C) sind nicht betroffen.</li>
+  <li><b>Ich kenne meinen Umsatz 2026.</b>
+    <ul>
+      <li>Über 800.000 € Gesamtumsatz im Vorjahr → Sie müssen <b>ab 1. Januar 2027</b> E-Rechnungen versenden.</li>
+      <li>Bis 800.000 € → Sie dürfen 2027 noch Papierrechnungen schicken, oder PDF-Rechnungen, wenn Ihr Kunde zustimmt. <b>Ab 1. Januar 2028</b> gilt die Pflicht für alle.</li>
+    </ul>
+  </li>
+  <li><b>Ich weiß, ob ich Kleinunternehmer (§ 19 UStG) bin.</b>Kleinunternehmer müssen keine E-Rechnungen <i>ausstellen</i>, aber E-Rechnungen <i>empfangen</i> können.</li>
+  <li><b>Ich kenne die Ausnahmen.</b>Kleinbetragsrechnungen bis 250 € (brutto) und Fahrausweise dürfen weiterhin als Papier oder PDF ausgestellt werden.</li>
+</ul>
+
+<h2>Teil 2 – Empfangen <small>Pflicht seit 1. Januar 2025</small></h2>
+<ul class="check">
+  <li><b>Ich habe eine E-Mail-Adresse, über die Kunden mir E-Rechnungen schicken können.</b>Ein normales Postfach reicht.</li>
+  <li><b>Ich kann E-Rechnungen öffnen und lesen.</b>Eine XRechnung ist eine reine XML-Datei. Sie brauchen einen Viewer oder eine Buchhaltungssoftware, die sie anzeigt.</li>
+  <li><b>Ich habe meinen Kunden und Lieferanten mitgeteilt, wohin E-Rechnungen gehen sollen.</b></li>
+</ul>
+
+<h2>Teil 3 – Versenden <small>ab 2027 bzw. 2028</small></h2>
+<ul class="check">
+  <li><b>Ich nutze ein gültiges Format.</b>
+    <ul>
+      <li><b>XRechnung</b> (reines XML, Standard für Behörden) oder</li>
+      <li><b>ZUGFeRD ab Version 2.0.1</b> (PDF mit eingebettetem XML).</li>
+    </ul>
+    <div class="warn">Achtung: Die ZUGFeRD-Profile <b>MINIMUM</b> und <b>BASIC-WL</b> gelten <b>nicht</b> als E-Rechnung. Nutzen Sie mindestens das Profil <b>EN 16931 (COMFORT)</b>.</div>
+  </li>
+  <li><b>Ein normales PDF ist keine E-Rechnung.</b>Auch ein PDF aus Word, Canva oder Ihrem Rechnungstool zählt nicht, solange keine strukturierten Daten (XML) enthalten sind.</li>
+  <li><b>Alle Pflichtangaben nach § 14 UStG stehen in den XML-Daten.</b>Name und Anschrift beider Parteien, Steuernummer oder USt-IdNr., Rechnungsnummer, Rechnungsdatum, Leistungsdatum, Menge und Art der Leistung, Entgelt, Steuersatz und Steuerbetrag (oder Hinweis auf Steuerbefreiung).</li>
+  <li><b>Die XML-Daten und die sichtbare PDF-Ansicht stimmen überein.</b>Bei ZUGFeRD sind die XML-Daten maßgeblich. Abweichungen sind ein Risiko.</li>
+  <li><b>Ich prüfe meine E-Rechnung vor dem Versand.</b>Eine technische Validierung zeigt, ob Pflichtfelder fehlen oder das Format fehlerhaft ist.</li>
+</ul>
+
+<h2>Teil 4 – Archivieren</h2>
+<ul class="check">
+  <li><b>Ich bewahre die E-Rechnung im Originalformat auf.</b>Bei ZUGFeRD die vollständige Datei mit eingebettetem XML, nicht nur einen Ausdruck oder Screenshot.</li>
+  <li><b>Ich halte die Aufbewahrungsfrist von 8 Jahren ein.</b></li>
+  <li><b>Meine Ablage ist unveränderbar und auffindbar (GoBD).</b></li>
+</ul>
+
+<h2>Teil 5 – Ihr Fahrplan in drei Schritten</h2>
+<ol class="plan">
+  <li><b>Heute:</b> Teil 1 durchgehen und klären, ab wann die Pflicht für Sie gilt.</li>
+  <li><b>Diese Woche:</b> Empfang sicherstellen (Teil 2), falls noch nicht geschehen.</li>
+  <li><b>Vor Ihrem Stichtag:</b> Ihre nächste Rechnung testweise als E-Rechnung erstellen und prüfen.</li>
+</ol>
+
+<div class="cta">
+  <h3>Ihre bestehenden PDF-Rechnungen in E-Rechnungen umwandeln</h3>
+  <p>Sie müssen Ihr Rechnungstool nicht wechseln. Mit KiteLedger laden Sie Ihre fertige PDF-Rechnung hoch, prüfen die erkannten Daten und erhalten in etwa 30 Sekunden eine ZUGFeRD-PDF mit eingebettetem XML und technischer XML-Prüfung.</p>
+  <a href="https://kiteledger.de/pdf-zu-zugferd">→ kiteledger.de/pdf-zu-zugferd</a>
+</div>
+
+<p class="foot">© KiteLedger · kiteledger.de · Kostenlos teilen erlaubt</p>
+</body>
+</html>

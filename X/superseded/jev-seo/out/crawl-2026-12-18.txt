@@ -1,0 +1,43 @@
+﻿jev-seo.exe : Crawling https://kiteledger.de (max 60 pages)...
+At line:2 char:1
++ & $j crawl https://kiteledger.de --max-pages 60 --no-jev --csv crawl- ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Crawling https:...ax 60 pages)...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[jev-seo 00:01] robots.txt ok
+[jev-seo 00:05] 48 seed pages (sitemap)
+[jev-seo 00:07] crawled 8 pages
+[jev-seo 00:09] crawled 16 pages
+[jev-seo 00:14] crawled 24 pages
+[jev-seo 00:18] crawled 32 pages
+[jev-seo 00:19] crawled 40 pages
+[jev-seo 00:36] crawled 48 pages
+[jev-seo 00:40] crawled 56 pages
+[jev-seo 00:42] crawled 60 pages
+
+Live Site Crawl: https://kiteledger.de/
+  Pages crawled: 60
+  Health:        95/100 (A)
+  Upgraded:      9 pages via alt backends
+  Areas:         crawl 93, performance 92, security 100, canonical 100
+  Broken links:  1
+    ✖ [404] https://kiteledger.de/cdn-cgi/l/email-protection
+  Slow pages:    59 over 800ms
+      1261ms https://kiteledger.de/en
+      1358ms https://kiteledger.de/en/e-rechnung-erstellen
+      1470ms https://kiteledger.de/about
+      1470ms https://kiteledger.de/e-rechnung-erstellen
+      1470ms https://kiteledger.de/en/about
+  Redirects:     0
+  Orphans:       0
+
+Top Actions:
+  [P1|e1|i 90] QUICK BLOCK fact RULE-R01 Broken link (1 hits) - https://kiteledger.de/cdn-cgi/l/email-protection
+  [P2|e2|i 55]  warn fact RULE-R42 Slow page over 800ms (59 hits) - https://kiteledger.de/en, https://kiteledger.de/en/e-rechnung-erstellen, https://kiteledger.de/about, +56 more
+  [P3|e1|i 30]  BLOCK fact RULE-R07 Crawl capped (1 hits) - https://kiteledger.de/
+  [P3|e1|i 30]  warn fact RULE-R44 No compression signal (59 hits) - https://kiteledger.de/en, https://kiteledger.de/en/e-rechnung-erstellen, https://kiteledger.de/about, +56 more
+CSV findings written to crawl-2026-12-18.csv
+  Completeness:  partial (seed sitemap; robots honored; 60 pages; capped at 60 (raise --max-pages); sample, not full-site verdict)
+Run manifest written to run.json
+Spend ledger written to ledger.json

@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    name: Run einvoicer test suite
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '26'
+      - run: node --test einvoicer/tests/
+
+  grep-guard:
+    name: Grep guard — no Polsia/kiteledger references
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fail if polsia/kiteledger appear outside allowed paths
+        run: |
+          matches=$(grep -riE 'polsia|kiteledger' einvoicer/ X/ \
+            --exclude-dir=superseded \
+            --exclude='AGENTS.md' \
+            --exclude='ROADMAP.md' \
+            --exclude='contradictions-dd-audit.md' \
+            --exclude='EINVOICER-STATUS.md' \
+            --exclude='first-proof-runbook.md' \
+            --exclude='einvoicers-de-release-queue.md' \
+            2>/dev/null || true)
+          if [ -n "$matches" ]; then
+            echo "ERROR: polsia or kiteledger references found outside allowed paths:"
+            echo "$matches"
+            exit 1
+          fi

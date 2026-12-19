@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "rule_set_version": "2026.09b",
+  "tool": {
+    "name": "jev-seo",
+    "version": "0.4.0"
+  },
+  "run": {
+    "finished_at_unix_ms": 1797551822228
+  },
+  "target": "https://kiteledger.de/",
+  "command": "crawl",
+  "score": {
+    "score": 95,
+    "grade": "A",
+    "kind": "health"
+  },
+  "completeness": {
+    "full": false,
+    "notes": [
+      "seed sitemap",
+      "robots honored",
+      "60 pages",
+      "capped at 60 (raise --max-pages)",
+      "sample, not full-site verdict"
+    ]
+  },
+  "citations": {
+    "action_ids": [
+      "RULE-R01",
+      "RULE-R07",
+      "RULE-R42",
+      "RULE-R44"
+    ],
+    "rule_ids": [
+      "R01",
+      "R07",
+      "R42",
+      "R44"
+    ]
+  },
+  "ledger": {
+    "schema_version": "1.0",
+    "command": "crawl",
+    "target": "https://kiteledger.de/",
+    "jev_key_present": false,
+    "jev_requests": 0,
+    "jev_input_tokens": 0,
+    "jev_failed": 0,
+    "jev_cost_usd": 0.0,
+    "jev_budget_usd": 0.25,
+    "jev_skipped_budget": 0,
+    "jev_model": "unknown",
+    "jev_question_version": "2026-09-23.a1",
+    "fetch_credits_spent": 0,
+    "fetch_credit_cap": 0,
+    "paid_backends_used": [],
+    "notes": []
+  },
+  "validation": {
+    "ok": true,
+    "unknown_action_ids": [],
+    "unknown_rule_ids": [],
+    "unknown_citations_in_text": [],
+    "checked_texts": 0
+  }
+}

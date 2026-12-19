@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-29",
+  "topic": "empfangen-ohne-software",
+  "facts_used": [
+    "Receiving required since 2025-01-01 for all businesses",
+    "An email inbox is sufficient for receiving e-invoices",
+    "XRechnung is pure XML; ZUGFeRD is PDF with embedded XML",
+    "Retention 8 years in original format (§147 AO, §14b UStG)"
+  ],
+  "status": "ready",
+  "assets": {
+    "instagram": "instagram.png",
+    "linkedin": "linkedin.png",
+    "tiktok": "tiktok.mp4"
+  }
+}

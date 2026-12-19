@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="72" viewBox="0 0 240 72">
+  <rect width="240" height="72" rx="12" fill="#fafafa" stroke="#e5e7eb"/>
+  <circle cx="30" cy="36" r="18" fill="#1a5fb4"/>
+  <path d="M24 30 L24 42 M30 24 L36 30 L30 36" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <text x="72" y="46" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="18" font-weight="700" fill="#1a1a2e">KiteLedger</text>
+</svg>

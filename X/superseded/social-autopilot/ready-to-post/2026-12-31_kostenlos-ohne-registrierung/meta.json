@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "topic": "kostenlos-ohne-registrierung",
+  "facts_used": [
+    "3 conversions per calendar month free, no registration",
+    "Flow: upload PDF, check extracted data, download ZUGFeRD with report",
+    "DATEV-CSV export SKR03/04 included in free plan"
+  ],
+  "status": "ready",
+  "assets": {
+    "instagram": "instagram.png",
+    "linkedin": "linkedin.png",
+    "tiktok": "tiktok.mp4"
+  }
+}

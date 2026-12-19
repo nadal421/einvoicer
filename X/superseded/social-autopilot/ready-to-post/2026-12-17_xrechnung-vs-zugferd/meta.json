@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-17",
+  "topic": "xrechnung-vs-zugferd",
+  "facts_used": [
+    "XRechnung = pure XML; ZUGFeRD = PDF with embedded XML (CII), EN 16931 profile",
+    "Valid: XRechnung or ZUGFeRD >=2.0.1 EN16931; MINIMUM/BASIC-WL not sufficient",
+    "KiteLedger produces ZUGFeRD EN16931 (COMFORT), optional XRechnung profile with Leitweg-ID"
+  ],
+  "status": "posted",
+  "assets": {
+    "instagram": "instagram.png",
+    "linkedin": "linkedin.png",
+    "tiktok": "tiktok.mp4"
+  }
+}

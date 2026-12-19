@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-25",
+  "topic": "kleinbetragsrechnung-250",
+  "facts_used": [
+    "Small-amount invoices up to 250 EUR are an exception to issuing obligation (per product/roadmap rules context)",
+    "Receiving required since 2025-01-01 for all businesses",
+    "B2C and §19 UStG issuing exempt; tickets excluded",
+    "KiteLedger converts PDF to ZUGFeRD EN16931; 3 free/month"
+  ],
+  "status": "ready",
+  "assets": {
+    "instagram": "instagram.png",
+    "linkedin": "linkedin.png",
+    "tiktok": "tiktok.mp4"
+  }
+}

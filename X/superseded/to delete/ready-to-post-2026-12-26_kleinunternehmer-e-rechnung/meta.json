@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-26",
+  "topic": "Kleinunternehmer: Was tun?",
+  "facts_used": [
+    "ZUGFeRD ab EN 16931 (COMFORT) für Pflicht gültig",
+    "3 Konvertierungen pro Kalendermonat kostenlos, ohne Registrierung",
+    "Prüfbericht (XSD + Schematron, Summenabgleich)",
+    "Empfangspflicht seit 1.1.2025; Ausstellen B2B >800k 2027, alle 2028",
+    "Kleinunternehmer § 19 UStG: Empfang ja, Ausstellung ausgenommen",
+    "Aufbewahrung 8 Jahre im Originalformat (§ 147 AO, § 14b UStG)",
+    "DATEV-CSV SKR03/SKR04 auch im kostenlosen Plan"
+  ],
+  "status": "needs-fix",
+  "note": "2026-12-15: fix text overflow/cut-off, replace duplicate topics (23-26), fill lower third; regenerating."
+}

@@ -1,0 +1,10 @@
+{
+  "checked": 68,
+  "broken": [
+    {
+      "url": "https://kiteledger.de/cdn-cgi/l/email-protection",
+      "status": "404",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ]
+}

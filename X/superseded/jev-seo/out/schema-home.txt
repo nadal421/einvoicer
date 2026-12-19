@@ -1,0 +1,7 @@
+﻿jev-seo.exe : Error: pass a local file path or an inline snippet, not a URL
+At line:4 char:1
++ & $j schema https://kiteledger.de/ 2>&1 | Out-File -Encoding utf8 sch ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error: pass a l...ppet, not a URL:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

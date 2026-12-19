@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-03",
+  "topic": "word-excel-zu-zugferd",
+  "facts_used": [
+    "KiteLedger converts existing PDF invoices to ZUGFeRD (EN 16931 Comfort profile)",
+    "3 free conversions per calendar month without registration",
+    "XML validation against XSD and Schematron before download",
+    "Target audience: freelancers, small businesses, tradespeople using Word/Excel"
+  ],
+  "status": "needs-review",
+  "made_by": "autopilot (Qwen + ComfyUI)",
+  "autopilot_problems": [
+    "hyphen hashtag",
+    "Qwen fact check: FEHLER  1. **Headline:** \"Seit heute gilt die Ausstellungspflicht.\" — Falsch. Die Ausstellungspflicht für Unternehmen mit über 800.000 € Vorjahresumsatz tritt am 1. Januar 2027 ein, nicht \"heute\".  2. **LinkedIn:** \"E-Rechnungspflicht seit 1. Januar 2027\" — Das ist ein Zukunftsdatum, kein vergangene"
+  ],
+  "assets": {
+    "instagram": "instagram.png",
+    "linkedin": "linkedin.png",
+    "tiktok": "tiktok.mp4"
+  }
+}

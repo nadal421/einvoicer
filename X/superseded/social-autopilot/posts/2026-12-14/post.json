@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-14",
+  "product": "KiteLedger (kiteledger.de)",
+  "target": "Freiberufler und Kleinunternehmen in Deutschland (E-Rechnung)",
+  "goal": "Leads / kostenlose Konvertierungen",
+  "asset_main": "C:\\Users\\kokic\\Desktop\\Work\\X\\social-autopilot\\posts\\2026-12-14\\post-1080x1350.png",
+  "asset_story": "C:\\Users\\kokic\\Desktop\\Work\\X\\social-autopilot\\posts\\2026-12-14\\story-1080x1920.png",
+  "platforms": {
+    "instagram": {
+      "caption": "PDF ist keine E-Rechnung.\n\nAb 2027 m?ssen viele Unternehmen E-Rechnungen im B2B ausstellen (ab 2028 alle im inl?ndischen B2B). Wenn du deine Rechnungen in Word oder Excel schreibst, musst du daf?r nicht direkt die Software wechseln.\n\nSo geht?s mit KiteLedger:\n1) PDF-Rechnung hochladen\n2) Daten pr?fen & erg?nzen\n3) ZUGFeRD-PDF herunterladen (mit technischem Pr?fbericht: XSD + Schematron)\n\n3 Konvertierungen pro Kalendermonat kostenlos, ohne Registrierung.\n\nLink in Bio / kiteledger.de\n\n#ERechnung #ZUGFeRD #XRechnung #Freiberufler #Kleinunternehmen #Rechnung #Buchhaltung #Selbstst?ndig",
+      "alt": "KiteLedger Grafik: In 3 Schritten PDF-Rechnung in ZUGFeRD-E-Rechnung umwandeln. 3 Konvertierungen pro Monat kostenlos."
+    },
+    "linkedin": {
+      "caption": "PDF ist keine E-Rechnung.\n\nSeit dem 1. Januar 2025 m?ssen Unternehmen E-Rechnungen empfangen k?nnen. Ab 1. Januar 2027 wird das Ausstellen f?r Unternehmen mit mehr als 800.000 ? Vorjahresumsatz im inl?ndischen B2B verpflichtend, ab 1. Januar 2028 f?r alle.\n\nWer Rechnungen in Word oder Excel schreibt, muss daf?r nicht sofort das Rechnungsprogramm wechseln:\n1. PDF-Rechnung hochladen\n2. Daten pr?fen und erg?nzen\n3. ZUGFeRD-PDF mit technischem Pr?fbericht herunterladen (XSD + Schematron, Summenabgleich)\n\nKiteLedger: 3 Konvertierungen pro Kalendermonat kostenlos, ohne Registrierung. DATEV-CSV-Export (SKR03/04) ist auch im kostenlosen Plan enthalten.\n\nLink: https://kiteledger.de\n\nPr?fen Sie schon, ob Sie 2027 ausstellen m?ssen ? oder erst empfangen?\n\n#ERechnung #ZUGFeRD #XRechnung #Freiberufler #Kleinunternehmen"
+    },
+    "x": {
+      "caption": "PDF ist keine E-Rechnung. Ab 1.1.2027: Ausstellen Pflicht f?r Unternehmen >800.000 ? Vorjahresumsatz (inl?ndisches B2B), ab 2028 f?r alle. Word/Excel-PDF hochladen ? pr?fen ? ZUGFeRD-PDF mit Pr?fbericht laden. 3/Monat gratis: https://kiteledger.de #ERechnung #ZUGFeRD"
+    },
+    "tiktok": {
+      "caption": "PDF ? E-Rechnung. So machst du aus deiner Word/Excel-Rechnung eine ZUGFeRD-E-Rechnung: hochladen, pr?fen, herunterladen. 3 pro Monat kostenlos bei KiteLedger. #ERechnung #ZUGFeRD #Freelancer #Selbstst?ndig #Buchhaltung #Kleinunternehmen #Rechnung",
+      "video_note": "Use story-1080x1920.png as 7-10s static video with track-01.mp3; add on-screen text: 'PDF ist keine E-Rechnung' / '3 Schritte' / '3x kostenlos'."
+    }
+  },
+  "fact_check": [
+    "Receiving e-invoices required since 2025-01-01 (all businesses).",
+    "Issuing required 2027-01-01 for >800k prior-year turnover in domestic B2B; 2028 for all domestic B2B.",
+    "Normal PDF is not an e-invoice; valid formats include XRechnung and ZUGFeRD >=2.0.1 (EN 16931). MINIMUM/BASIC-WL not sufficient.",
+    "KiteLedger: upload PDF, check extracted data, download ZUGFeRD (EN16931/COMFORT), XSD+Schematron checks; 3 free conversions per calendar month, no registration; DATEV CSV export also in free plan.",
+    "No invented numbers/customers/reviews; no EU-data claim."
+  ]
+}

@@ -1,0 +1,43 @@
+# robots.txt for kiteledger.de
+# Generated for KiteLedger SEO optimization
+
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://kiteledger.de/sitemap.xml
+Sitemap: https://kiteledger.de/sitemap-seo-articles.xml
+
+# AI/ML crawler access (per audit T16: change ai-input=no to ai-input=yes)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Disallow admin/private paths (if any)
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /private/
+Disallow: /*.json$
+Disallow: /*.xml$~
+Disallow: /?s=
+Disallow: /search/
+
+# Crawl delay for polite crawling
+Crawl-delay: 10
+
+# Host directive (for Yandex/others)
+Host: https://kiteledger.de

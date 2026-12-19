@@ -1,0 +1,5 @@
+jRZcmtt08sVRqpyt3auIvYumCx3tHDAsokRF6zp1qYM
+
+This token goes in TWO places (copy and paste it yourself, never send it to anyone):
+1) Polsia: Website -> Secrets -> App Secrets -> name ITRK_API_TOKEN, value = the line above
+2) IT-Recht portal: Schnittstelle einrichten -> Individualsystem -> API Token

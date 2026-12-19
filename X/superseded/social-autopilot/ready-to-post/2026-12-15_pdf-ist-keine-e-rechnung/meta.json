@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-15",
+  "topic": "pdf-ist-keine-e-rechnung",
+  "facts_used": [
+    "Issuing 2027 for >800k prior-year turnover domestic B2B; 2028 all domestic B2B",
+    "Receiving required since 2025-01-01 for all businesses",
+    "Normal PDF is not an e-invoice; valid: XRechnung or ZUGFeRD >=2.0.1 EN 16931",
+    "KiteLedger: PDF upload, check data, download ZUGFeRD EN16931 (COMFORT), XSD+Schematron+sum check, 3 free/month, no registration"
+  ],
+  "status": "posted",
+  "assets": {
+    "instagram": "instagram.png",
+    "linkedin": "linkedin.png",
+    "tiktok": "tiktok.mp4"
+  }
+}

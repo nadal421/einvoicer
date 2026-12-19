@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-16",
+  "topic": "word-excel-zu-zugferd",
+  "facts_used": [
+    "KiteLedger converts existing PDF invoices to ZUGFeRD EN 16931 (COMFORT)",
+    "3 free conversions per calendar month, no registration",
+    "XSD+Schematron validation + sum check; report downloadable",
+    "DATEV CSV export (SKR03/04) also in free plan"
+  ],
+  "status": "ready",
+  "assets": {
+    "instagram": "instagram.png",
+    "linkedin": "linkedin.png",
+    "tiktok": "tiktok.mp4"
+  }
+}

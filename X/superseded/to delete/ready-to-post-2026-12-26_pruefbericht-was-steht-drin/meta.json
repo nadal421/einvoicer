@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-26",
+  "topic": "Was steht im Prüfbericht?",
+  "facts_used": [
+    "ZUGFeRD ab EN 16931 (COMFORT) für Pflicht gültig",
+    "3 Konvertierungen pro Kalendermonat kostenlos, ohne Registrierung",
+    "Prüfbericht (XSD + Schematron, Summenabgleich)",
+    "Empfangspflicht seit 1.1.2025; Ausstellungspflicht B2B >800.000 € Vorjahresumsatz 2027, alle 2028",
+    "Kleinunternehmer § 19 UStG: Empfang ja, Ausstellung ausgenommen",
+    "Aufbewahrung 8 Jahre im Originalformat (§ 147 AO, § 14b UStG)",
+    "DATEV-CSV SKR03/SKR04 auch im kostenlosen Plan",
+    "Leitweg-ID bei XRechnung an öffentliche Auftraggeber (B2G)",
+    "Kleinbetragsrechnungen bis 250 € brutto beim Ausstellen ausgenommen"
+  ],
+  "status": "ready"
+}
