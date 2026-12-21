@@ -3,27 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>XRechnung validieren – Prüfung &amp; häufige Fehler</title>
+<title>XRechnung validieren – Checkliste &amp; Fehler | Einvoicer</title>
 <link rel="canonical" href="https://einvoicers.de/de/xrechnung-validator-pruefen.html">
-<meta name="description" content="XRechnung validieren: Wie Sie XRechnung- und ZUGFeRD-Dateien prüfen, häufige Validierungsfehler vermeiden und den KoSIT-Validator nutzen. Client-seitige Checkliste.">
-<link rel="alternate" hreflang="en" href="https://einvoicers.de/">
+<meta name="description" content="XRechnung und ZUGFeRD auf EN-16931-Konformität prüfen: client-seitige Checkliste, häufige Validierungsfehler und Tipps für korrekte E-Rechnungen.">
 <link rel="alternate" hreflang="de" href="https://einvoicers.de/de/xrechnung-validator-pruefen.html">
-<link rel="alternate" hreflang="fr" href="https://einvoicers.de/fr/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://einvoicers.de/de/xrechnung-validator-pruefen.html">
-<meta property="og:title" content="XRechnung validieren – Prüfung &amp; häufige Fehler | Einvoicer">
-<meta property="og:description" content="XRechnung validieren: Wie Sie XRechnung- und ZUGFeRD-Dateien prüfen, häufige Validierungsfehler vermeiden und den KoSIT-Validator nutzen.">
+<meta property="og:title" content="XRechnung validieren – Checkliste &amp; Fehler | Einvoicer">
+<meta property="og:description" content="XRechnung und ZUGFeRD auf EN-16931-Konformität prüfen: client-seitige Checkliste, häufige Validierungsfehler und Tipps für korrekte E-Rechnungen.">
 <meta property="og:image" content="https://einvoicers.de/og-default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="de_DE">
 <meta property="og:site_name" content="Einvoicer">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="XRechnung validieren – Prüfung &amp; häufige Fehler | Einvoicer">
-<meta property="og:description" content="XRechnung validieren: Wie Sie XRechnung- und ZUGFeRD-Dateien prüfen, häufige Validierungsfehler vermeiden und den KoSIT-Validator nutzen.">
+<meta name="twitter:title" content="XRechnung validieren – Checkliste &amp; Fehler | Einvoicer">
+<meta name="twitter:description" content="XRechnung und ZUGFeRD auf EN-16931-Konformität prüfen: client-seitige Checkliste, häufige Validierungsfehler und Tipps für korrekte E-Rechnungen.">
 <meta name="twitter:image" content="https://einvoicers.de/og-default.png">
 <link rel="stylesheet" href="../styles.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie validiere ich eine XRechnung?","acceptedAnswer":{"@type":"Answer","text":"Laden Sie Ihre XRechnung XML-Datei in den offiziellen KoSIT-Validator hoch oder öffnen Sie sie in Einvoicer, um die EN 16931-Konformität zu prüfen."}},{"@type":"Question","name":"Welche Validierungsfehler treten häufig auf?","acceptedAnswer":{"@type":"Answer","text":"Häufige Fehler sind fehlende USt-IdNr., falsches Datumsformat, fehlende Leitweg-ID bei Behördenrechnungen und ungültige IBAN."}},{"@type":"Question","name":"Kann ich eine ZUGFeRD-Datei validieren?","acceptedAnswer":{"@type":"Answer","text":"Ja. ZUGFeRD-Dateien enthalten eingebettete XML-Daten, die nach EN 16931 validiert werden können."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Muss ich jede XRechnung manuell validieren?","acceptedAnswer":{"@type":"Answer","text":"Mit Einvoicer werden E-Rechnungen bereits beim Erstellen auf EN 16931-Konformität geprüft. Eine zusätzliche Validierung ist dennoch empfohlen, bevor Sie die Datei an eine Behörde senden."}},{"@type":"Question","name":"Kann ich ZUGFeRD-Dateien validieren?","acceptedAnswer":{"@type":"Answer","text":"Ja. ZUGFeRD enthält eingebettete XML-Daten, die nach EN 16931 validiert werden können. Öffnen Sie die PDF in Einvoicer, um die enthaltenen Daten zu prüfen."}},{"@type":"Question","name":"Was passiert, wenn eine XRechnung nicht validiert?","acceptedAnswer":{"@type":"Answer","text":"Die Rechnung kann vom Empfänger oder von Behörden nicht automatisch verarbeitet werden und wird abgelehnt."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://einvoicers.de/"},{"@type":"ListItem","position":2,"name":"XRechnung validieren","item":"https://einvoicers.de/de/xrechnung-validator-pruefen.html"}]}</script>
 <style>
 #checklist { margin: 24px 0; }
@@ -62,13 +60,13 @@
 <p>Das offizielle Prüfverfahren für XRechnung wird vom KoSIT (Koordinationsstelle für IT-Standards) bereitgestellt.</p>
 </div></section>
 
-<section class="block" id="checklist"><div class="wrap" style="max-width:900px">
+<section class="block" id="pruefliste"><div class="wrap" style="max-width:900px">
 <h2>Client-seitige Prüfliste</h2>
 <p>Gehen Sie diese Punkte durch, bevor Sie eine XRechnung an einen Kunden oder eine Behörde senden:</p>
 <div id="checklist">
   <div class="check-item"><input type="checkbox" id="c1"><label for="c1">Rechnungsnummer und Rechnungsdatum sind vorhanden</label></div>
   <div class="check-item"><input type="checkbox" id="c2"><label for="c2">Name und Adresse des Rechnungsausstellers sind vollständig</label></div>
-  <div class="check-item"><input type="checkbox" id="c3"><label for="c2">USt-IdNr. des Ausstellers ist eingetragen (falls vorhanden)</label></div>
+  <div class="check-item"><input type="checkbox" id="c3"><label for="c3">USt-IdNr. des Ausstellers ist eingetragen (falls vorhanden)</label></div>
   <div class="check-item"><input type="checkbox" id="c4"><label for="c4">Name und Adresse des Rechnungsempfängers sind vorhanden</label></div>
   <div class="check-item"><input type="checkbox" id="c5"><label for="c5">Leistungsdatum oder Lieferdatum ist angegeben</label></div>
   <div class="check-item"><input type="checkbox" id="c6"><label for="c6">Alle Rechnungspositionen haben Menge, Einzelpreis und Steuersatz</label></div>
@@ -107,18 +105,15 @@ items.forEach(it => {
   <h2>Häufige Fragen</h2>
   <details><summary>Muss ich jede XRechnung manuell validieren?</summary><p>Mit Einvoicer werden E-Rechnungen bereits beim Erstellen auf EN 16931-Konformität geprüft. Eine zusätzliche Validierung ist dennoch empfohlen, bevor Sie die Datei an eine Behörde senden.</p></details>
   <details><summary>Kann ich ZUGFeRD-Dateien validieren?</summary><p>Ja. ZUGFeRD enthält eingebettete XML-Daten, die nach EN 16931 validiert werden können. Öffnen Sie die PDF in Einvoicer, um die enthaltenen Daten zu prüfen.</p></details>
-  <details><summary>Was passiert, wenn eine XRechnung nicht validiert?</summary><td>Die Rechnung kann vom Empfänger oder von Behörden nicht automatisch verarbeitet werden und wird abgelehnt.</td></details>
+  <details><summary>Was passiert, wenn eine XRechnung nicht validiert?</summary><p>Die Rechnung kann vom Empfänger oder von Behörden nicht automatisch verarbeitet werden und wird abgelehnt.</p></details>
   <p class="note">Allgemeine Informationen ohne Gewähr, keine Steuerberatung.</p>
 </div></section>
 
-<section class="block" id="newsletter"><div class="wrap" style="max-width:640px">
-  <h2>E-Rechnung-Newsletter</h2>
-  <p>Erinnerungen an die E-Rechnungsfristen, Tipps für Steuerberater und Updates zu ZUGFeRD &amp; XRechnung.</p>
-  <form id="newsletterForm" class="inline">
-    <input type="email" name="email" placeholder="Ihre E-Mail-Adresse" required style="flex:1; min-width:220px;">
-    <button type="submit" class="btn primary">Anmelden</button>
-  </form>
-  <p class="note">Sie können sich jederzeit abmelden. <a href="../privacy.html">Datenschutz</a></p>
+<section class="block" id="kontakt"><div class="wrap" style="max-width:640px">
+  <h2>Fragen zur E-Rechnung?</h2>
+  <p>Fragen zur E-Rechnungspflicht, zu ZUGFeRD oder XRechnung? Schreiben Sie uns eine E-Mail.</p>
+  <p><a class="btn primary contact-link" href="mailto:einoiverde@gmail.com">E-Mail schreiben</a> <a class="btn" href="../app.html?lang=de">E-Rechnung erstellen</a></p>
+  <p class="note">Wir nutzen Ihre Nachricht nur zur Beantwortung. <a href="../privacy.html">Datenschutz</a></p>
 </div></section>
 
 </main>

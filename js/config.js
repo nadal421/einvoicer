@@ -4,7 +4,7 @@ export const CONFIG = {
   brand: 'Einvoicer',
   // Mollie checkout link for the web-app Pro plan (€39/year).
   checkoutUrl: 'https://payment-links.mollie.com/payment/3GKCGTbR8Na4r9XaCp7th',
-  // Lemon Squeezy public license API. Keys are created automatically on purchase.
+  // Lemon Squeezy validates Pro keys. Mollie handles checkout separately.
   licenseValidateUrl: 'https://api.lemonsqueezy.com/v1/licenses/validate',
   // Line printed on free-plan PDFs. Doubles as word-of-mouth marketing.
   freeWatermark: 'Created with Einvoicer – free EU e-invoice generator (Factur-X / ZUGFeRD / XRechnung)',
@@ -25,6 +25,8 @@ export const CONFIG = {
   },
   // Where early-access requests go while sales are not open yet.
   apiEarlyAccessUrl: 'mailto:einoiverde@gmail.com?subject=Einvoicer%20API%20early%20access&body=Company%3A%0AWebsite%3A%0AWhat%20software%20will%20create%20e-invoices%3F%0AExpected%20invoices%20per%20month%3A%0AFormats%20needed%20(ZUGFeRD%2C%20XRechnung%2C%20Peppol)%3A',
+  // Sister service for converting EXISTING PDF invoices (owner-approved, 2026-12-20).
+  kiteledgerUrl: 'https://kiteledger.de/',
   // Legal notice (Impressum, required in DE/AT for commercial sites): your real details.
   operator: {
     name: 'Giorgos Antoniou',

@@ -327,7 +327,28 @@ $('#activate').addEventListener('click', async () => {
 
 // ---------- next invoice number ----------
 // After a download, suggest the next number: RE-2026-007 -> RE-2026-008.
+// After a download: one honest pointer to the sister service, only if configured.
+function showSisterHint() {
+  if (!CONFIG.kiteledgerUrl || $('#sisterHint')) return;
+  const p = document.createElement('p');
+  p.id = 'sisterHint';
+  p.className = 'note';
+  const a = document.createElement('a');
+  const u = new URL(CONFIG.kiteledgerUrl);
+  u.searchParams.set('utm_source', 'einvoicers');
+  u.searchParams.set('utm_medium', 'referral');
+  u.searchParams.set('utm_campaign', 'after_download');
+  u.searchParams.set('utm_content', 'app');
+  a.href = u.toString();
+  a.rel = 'noopener noreferrer';
+  a.referrerPolicy = 'no-referrer';
+  a.target = '_blank';
+  a.textContent = ui('Convert them with KiteLedger');
+  p.append(ui('Already have old PDF invoices?') + ' ', a, ' ' + ui('(separate paid service: your files are uploaded there, unlike this tool).'));
+  $('#download').insertAdjacentElement('afterend', p);
+}
 function bumpNumber() {
+  showSisterHint();
   const m = (inv.number || '').match(/^(.*?)(\d+)(\D*)$/);
   if (!m) return;
   const next = String(Number(m[2]) + 1).padStart(m[2].length, '0');

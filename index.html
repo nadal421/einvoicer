@@ -3,31 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free e-invoice generator for the EU: ZUGFeRD, Factur-X, XRechnung, Peppol | Einvoicer</title>
+<title>Einvoicer: EU e-invoice generator ZUGFeRD, XRechnung, Peppol</title>
 <link rel="canonical" href="https://einvoicers.de/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://einvoicers.de/">
-<meta property="og:title" content="Free e-invoice generator for the EU: ZUGFeRD, Factur-X, XRechnung, Peppol | Einvoicer">
-<meta property="og:description" content="Create EN 16931 e-invoices in your browser: ZUGFeRD / Factur-X PDF, XRechnung and Peppol BIS. Open and check e-invoices you receive. No account, no upload.">
+<meta property="og:title" content="Einvoicer: EU e-invoice generator ZUGFeRD, XRechnung, Peppol">
+<meta property="og:description" content="Create EN 16931 e-invoices (ZUGFeRD, XRechnung, Peppol) in your browser. Open and check received e-invoices. No account, no upload.">
 <meta property="og:image" content="https://einvoicers.de/og-default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Einvoicer">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Free e-invoice generator for the EU: ZUGFeRD, Factur-X, XRechnung, Peppol | Einvoicer">
-<meta name="twitter:description" content="Create EN 16931 e-invoices in your browser: ZUGFeRD / Factur-X PDF, XRechnung and Peppol BIS. Open and check e-invoices you receive. No account, no upload.">
+<meta name="twitter:title" content="Einvoicer: EU e-invoice generator ZUGFeRD, XRechnung, Peppol">
+<meta name="twitter:description" content="Create EN 16931 e-invoices (ZUGFeRD, XRechnung, Peppol) in your browser. Open and check received e-invoices. No account, no upload.">
 <meta name="twitter:image" content="https://einvoicers.de/og-default.png">
 
-<meta name="description" content="Create EN 16931 e-invoices in your browser: ZUGFeRD / Factur-X PDF, XRechnung and Peppol BIS. Open and check e-invoices you receive. No account, no upload.">
-<link rel="alternate" hreflang="en" href="https://einvoicers.de/index.html">
-<link rel="alternate" hreflang="de" href="https://einvoicers.de/de/index.html">
-<link rel="alternate" hreflang="fr" href="https://einvoicers.de/fr/index.html">
+<meta name="description" content="Create EN 16931 e-invoices (ZUGFeRD, XRechnung, Peppol) in your browser. Open and check received e-invoices. No account, no upload.">
+<link rel="alternate" hreflang="en" href="https://einvoicers.de/">
+<link rel="alternate" hreflang="de" href="https://einvoicers.de/de/">
+<link rel="alternate" hreflang="fr" href="https://einvoicers.de/fr/">
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Einvoicer","applicationCategory":"BusinessApplication","operatingSystem":"Web",
  "offers":[{"@type":"Offer","price":"0","priceCurrency":"EUR"},{"@type":"Offer","price":"39","priceCurrency":"EUR"}]}
 </script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is my invoice data uploaded anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. The invoice is built in your browser. Your business details are stored only in this browser's local storage, if you choose \"remember\"."}},{"@type":"Question","name":"What is the difference between ZUGFeRD, Factur-X and XRechnung?","acceptedAnswer":{"@type":"Answer","text":"ZUGFeRD (Germany) and Factur-X (France) are the same hybrid format: a normal PDF with the invoice data embedded as XML. XRechnung is the German pure-XML format, required by German public authorities. All follow the European standard EN 16931."}},{"@type":"Question","name":"Does Einvoicer send the invoice for me?","acceptedAnswer":{"@type":"Answer","text":"Not yet. You download the file and send it by email or upload it to your customer's portal. In France and Belgium the law requires sending through an approved platform or a Peppol access point. Einvoicer creates the file, and your platform transmits it."}},{"@type":"Question","name":"I am a Kleinunternehmer (§ 19 UStG). Can I use it?","acceptedAnswer":{"@type":"Answer","text":"Yes. Choose VAT category \"E – Exempt\" and enter the exemption note. Kleinunternehmer are exempt from the obligation to send e-invoices, but many customers ask for them anyway."}},{"@type":"Question","name":"Is this tax advice?","acceptedAnswer":{"@type":"Answer","text":"No. Einvoicer creates technically correct files from the data you enter. You remain responsible for the content of your invoices."}}]}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -110,7 +111,7 @@
       <h3>For accountants and agencies</h3>
       <div class="price"><small>on request</small></div>
       <ul><li>Several businesses in one place</li><li>White-label PDF</li><li>Bulk conversion</li></ul>
-      <a class="btn" id="contactLink" href="#">Contact us</a>
+      <a class="btn" id="contactLink" href="mailto:einoiverde@gmail.com">Contact us</a>
     </div>
   </div>
   <p class="note">Prices include VAT where it applies. Payments handled by our reseller, which issues a proper invoice for your records.</p>
@@ -125,21 +126,18 @@
   <details><summary>Is this tax advice?</summary><p>No. Einvoicer creates technically correct files from the data you enter. You remain responsible for the content of your invoices.</p></details>
 </div></section>
 
-<section class="block" id="newsletter"><div class="wrap" style="max-width:640px">
-  <h2>E-invoice Newsletter</h2>
-  <p>E-invoicing deadline reminders, tips for accountants and updates on ZUGFeRD &amp; XRechnung.</p>
-  <form id="newsletterForm" class="inline">
-    <input type="email" name="email" placeholder="Your email address" required style="flex:1; min-width:220px;">
-    <button type="submit" class="btn primary">Subscribe</button>
-  </form>
-  <p class="note">You can unsubscribe at any time. <a href="privacy.html">Privacy</a></p>
+<section class="block" id="contact"><div class="wrap" style="max-width:640px">
+  <h2>Questions about e-invoicing?</h2>
+  <p>Questions about the German e-invoicing mandate, ZUGFeRD or XRechnung? Send us an email.</p>
+  <p><a class="btn primary contact-link" href="mailto:einoiverde@gmail.com">Send email</a> <a class="btn" href="app.html">Create an e-invoice</a></p>
+  <p class="note">We use your message only to reply. <a href="privacy.html">Privacy</a></p>
 </div></section>
 </main>
 
 <footer class="bottom"><div class="wrap">
   © Einvoicer · <a href="app.html">App</a> · <a href="developers.html">API for developers</a> · <a href="woocommerce.html">WooCommerce plugin</a> · <a href="germany-e-invoicing-mandate.html">Germany e-invoicing mandate</a> · <a href="imprint.html">Legal notice</a> · <a href="privacy.html">Privacy</a>
 </div></footer>
-<script type="module" src="js/landing.js">
+<script type="module" src="js/landing.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://einvoicers.de/"}]}</script>
 </body>
 </html>

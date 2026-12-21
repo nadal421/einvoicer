@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>E-invoicing for German SME users: a guide for ERP and accounting software vendors | Einvoicer</title>
+<title>E-invoicing for German SMEs | Einvoicer</title>
 <link rel="canonical" href="https://einvoicers.de/branchen/erp-integration.html">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://einvoicers.de/branchen/erp-integration.html">
-<meta property="og:title" content="">
-<meta property="og:description" content="">
+<meta property="og:title" content="E-invoicing for German SMEs | Einvoicer">
+<meta property="og:description" content="German e-invoicing guide for SMEs: 2025–2028 deadlines, XRechnung, ZUGFeRD and Peppol formats, and what ERP vendors must support.">
 <meta property="og:image" content="https://einvoicers.de/og-default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:locale" content="en_DE">
+<meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Einvoicer">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="">
-<meta name="twitter:description" content="">
+<meta name="twitter:title" content="E-invoicing for German SMEs | Einvoicer">
+<meta name="twitter:description" content="German e-invoicing guide for SMEs: 2025–2028 deadlines, XRechnung, ZUGFeRD and Peppol formats, and what ERP vendors must support.">
 <meta name="twitter:image" content="https://einvoicers.de/og-default.png">
 
-<meta name="description" content="German B2B e-invoicing for German SME users: 2027/2028 deadlines, affected invoices, XRechnung and ZUGFeRD, API integration. A guide for ERP and accounting software vendors.">
+<meta name="description" content="German e-invoicing guide for SMEs: 2025–2028 deadlines, XRechnung, ZUGFeRD and Peppol formats, and what ERP vendors must support.">
 <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
@@ -43,9 +43,9 @@
 
 <p>The transition period for sending invoices extends until 31 December 2026. During this time, businesses may still send paper or plain PDF invoices. However, if a business chooses to send a plain PDF, it must have received explicit consent from the receiver.</p>
 
-<p>For businesses with prior-year turnover up to 800,000 euro, the ability to send paper or PDF invoices extends until 31 December 2027. Electronic Data Interchange (EDI) under the old procedure is also permitted until the end of 2027.</p>
+<p>For businesses with prior-year turnover up to 800,000 euros, the ability to send paper or PDF invoices extends until 31 December 2027. Electronic Data Interchange (EDI) under the old procedure is also permitted until the end of 2027.</p>
 
-<p>From 1 January 2027, businesses with prior-year turnover above 800,000 euro must send e-invoices.</p>
+<p>From 1 January 2027, businesses with prior-year turnover above 800,000 euros must send e-invoices.</p>
 
 <p>The final deadline for full compliance arrives on 1 January 2028. From this date, all businesses must send e-invoices in B2B transactions.</p>
 
@@ -54,7 +54,7 @@
 <p>Not all invoicing scenarios require electronic formats. Exceptions from the sending obligation include:</p>
 <ul>
 <li><strong>Kleinunternehmer:</strong> Businesses exempted under § 19 UStG.</li>
-<li><strong>Small amounts:</strong> Invoices for goods or services up to 250 euro gross.</li>
+<li><strong>Small amounts:</strong> Invoices for goods or services up to 250 euros gross.</li>
 <li><strong>Tickets:</strong> Specific ticketing invoices.</li>
 </ul>
 
@@ -92,7 +92,7 @@
 <li><strong>Support required formats:</strong> Implement generation for XRechnung (XML/UBL/CII), ZUGFeRD v2.0.1+, and Factur-X PDF/A-3 with embedded XML.</li>
 <li><strong>Validate against standards:</strong> Integrate checks to ensure output passes KoSIT and veraPDF validation before transmission.</li>
 <li><strong>Manage storage retention:</strong> Configure the system to store original XML files for a minimum of 8 years in accordance with GoBD.</li>
-<li><strong>Handle exceptions correctly:</strong> Ensure logic excludes Kleinunternehmer, invoices under 250 euro gross, and B2C transactions from mandatory e-invoicing requirements.</li>
+<li><strong>Handle exceptions correctly:</strong> Ensure logic excludes Kleinunternehmer, invoices under 250 euros gross, and B2C transactions from mandatory e-invoicing requirements.</li>
 </ol>
 
 <p>Vendors must prioritize structured data handling over simple PDF generation to remain compliant with the <strong>Wachstumschancengesetz</strong>.</p>

@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>E-Rechnung für Reinigungsfirmen und Gebäudedienstleister: Leitfaden für Hersteller von Software für Gebäudedienstleister | Einvoicer</title>
+<title>E-Rechnung Reinigungsfirmen: Leitfaden | Einvoicer</title>
 <link rel="canonical" href="https://einvoicers.de/branchen/reinigung-gebaeudeservice.html">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://einvoicers.de/branchen/reinigung-gebaeudeservice.html">
-<meta property="og:title" content="">
-<meta property="og:description" content="">
+<meta property="og:title" content="E-Rechnung Reinigungsfirmen: Leitfaden | Einvoicer">
+<meta property="og:description" content="E-Rechnung für Reinigungsfirmen und Gebäudedienstleister: Fristen, betroffene Rechnungen und Software-Anforderungen im Überblick.">
 <meta property="og:image" content="https://einvoicers.de/og-default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:locale" content="en_DE">
+<meta property="og:locale" content="de_DE">
 <meta property="og:site_name" content="Einvoicer">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="">
-<meta name="twitter:description" content="">
+<meta name="twitter:title" content="E-Rechnung Reinigungsfirmen: Leitfaden | Einvoicer">
+<meta name="twitter:description" content="E-Rechnung für Reinigungsfirmen und Gebäudedienstleister: Fristen, betroffene Rechnungen und Software-Anforderungen im Überblick.">
 <meta name="twitter:image" content="https://einvoicers.de/og-default.png">
 
-<meta name="description" content="E-Rechnung für Reinigungsfirmen und Gebäudedienstleister: Fristen 2027/2028, betroffene Rechnungen, XRechnung und ZUGFeRD, Umsetzung per API. Leitfaden für Hersteller von Software für Gebäudedienstleister.">
+<meta name="description" content="E-Rechnung für Reinigungsfirmen und Gebäudedienstleister: Fristen, betroffene Rechnungen und Software-Anforderungen im Überblick.">
 <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
@@ -31,11 +31,12 @@
 <section class="hero"><div class="wrap">
   <h1>E-Rechnung für Reinigungsfirmen und Gebäudedienstleister</h1>
   <p class="lead">Ein Leitfaden für Hersteller von Software für Gebäudedienstleister: welche Rechnungen betroffen sind, welche Fristen gelten und was die Software können muss.</p>
+  <p class="note" data-pdf-referral hidden></p>
 </div></section>
 <section class="block"><div class="wrap" style="max-width:820px">
 <h2>Warum das Thema jetzt wichtig ist</h2>
 
-<p>Seit dem 1. Januar 2025 gilt in Deutschland die Pflicht zum Empfang von E-Rechnungen im B2B-Bereich. Jede Unternehmung, die gewerbliche Rechnungen ausstellt oder erhält, muss heute in der Lage sein, strukturierte elektronische Rechnungen zu empfangen – ein einfacher E-Mail-Postfach-Inbox genügt als Empfangsweg. Auch Kleinunternehmer sind von dieser Empfangspflicht nicht befreit.</p>
+<p>Seit dem 1. Januar 2025 gilt in Deutschland die Pflicht zum Empfang von E-Rechnungen im B2B-Bereich. Jede Unternehmung, die gewerbliche Rechnungen ausstellt oder erhält, muss heute in der Lage sein, strukturierte elektronische Rechnungen zu empfangen – ein einfaches E-Mail-Postfach genügt als Empfangsweg. Auch Kleinunternehmer sind von dieser Empfangspflicht nicht befreit.</p>
 
 <p>Für Softwarehersteller, die Lösungen für Gebäudedienstleister und Reinigungsfirmen anbieten, ergeben sich daraus konkrete Fristen, die bei der Produktentwicklung beachtet werden müssen:</p>
 
@@ -46,7 +47,7 @@
 <li><strong>Ab 1. Januar 2028:</strong> Alle Unternehmen müssen im B2B-Bereich E-Rechnungen versenden – unabhängig von der Umsatzgröße.</li>
 </ul>
 
-<p>Die gesetzliche Grundlage bildet das Wachstumschancengesetz in Verbindung mit § 14 UStG. Die Fristen sind verbindlich; wer sie versäumt, riskiert dass die Ausgangsrechnung kein korrekter Beleg für den Vorsteuerabzug ist.</p>
+<p>Die gesetzliche Grundlage bildet das Wachstumschancengesetz in Verbindung mit § 14 UStG. Die Fristen sind verbindlich; wer sie versäumt, riskiert, dass die Ausgangsrechnung kein korrekter Beleg für den Vorsteuerabzug ist.</p>
 
 <h2>Welche Rechnungen in dieser Branche betroffen sind – und welche nicht</h2>
 
@@ -102,16 +103,17 @@
 <ol>
 <li>Alle Ausgangsrechnungen an gewerbliche Kunden ab 2027 (bzw. 2028 für Unternehmen bis 800.000 Euro Vorjahresumsatz) als E-Rechnung im Format XRechnung oder ZUGFeRD/Factur-X erzeugen.</li>
 <li>Eingangsrechnungen empfangen und auslesen können – mindestens als strukturierte XML-Datei, die die eigenen Datenmodelle befüllt.</li>
-<li>Validierung der erzeugten Dokumente sicherstellen (KoKosIT-Validator für XRechnung, veraPDF für ZUGFeRD/Factur-X).</li>
+<li>Validierung der erzeugten Dokumente sicherstellen (KoSIT-Validator für XRechnung, veraPDF für ZUGFeRD/Factur-X).</li>
 <li>Revisionssichere Aufbewahrung des Original-XML für acht Jahre gemäß GoBD implementieren.</li>
 <li>Übergangsfristen in der Software abbilden: Papier/PDF-Versand nur noch bis 31.12.2026 bzw. 31.12.2027 je nach Umsatzgröße – danach ausschließlich E-Rechnung.</li>
 </ol>
 </div></section>
 <section class="block"><div class="wrap" style="max-width:820px">
-<div class="card"><h2>E-Rechnungen per API erzeugen</h2><p>Ein REST-Aufruf mit Rechnungsdaten als JSON, zurück kommt eine ZUGFeRD-PDF oder XRechnung (UBL/CII), geprüft gegen KoSIT-Validator und veraPDF. Kostenloser Tarif mit 50 Rechnungen im Monat.</p><p><a class="btn primary" href="../de/e-rechnung-api.html">Zur E-Rechnungs-API</a> <a class="btn" href="../app.html?lang=de">Einzelne Rechnung kostenlos erstellen</a></p></div>
+<div class="card"><h2>E-Rechnungen per API erzeugen</h2><p>Ein REST-Aufruf mit Rechnungsdaten als JSON liefert eine ZUGFeRD-PDF-Datei oder eine XRechnung (UBL/CII) zurück – geprüft gegen KoSIT-Validator und veraPDF. Kostenloser Tarif mit 50 Rechnungen im Monat.</p><p><a class="btn primary" href="../de/e-rechnung-api.html">Zur E-Rechnungs-API</a> <a class="btn" href="../app.html?lang=de">Einzelne Rechnung kostenlos erstellen</a></p></div>
 <p class="note">Allgemeine Informationen ohne Gewähr, keine Steuer- oder Rechtsberatung. Stand: Dezember 2026.</p>
 </div></section>
 </main>
 <footer class="bottom"><div class="wrap">© Einvoicer · <a href="../de/index.html">Start</a> · <a href="index.html">E-Rechnung nach Branche</a> · <a href="../de/e-rechnungspflicht.html">E-Rechnungspflicht</a> · <a href="../germany-e-invoicing-mandate.html">Germany mandate</a> · <a href="../imprint.html">Impressum</a> · <a href="../privacy.html">Datenschutz</a></div></footer>
+<script type="module" src="../js/pdf-referral.js"></script>
 </body>
 </html>

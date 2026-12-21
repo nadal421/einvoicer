@@ -3,24 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>E-Rechnung-Pflicht-Checker: Sind Sie betroffen?</title>
+<title>E-Rechnung-Pflicht-Checker | Einvoicer</title>
 <link rel="canonical" href="https://einvoicers.de/de/e-rechnung-pflicht-checker.html">
-<meta name="description" content="E-Rechnung-Pflicht-Checker: 3 Fragen, ob und ab wann Sie E-Rechnungen empfangen oder versenden müssen. B2B, B2G, B2C, Umsatzgrenze 800.000 €. Sofortiges Ergebnis.">
-<link rel="alternate" hreflang="en" href="https://einvoicers.de/">
+<meta name="description" content="Prüfen Sie in 3 Fragen, ob Sie E-Rechnungen empfangen oder versenden müssen und ab wann. Ihre Angaben bleiben lokal im Browser.">
 <link rel="alternate" hreflang="de" href="https://einvoicers.de/de/e-rechnung-pflicht-checker.html">
-<link rel="alternate" hreflang="fr" href="https://einvoicers.de/fr/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://einvoicers.de/de/e-rechnung-pflicht-checker.html">
-<meta property="og:title" content="E-Rechnung-Pflicht-Checker: Sind Sie betroffen? | Einvoicer">
-<meta property="og:description" content="E-Rechnung-Pflicht-Checker: 3 Fragen, ob und ab wann Sie E-Rechnungen empfangen oder versenden müssen.">
+<meta property="og:title" content="E-Rechnung-Pflicht-Checker | Einvoicer">
+<meta property="og:description" content="Prüfen Sie in 3 Fragen, ob Sie E-Rechnungen empfangen oder versenden müssen und ab wann. Ihre Angaben bleiben lokal im Browser.">
 <meta property="og:image" content="https://einvoicers.de/og-default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="de_DE">
 <meta property="og:site_name" content="Einvoicer">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="E-Rechnung-Pflicht-Checker: Sind Sie betroffen? | Einvoicer">
-<meta property="og:description" content="E-Rechnung-Pflicht-Checker: 3 Fragen, ob und ab wann Sie E-Rechnungen empfangen oder versenden müssen.">
+<meta name="twitter:title" content="E-Rechnung-Pflicht-Checker | Einvoicer">
+<meta name="twitter:description" content="Prüfen Sie in 3 Fragen, ob Sie E-Rechnungen empfangen oder versenden müssen und ab wann. Ihre Angaben bleiben lokal im Browser.">
 <meta name="twitter:image" content="https://einvoicers.de/og-default.png">
 <link rel="stylesheet" href="../styles.css">
 <style>
@@ -48,7 +46,7 @@
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="index.html">E<span>invoicer</span></a>
-  <nav class="main"><a href="e-rechnungspflicht-2025-2026-2027-2028.html">Zeitplan</a><a href="../app.html?lang=de">E-Rechnung erstellen</a><a class="btn primary" href="../app.html?lang=de">Jetzt starten</a></nav>
+  <nav class="main"><a href="e-rechnung-pflicht-2025-2026-2027-2028.html">Zeitplan</a><a href="../app.html?lang=de">E-Rechnung erstellen</a><a class="btn primary" href="../app.html?lang=de">Jetzt starten</a></nav>
 </div></header>
 
 <main>
@@ -78,7 +76,7 @@
         <label class="option"><input type="radio" name="q1" value="b2g"> <strong>B2G</strong> — An Behörden / öffentliche Verwaltung</label>
         <label class="option"><input type="radio" name="q1" value="b2c"> <strong>B2C</strong> — An Privatpersonen</label>
       </div>
-      <button class="btn next" id="btn1" disabled>Weiter</button>
+      <button type="button" class="btn next" id="btn1" disabled>Weiter</button>
     </div>
 
     <!-- Schritt 2 -->
@@ -90,7 +88,7 @@
         <label class="option"><input type="radio" name="q2" value="under"> <strong>Bis 800.000 €</strong></label>
         <label class="option"><input type="radio" name="q2" value="kleinunternehmer"> <strong>Kleinunternehmer (§ 19 UStG)</strong></label>
       </div>
-      <button class="btn next" id="btn2" disabled>Weiter</button>
+      <button type="button" class="btn next" id="btn2" disabled>Weiter</button>
     </div>
 
     <!-- Schritt 3 -->
@@ -98,11 +96,11 @@
       <h2>Schritt 3 von 3</h2>
       <p>Was möchten Sie wissen?</p>
       <div class="option-group">
-        <label class="option"><input type="radio" name="q3" value="receive"> <strong>Empfang</strong> — Dürfen/müssen E-Rechnungen empfangen?</label>
-        <label class="option"><input type="radio" name="q3" value="send"> <strong>Versand</strong> — Dürfen/müssen E-Rechnungen versendet?</label>
+        <label class="option"><input type="radio" name="q3" value="receive"> <strong>Empfang</strong> — Muss ich E-Rechnungen empfangen können?</label>
+        <label class="option"><input type="radio" name="q3" value="send"> <strong>Versand</strong> — Muss ich E-Rechnungen versenden?</label>
         <label class="option"><input type="radio" name="q3" value="both"> <strong>Beides</strong> — Empfang und Versand</label>
       </div>
-      <button class="btn next" id="btn3" disabled>Ergebnis anzeigen</button>
+      <button type="button" class="btn next" id="btn3" disabled>Ergebnis anzeigen</button>
     </div>
   </div>
 
@@ -111,23 +109,20 @@
     <div id="resultContent"></div>
     <div class="cta" style="margin-top:20px">
       <a class="btn primary" href="../app.html?lang=de">E-Rechnung erstellen</a>
-      <a class="btn" href="e-rechnungspflicht-2025-2026-2027-2028.html">Detaillierter Zeitplan</a>
+      <a class="btn" href="e-rechnung-pflicht-2025-2026-2027-2028.html">Detaillierter Zeitplan</a>
     </div>
   </div>
 </div></section>
 
-<section class="block" id="newsletter"><div class="wrap" style="max-width:640px">
-  <h2>E-Rechnung-Newsletter</h2>
-  <p>Erinnerungen an die E-Rechnungsfristen und Updates zu ZUGFeRD &amp; XRechnung.</p>
-  <form id="newsletterForm" class="inline">
-    <input type="email" name="email" placeholder="Ihre E-Mail-Adresse" required style="flex:1; min-width:220px;">
-    <button type="submit" class="btn primary">Anmelden</button>
-  </form>
-  <p class="note">Sie können sich jederzeit abmelden. <a href="../privacy.html">Datenschutz</a></p>
+<section class="block" id="kontakt"><div class="wrap" style="max-width:640px">
+  <h2>Fragen zur E-Rechnung?</h2>
+  <p>Fragen zur E-Rechnungspflicht, zu ZUGFeRD oder XRechnung? Schreiben Sie uns eine E-Mail.</p>
+  <p><a class="btn primary contact-link" href="mailto:einoiverde@gmail.com">E-Mail schreiben</a> <a class="btn" href="../app.html?lang=de">E-Rechnung erstellen</a></p>
+  <p class="note">Wir nutzen Ihre Nachricht nur zur Beantwortung. <a href="../privacy.html">Datenschutz</a></p>
 </div></section>
 
 </main>
-<footer class="bottom"><div class="wrap">© Einvoicer · <a href="index.html">Start</a> · <a href="e-rechnungspflicht-2025-2026-2027-2028.html">E-Rechnungspflicht Zeitplan</a> · <a href="../app.html?lang=de">E-Rechnung erstellen</a> · <a href="../imprint.html">Impressum</a> · <a href="../privacy.html">Datenschutz</a></div></footer>
+<footer class="bottom"><div class="wrap">© Einvoicer · <a href="index.html">Start</a> · <a href="e-rechnung-pflicht-2025-2026-2027-2028.html">E-Rechnungspflicht Zeitplan</a> · <a href="../app.html?lang=de">E-Rechnung erstellen</a> · <a href="../imprint.html">Impressum</a> · <a href="../privacy.html">Datenschutz</a></div></footer>
 <script>
 const steps = document.querySelectorAll('.step');
 const result = document.getElementById('result');

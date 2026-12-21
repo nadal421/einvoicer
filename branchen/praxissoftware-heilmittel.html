@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>E-Rechnung für Physiotherapie-, Ergotherapie- und Logopädiepraxen: Leitfaden für Hersteller von Praxissoftware für Physiotherapie und Heilmittelerbringer | Einvoicer</title>
+<title>E-Rechnung Physiotherapie: Leitfaden | Einvoicer</title>
 <link rel="canonical" href="https://einvoicers.de/branchen/praxissoftware-heilmittel.html">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://einvoicers.de/branchen/praxissoftware-heilmittel.html">
-<meta property="og:title" content="">
-<meta property="og:description" content="">
+<meta property="og:title" content="E-Rechnung Physiotherapie: Leitfaden | Einvoicer">
+<meta property="og:description" content="E-Rechnungspflicht für Physiotherapie-Praxen: Fristen 2027/2028, betroffene Rechnungen und XRechnung per API. Leitfaden für Softwarehersteller.">
 <meta property="og:image" content="https://einvoicers.de/og-default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:locale" content="en_DE">
+<meta property="og:locale" content="de_DE">
 <meta property="og:site_name" content="Einvoicer">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="">
-<meta name="twitter:description" content="">
+<meta name="twitter:title" content="E-Rechnung Physiotherapie: Leitfaden | Einvoicer">
+<meta name="twitter:description" content="E-Rechnungspflicht für Physiotherapie-Praxen: Fristen 2027/2028, betroffene Rechnungen und XRechnung per API. Leitfaden für Softwarehersteller.">
 <meta name="twitter:image" content="https://einvoicers.de/og-default.png">
 
-<meta name="description" content="E-Rechnung für Physiotherapie-, Ergotherapie- und Logopädiepraxen: Fristen 2027/2028, betroffene Rechnungen, XRechnung und ZUGFeRD, Umsetzung per API. Leitfaden für Hersteller von Praxissoftware für Physiotherapie und Heilmittelerbringer.">
+<meta name="description" content="E-Rechnungspflicht für Physiotherapie-Praxen: Fristen 2027/2028, betroffene Rechnungen und XRechnung per API. Leitfaden für Softwarehersteller.">
 <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
@@ -35,7 +35,7 @@
 <section class="block"><div class="wrap" style="max-width:820px">
 <h2>Warum das Thema jetzt wichtig ist</h2>
 
-<p>Die gesetzlichen Rahmenbedingungen für elektronische Rechnungen haben sich mit dem Wachstumschancengesetz grundlegend verändert. Die Pflicht zur Empfangsbereitschaft für E-Rechnungen gilt seit dem 1. Januar 2025 für jedes in Deutschland ansässige Unternehmen – unabhängig von der Größe, der Rechtsform oder ob es sich um eine Kleinunternehmerregelung nach § 19 UStG handelt. Ein einfacher E-Mail-Postfach-Eingang genügt als Empfangsweg. Es gibt keine Ausnahmeregelung für Kleinunternehmer bei der Pflicht zum Empfang.</p>
+<p>Die gesetzlichen Rahmenbedingungen für elektronische Rechnungen haben sich mit dem Wachstumschancengesetz grundlegend verändert. Die Pflicht zur Empfangsbereitschaft für E-Rechnungen gilt seit dem 1. Januar 2025 für jedes in Deutschland ansässige Unternehmen – unabhängig von der Größe, der Rechtsform oder ob es sich um eine Kleinunternehmerregelung nach § 19 UStG handelt. Ein einfaches E-Mail-Postfach genügt als Empfangsweg. Es gibt keine Ausnahmeregelung für Kleinunternehmer bei der Pflicht zum Empfang.</p>
 
 <h3>Übersicht der Fristen für Hersteller von Praxissoftware</h3>
 
@@ -80,11 +80,11 @@
 
 <h3>Validierung und Aufbewahrung</h3>
 
-<p>Die erzeugten E-Rechnungen müssen validiert werden, um sicherzustellen, dass sie den Normanforderungen entsprechen. Original-XML-Dateien sind gemäß GoBD acht Jahre aufbewahrungspflichtig. Die Software muss daher entweder eine eigene revisionssichere Archivfunktion bereitstellen oder eine Anbindung an ein solches Archiv ermöglichen.</p>
+<p>Die erzeugten E-Rechnungen müssen validiert werden, um sicherzustellen, dass sie den Anforderungen der Norm EN 16931 entsprechen. Original-XML-Dateien sind gemäß GoBD acht Jahre aufbewahrungspflichtig. Die Software muss daher entweder eine eigene revisionssichere Archivfunktion bereitstellen oder eine Anbindung an ein solches Archiv ermöglichen.</p>
 
 <h2>Umsetzung: Eigenentwicklung oder API-Anbindung</h2>
 
-<p>Softwarehersteller stehen vor der Entscheidung, die E-Rechnungsfunktionalität selbst zu entwickeln oder auf eine bestehende Schnittstelle zurückzugreifen. Beide Wege haben Berechtigungen:</p>
+<p>Softwarehersteller stehen vor der Entscheidung, die E-Rechnungsfunktionalität selbst zu entwickeln oder auf eine bestehende Schnittstelle zurückzugreifen. Beide Wege haben Vor- und Nachteile:</p>
 
 <p>Eine <strong>Eigenentwicklung</strong> erfordert tiefes Wissen über die Norm EN 16931, die korrekte Umsetzung der XML-Strukturen sowie eine eigene Validierungslogik. Der Vorteil liegt in der vollständigen Kontrolle über den Prozess und den entfallenden laufenden Kosten pro Dokument.</p>
 
@@ -101,7 +101,7 @@
 </ol>
 </div></section>
 <section class="block"><div class="wrap" style="max-width:820px">
-<div class="card"><h2>E-Rechnungen per API erzeugen</h2><p>Ein REST-Aufruf mit Rechnungsdaten als JSON, zurück kommt eine ZUGFeRD-PDF oder XRechnung (UBL/CII), geprüft gegen KoSIT-Validator und veraPDF. Kostenloser Tarif mit 50 Rechnungen im Monat.</p><p><a class="btn primary" href="../de/e-rechnung-api.html">Zur E-Rechnungs-API</a> <a class="btn" href="../app.html?lang=de">Einzelne Rechnung kostenlos erstellen</a></p></div>
+<div class="card"><h2>E-Rechnungen per API erzeugen</h2><p>Ein REST-Aufruf mit Rechnungsdaten als JSON liefert eine ZUGFeRD-PDF-Datei oder eine XRechnung (UBL/CII) zurück – geprüft gegen KoSIT-Validator und veraPDF. Kostenloser Tarif mit 50 Rechnungen im Monat.</p><p><a class="btn primary" href="../de/e-rechnung-api.html">Zur E-Rechnungs-API</a> <a class="btn" href="../app.html?lang=de">Einzelne Rechnung kostenlos erstellen</a></p></div>
 <p class="note">Allgemeine Informationen ohne Gewähr, keine Steuer- oder Rechtsberatung. Stand: Dezember 2026.</p>
 </div></section>
 </main>

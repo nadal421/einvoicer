@@ -3,27 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Create & open e-invoices – Factur-X, ZUGFeRD, XRechnung, Peppol | Einvoicer</title>
+<title>Create &amp; open e-invoices: ZUGFeRD, XRechnung, Peppol</title>
 <link rel="canonical" href="https://einvoicers.de/app.html">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://einvoicers.de/app.html">
-<meta property="og:title" content="E-Rechnung erstellen – ZUGFeRD & XRechnung Generator | Einvoicer">
-<meta property="og:description" content="ZUGFeRD- und XRechnung-E-Rechnungen direkt im Browser erstellen. EN 16931-konform, ohne Anmeldung, ohne Upload.">
+<meta property="og:title" content="Create &amp; open e-invoices: ZUGFeRD, XRechnung, Peppol">
+<meta property="og:description" content="Create EN 16931 e-invoices (ZUGFeRD / Factur-X PDF, XRechnung, Peppol BIS) in your browser. Nothing is uploaded.">
 <meta property="og:image" content="https://einvoicers.de/og-default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Einvoicer">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="E-Rechnung erstellen – ZUGFeRD & XRechnung Generator | Einvoicer">
-<meta name="twitter:description" content="ZUGFeRD- und XRechnung-E-Rechnungen direkt im Browser erstellen. EN 16931-konform, ohne Anmeldung, ohne Upload.">
+<meta name="twitter:title" content="Create &amp; open e-invoices: ZUGFeRD, XRechnung, Peppol">
+<meta name="twitter:description" content="Create EN 16931 e-invoices (ZUGFeRD / Factur-X PDF, XRechnung, Peppol BIS) in your browser. Nothing is uploaded.">
 <meta name="twitter:image" content="https://einvoicers.de/og-default.png">
 
 <meta name="description" content="Create EN 16931 e-invoices (ZUGFeRD / Factur-X PDF, XRechnung, Peppol BIS) in your browser. Nothing is uploaded.">
 
 <link rel="alternate" hreflang="en" href="https://einvoicers.de/app.html">
-<link rel="alternate" hreflang="de" href="https://einvoicers.de/de/">
-<link rel="alternate" hreflang="fr" href="https://einvoicers.de/fr/">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -37,12 +35,14 @@
   </nav>
 </div></header>
 
-<div class="wrap">
+<main class="wrap">
+  <h1 class="sr-only">Create and check e-invoices: ZUGFeRD, XRechnung, Peppol</h1>
+  <span id="create"></span><span id="batch"></span><span id="open"></span><span id="settings"></span>
   <div class="tabs">
-    <button class="active" data-tab="create">Create invoice</button>
-    <button data-tab="batch">Batch from CSV</button>
-    <button data-tab="open">Open &amp; check an e-invoice</button>
-    <button data-tab="settings">Pro licence</button>
+    <button type="button" class="active" data-tab="create">Create invoice</button>
+    <button type="button" data-tab="batch">Batch from CSV</button>
+    <button type="button" data-tab="open">Open &amp; check an e-invoice</button>
+    <button type="button" data-tab="settings">Pro licence</button>
   </div>
 
   <!-- CREATE -->
@@ -176,8 +176,8 @@
         <ul class="msgs" id="msgs"></ul>
       </div>
       <div class="card dl">
-        <button class="btn primary" id="download">Download</button>
-        <button class="btn" id="downloadXml">Download XML only</button>
+        <button type="button" class="btn primary" id="download">Download</button>
+        <button type="button" class="btn" id="downloadXml">Download XML only</button>
         <button class="btn small" id="loadSample" type="button">Fill with sample data</button>
         <button class="btn small" id="reset" type="button">Clear form</button>
         <p class="note" style="margin:4px 0 0">Everything runs in your browser. No invoice data leaves this device.</p>
@@ -215,13 +215,13 @@
       <p>Pro removes the footer line from PDFs and unlocks upcoming features (CSV batch import, saved customers, credit notes).</p>
       <div class="inline" style="margin-top:12px">
         <label style="flex:1">Licence key <input id="licenseKey" placeholder="XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX"></label>
-        <button class="btn primary" id="activate">Activate</button>
+        <button type="button" class="btn primary" id="activate">Activate</button>
       </div>
       <p class="note" id="licenseMsg"></p>
       <p><a id="buyLink" class="btn" href="index.html#pricing">Get Pro</a></p>
     </div>
   </div>
-</div>
+</main>
 
 <footer class="bottom"><div class="wrap">
   Einvoicer creates files to the EN 16931 standard. It is not tax advice: you remain responsible for the content of your invoices.

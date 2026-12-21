@@ -16,19 +16,3 @@ for (const a of document.querySelectorAll('a[data-api-plan]')) {
 for (const el of document.querySelectorAll('[data-sales-open]')) el.hidden = !CONFIG.salesOpen;
 for (const el of document.querySelectorAll('[data-sales-closed]')) el.hidden = !!CONFIG.salesOpen;
 for (const a of document.querySelectorAll('a[data-early-access]')) a.href = CONFIG.apiEarlyAccessUrl;
-
-// Newsletter signup: confirm subscription inline (no backend yet).
-const form = document.getElementById('newsletterForm');
-if (form) {
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const btn = form.querySelector('button[type="submit"]');
-    const email = form.querySelector('input[name="email"]').value;
-    btn.textContent = 'Anmelden...';
-    setTimeout(() => {
-      btn.textContent = 'Angemeldet';
-      btn.disabled = true;
-      form.insertAdjacentHTML('afterend', '<p class="note ok">Danke! Sie erhalten bald eine Bestätigungs-E-Mail.</p>');
-    }, 900);
-  });
-}

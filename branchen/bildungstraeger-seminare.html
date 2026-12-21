@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>E-Rechnung für Bildungsträger und Weiterbildungsanbieter: Leitfaden für Anbieter von Software für Bildungsträger | Einvoicer</title>
+<title>E-Rechnung Bildungsträger: Fristen &amp; Leitfaden | Einvoicer</title>
 <link rel="canonical" href="https://einvoicers.de/branchen/bildungstraeger-seminare.html">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://einvoicers.de/branchen/bildungstraeger-seminare.html">
-<meta property="og:title" content="">
-<meta property="og:description" content="">
+<meta property="og:title" content="E-Rechnung Bildungsträger: Fristen &amp; Leitfaden | Einvoicer">
+<meta property="og:description" content="E-Rechnung für Bildungsträger: Fristen, betroffene Rechnungen und Software-Anforderungen im Überblick. Leitfaden für Weiterbildungsanbieter in Deutschland.">
 <meta property="og:image" content="https://einvoicers.de/og-default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:locale" content="en_DE">
+<meta property="og:locale" content="de_DE">
 <meta property="og:site_name" content="Einvoicer">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="">
-<meta name="twitter:description" content="">
+<meta name="twitter:title" content="E-Rechnung Bildungsträger: Fristen &amp; Leitfaden | Einvoicer">
+<meta name="twitter:description" content="E-Rechnung für Bildungsträger: Fristen, betroffene Rechnungen und Software-Anforderungen im Überblick. Leitfaden für Weiterbildungsanbieter in Deutschland.">
 <meta name="twitter:image" content="https://einvoicers.de/og-default.png">
 
-<meta name="description" content="E-Rechnung für Bildungsträger und Weiterbildungsanbieter: Fristen 2027/2028, betroffene Rechnungen, XRechnung und ZUGFeRD, Umsetzung per API. Leitfaden für Anbieter von Software für Bildungsträger.">
+<meta name="description" content="E-Rechnung für Bildungsträger: Fristen, betroffene Rechnungen und Software-Anforderungen im Überblick. Leitfaden für Weiterbildungsanbieter in Deutschland.">
 <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
@@ -55,7 +55,7 @@
 <p><strong>Nicht betroffen sind:</strong></p>
 
 <ul>
-<li><strong>B2C-Rechnungen:</strong> Rechnungen an Verbraucher (also Einzelpersonen ohne business-Kontext) sind von der Pflicht nicht erfasst. Wer direkt an Privatpersonen Schulungen verkauft, ist nicht betroffen.</li>
+<li><strong>B2C-Rechnungen:</strong> Rechnungen an Verbraucher (also Einzelpersonen ohne geschäftlichen Kontext) sind von der Pflicht nicht erfasst. Wer direkt an Privatpersonen Schulungen verkauft, ist nicht betroffen.</li>
 <li><strong>Kleinunternehmer nach § 19 UStG:</strong> Als Sender sind Kleinunternehmer von der Sendepflicht ausgenommen.</li>
 <li><strong>Kleinbetragsrechnungen bis 250 Euro (brutto):</strong> Diese sind von der Sendepflicht befreit.</li>
 <li><strong>Tickets:</strong> Auch Ticketrechnungen fallen unter die Ausnahme.</li>
@@ -90,7 +90,7 @@
 
 <p><strong>Eigenentwicklung</strong> bietet maximale Kontrolle, erfordert aber Fachwissen in XML-Strukturen, Validierungslogik und langfristige Wartung. Normänderungen erfordern schnelle Anpassungen.</p>
 
-<p><strong>Eine API-Lösung</strong> entkoppelt die Komplexität: Die Software übergibt Rechnungsdaten an einen spezialisierten Dienst, der das validierte E-Rechnungsformat erzeugt und zurückliefert. Solche REST-APIs sind typischerweise nach Volumen gestaffelt – von kostenlosen Einsteigerkontingenten bis zu monatlichen Dokumentenmengen im fünf- bis sechsstelligen Bereich. Für viele Bildungsträger, die eine begrenzte Anzahl von Rechnungen pro Monat erstellen, kann ein kostenloses oder günstigates Kontingent ausreichend sein.</p>
+<p><strong>Eine API-Lösung</strong> entkoppelt die Komplexität: Die Software übergibt Rechnungsdaten an einen spezialisierten Dienst, der das validierte E-Rechnungsformat erzeugt und zurückliefert. Solche REST-APIs sind typischerweise nach Volumen gestaffelt – von kostenlosen Einsteigerkontingenten bis zu monatlichen Dokumentenmengen im fünf- bis sechsstelligen Bereich. Für viele Bildungsträger, die eine begrenzte Anzahl von Rechnungen pro Monat erstellen, kann ein kostenloses oder günstiges Kontingent ausreichend sein.</p>
 
 <p>Auch browserbasierte Tools zur Erstellung und zum Lesen von ZUGFeRD- und XRechnung-Dateien stehen zur Verfügung, bei denen die Daten lokal auf dem Gerät verarbeitet werden. Für WooCommerce-basierte Schulungsportale existieren kostenlose Plugins, die E-Rechnungsfunktionalität nachrüsten.</p>
 
@@ -101,11 +101,11 @@
 <li><strong>Empfangsfähigkeit sicherstellen:</strong> Seit Januar 2025 müssen eingehende E-Rechnungen verarbeitet werden können. Prüfen Sie, ob Ihre aktuelle Buchhaltungssoftware XRechnung und ZUGFeRD empfangen und validieren kann.</li>
 <li><strong>Format-Strategie festlegen:</strong> Rechnen Sie auch an öffentliche Auftraggeber? Dann ist XRechnung Pflicht. Für B2B-Kunden genügt ZUGFeRD/Factur-X im Profil EN 16931 oder EXTENDED.</li>
 <li><strong>Aufbewahrungskonzept klären:</strong> Original-XML-Dateien sind acht Jahre GoBD-konform aufzubewahren. Integrieren Sie dies in Ihre Dokumentenmanagement- oder Archivierungsprozesse.</li>
-<li><strong>Übergangsfristen nutzen:</strong> Bis Ende 2026 bzw. 2027 besteht je nach Umsatzhöhe noch die Möglichkeit, Papier- oder PDF-Rechnungen zu versenden. Nutzen Sie diese Zeit, um Systeme zu testen und Prozesse umzustellen – nichtamitiv reduziert das Risiko technischer Probleme zum Stichtag.</li>
+<li><strong>Übergangsfristen nutzen:</strong> Bis Ende 2026 bzw. 2027 besteht je nach Umsatzhöhe noch die Möglichkeit, Papier- oder PDF-Rechnungen zu versenden. Nutzen Sie diese Zeit, um Systeme zu testen und Prozesse umzustellen – so reduzieren Sie das Risiko technischer Probleme zum Stichtag.</li>
 </ol>
 </div></section>
 <section class="block"><div class="wrap" style="max-width:820px">
-<div class="card"><h2>E-Rechnungen per API erzeugen</h2><p>Ein REST-Aufruf mit Rechnungsdaten als JSON, zurück kommt eine ZUGFeRD-PDF oder XRechnung (UBL/CII), geprüft gegen KoSIT-Validator und veraPDF. Kostenloser Tarif mit 50 Rechnungen im Monat.</p><p><a class="btn primary" href="../de/e-rechnung-api.html">Zur E-Rechnungs-API</a> <a class="btn" href="../app.html?lang=de">Einzelne Rechnung kostenlos erstellen</a></p></div>
+<div class="card"><h2>E-Rechnungen per API erzeugen</h2><p>Ein REST-Aufruf mit Rechnungsdaten als JSON liefert eine ZUGFeRD-PDF-Datei oder eine XRechnung (UBL/CII) zurück – geprüft gegen KoSIT-Validator und veraPDF. Kostenloser Tarif mit 50 Rechnungen im Monat.</p><p><a class="btn primary" href="../de/e-rechnung-api.html">Zur E-Rechnungs-API</a> <a class="btn" href="../app.html?lang=de">Einzelne Rechnung kostenlos erstellen</a></p></div>
 <p class="note">Allgemeine Informationen ohne Gewähr, keine Steuer- oder Rechtsberatung. Stand: Dezember 2026.</p>
 </div></section>
 </main>

@@ -1,6 +1,9 @@
 // Translates the app's interface by replacing English text nodes and placeholders.
 // English is written in app.html; add a language by adding a column here.
 const T = {
+  'Already have old PDF invoices?': ['Sie haben schon PDF-Rechnungen?', 'Vous avez déjà des factures PDF ?'],
+  'Convert them with KiteLedger': ['Mit KiteLedger umwandeln', 'Les convertir avec KiteLedger'],
+  '(separate paid service: your files are uploaded there, unlike this tool).': ['(separater, kostenpflichtiger Dienst: Dort werden Ihre Dateien hochgeladen, anders als bei diesem Tool).', '(service payant distinct : vos fichiers y sont envoyés, contrairement à cet outil).'],
   'Create invoice': ['Rechnung erstellen', 'Créer une facture'],
   'Batch from CSV': ['Stapel aus CSV', 'Lot depuis CSV'],
   'Open & check an e-invoice': ['E-Rechnung öffnen & prüfen', 'Ouvrir & vérifier une facture'],

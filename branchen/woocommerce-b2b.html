@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>E-Rechnung für Online-Händler: Leitfaden für WooCommerce-Shops mit Geschäftskunden | Einvoicer</title>
+<title>E-Rechnung für Online-Händler: Fristen &amp; Pflicht | Einvoicer</title>
 <link rel="canonical" href="https://einvoicers.de/branchen/woocommerce-b2b.html">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://einvoicers.de/branchen/woocommerce-b2b.html">
-<meta property="og:title" content="">
-<meta property="og:description" content="">
+<meta property="og:title" content="E-Rechnung für Online-Händler: Fristen &amp; Pflicht | Einvoicer">
+<meta property="og:description" content="E-Rechnung für Online-Händler: Fristen 2027 und 2028, betroffene B2B-Rechnungen und Umsetzung für WooCommerce-Shops im Überblick.">
 <meta property="og:image" content="https://einvoicers.de/og-default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:locale" content="en_DE">
+<meta property="og:locale" content="de_DE">
 <meta property="og:site_name" content="Einvoicer">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="">
-<meta name="twitter:description" content="">
+<meta name="twitter:title" content="E-Rechnung für Online-Händler: Fristen &amp; Pflicht | Einvoicer">
+<meta name="twitter:description" content="E-Rechnung für Online-Händler: Fristen 2027 und 2028, betroffene B2B-Rechnungen und Umsetzung für WooCommerce-Shops im Überblick.">
 <meta name="twitter:image" content="https://einvoicers.de/og-default.png">
 
-<meta name="description" content="E-Rechnung für Online-Händler: Fristen 2027/2028, betroffene Rechnungen, XRechnung und ZUGFeRD, Umsetzung per API. Leitfaden für WooCommerce-Shops mit Geschäftskunden.">
+<meta name="description" content="E-Rechnung für Online-Händler: Fristen 2027 und 2028, betroffene B2B-Rechnungen und Umsetzung für WooCommerce-Shops im Überblick.">
 <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
@@ -49,7 +49,7 @@
 
 <h3>Format und Struktur</h3>
 
-<p>Eine E-Rechnung ist keine einfache PDF-Datei. Sie erfordert ein strukturiertes elektronisches Format, der europäischen Norm EN 16931 corresponding. In der Praxis sind zwei Formate dominant: XRechnung (verfügbar in XML-, UBL- oder CII-Syntax) und ZUGFeRD ab Version 2.0.1 bzw. Factur-X, bei dem eine XML-Struktur in eine PDF/A-3-Datei eingebettet wird. Die Profile EN 16931 oder EXTENDED werden benötigt; die Profile MINIMUM oder BASIC WL reichen für die gesetzliche Pflicht nicht aus. Ein schlichtes PDF erfüllt diese Anforderungen nicht.</p>
+<p>Eine E-Rechnung ist keine einfache PDF-Datei. Sie erfordert ein strukturiertes elektronisches Format, das der europäischen Norm EN 16931 entspricht. In der Praxis sind zwei Formate dominant: XRechnung (verfügbar in XML-, UBL- oder CII-Syntax) und ZUGFeRD ab Version 2.0.1 bzw. Factur-X, bei dem eine XML-Struktur in eine PDF/A-3-Datei eingebettet wird. Die Profile EN 16931 oder EXTENDED werden benötigt; die Profile MINIMUM oder BASIC WL reichen für die gesetzliche Pflicht nicht aus. Ein schlichtes PDF erfüllt diese Anforderungen nicht.</p>
 
 <h3>Validierung</h3>
 
@@ -61,11 +61,11 @@
 
 <h2>Umsetzung: Selbst entwickeln oder auf eine API zurückgreifen</h2>
 
-<p>Online-Händler stehen vor der Entscheidung, ob sie die E-Rechnungsfunktionalität selbst in den Shop integrieren oder auf eine bestehende Lösung setzen. Beide Wege haben Berechtigungen.</p>
+<p>Online-Händler stehen vor der Entscheidung, ob sie die E-Rechnungsfunktionalität selbst in den Shop integrieren oder auf eine bestehende Lösung setzen. Beide Wege haben Vor- und Nachteile.</p>
 
 <p>Die eigenständige Entwicklung erfordert fundierte Kenntnisse über EN 16931, die korrekte Implementierung der XML-Strukturen sowie Anbindung an Validierungswerkzeuge. Dieser Aufwand kann gerechtfertigt sein, wenn ein Unternehmen über eigene Entwicklerkapazitäten verfügt und die Funktionalität tief in den bestehenden Bestellprozess integriert werden soll.</p>
 
-<p>Alternativ bieten spezialisierte Anbieter REST-APIs an, mit denen Rechnungen in den gewünschten Formaten erzeugt werden können. Solche Dienste unterscheiden sich in der Volumenstaffelung: Ein kostenloser Grundriss erlaubt typischerweise eine begrenzte Anzahl von Dokumenten pro Monat, während gestufte Bezahlmodelle höhere Volumina ermöglichen. Browserbasierte Tools ermöglichen es zudem, E-Rechnungen manuell zu erstellen oder zu öffnen, wobei die Daten lokal auf dem Gerät verarbeitet werden und nicht an externe Server übertragen werden. Für WooCommerce-Shops existieren darüber hinaus fertige Plugins, die die E-Rechnungsfunktionalität ohne tiefgreifende Codeänderungen bereitstellen.</p>
+<p>Alternativ bieten spezialisierte Anbieter REST-APIs an, mit denen Rechnungen in den gewünschten Formaten erzeugt werden können. Solche Dienste unterscheiden sich in der Volumenstaffelung: Ein kostenloser Tarif erlaubt typischerweise eine begrenzte Anzahl von Dokumenten pro Monat, während gestufte Bezahlmodelle höhere Volumina ermöglichen. Browserbasierte Tools ermöglichen es zudem, E-Rechnungen manuell zu erstellen oder zu öffnen, wobei die Daten lokal auf dem Gerät verarbeitet werden und nicht an externe Server übertragen werden. Für WooCommerce-Shops existieren darüber hinaus fertige Plugins, die die E-Rechnungsfunktionalität ohne tiefgreifende Codeänderungen bereitstellen.</p>
 
 <p>Unabhängig vom gewählten Weg sollte jedes Unternehmen sicherstellen, dass die erzeugten Rechnungen die genannten Validatoren bestehen und die Aufbewahrungspflichten erfüllt.</p>
 
@@ -80,7 +80,7 @@
 </ol>
 </div></section>
 <section class="block"><div class="wrap" style="max-width:820px">
-<div class="card"><h2>E-Rechnungen per API erzeugen</h2><p>Ein REST-Aufruf mit Rechnungsdaten als JSON, zurück kommt eine ZUGFeRD-PDF oder XRechnung (UBL/CII), geprüft gegen KoSIT-Validator und veraPDF. Kostenloser Tarif mit 50 Rechnungen im Monat.</p><p><a class="btn primary" href="../de/e-rechnung-api.html">Zur E-Rechnungs-API</a> <a class="btn" href="../app.html?lang=de">Einzelne Rechnung kostenlos erstellen</a></p></div>
+<div class="card"><h2>E-Rechnungen per API erzeugen</h2><p>Ein REST-Aufruf mit Rechnungsdaten als JSON liefert eine ZUGFeRD-PDF-Datei oder eine XRechnung (UBL/CII) zurück – geprüft gegen KoSIT-Validator und veraPDF. Kostenloser Tarif mit 50 Rechnungen im Monat.</p><p><a class="btn primary" href="../de/e-rechnung-api.html">Zur E-Rechnungs-API</a> <a class="btn" href="../app.html?lang=de">Einzelne Rechnung kostenlos erstellen</a></p></div>
 <p class="note">Allgemeine Informationen ohne Gewähr, keine Steuer- oder Rechtsberatung. Stand: Dezember 2026.</p>
 </div></section>
 </main>

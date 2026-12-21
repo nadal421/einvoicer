@@ -3,29 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>E-Rechnung in die eigene Software einbauen: Leitfaden für Softwarehersteller | Einvoicer</title>
+<title>E-Rechnung in Software einbauen | Einvoicer</title>
 <link rel="canonical" href="https://einvoicers.de/de/e-rechnung-softwarehersteller.html">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://einvoicers.de/de/e-rechnung-softwarehersteller.html">
-<meta property="og:title" content="E-Rechnung für Softwarehersteller – ZUGFeRD & XRechnung | Einvoicer">
-<meta property="og:description" content="E-Rechnung für Softwarehersteller: ZUGFeRD- und XRechnung-Integration in Ihre Anwendung. API, White-Label und Massenkonvertierung.">
+<meta property="og:title" content="E-Rechnung in Software einbauen | Einvoicer">
+<meta property="og:description" content="E-Rechnung in Ihre Software integrieren: Pflichten für Kunden ab 2027/2028, technische Anforderungen nach EN 16931 und die Einvoicer-API als Lösung.">
 <meta property="og:image" content="https://einvoicers.de/og-default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="de_DE">
 <meta property="og:site_name" content="Einvoicer">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="E-Rechnung für Softwarehersteller – ZUGFeRD & XRechnung | Einvoicer">
-<meta name="twitter:description" content="E-Rechnung für Softwarehersteller: ZUGFeRD- und XRechnung-Integration in Ihre Anwendung. API, White-Label und Massenkonvertierung.">
+<meta name="twitter:title" content="E-Rechnung in Software einbauen | Einvoicer">
+<meta name="twitter:description" content="E-Rechnung in Ihre Software integrieren: Pflichten für Kunden ab 2027/2028, technische Anforderungen nach EN 16931 und die Einvoicer-API als Lösung.">
 <meta name="twitter:image" content="https://einvoicers.de/og-default.png">
 
-<meta name="description" content="XRechnung und ZUGFeRD in Ihre Software integrieren: Pflichten Ihrer Kunden ab 2027/2028, technische Anforderungen (EN 16931, KoSIT, PDF/A-3), selbst bauen oder API, typische Fehler.">
+<meta name="description" content="E-Rechnung in Ihre Software integrieren: Pflichten für Kunden ab 2027/2028, technische Anforderungen nach EN 16931 und die Einvoicer-API als Lösung.">
 
-<link rel="alternate" hreflang="en" href="https://einvoicers.de/">
 <link rel="alternate" hreflang="de" href="https://einvoicers.de/de/e-rechnung-softwarehersteller.html">
-<link rel="alternate" hreflang="fr" href="https://einvoicers.de/fr/">
 <link rel="stylesheet" href="../styles.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie lange dauert die Integration einer E-Rechnungs-API?", "acceptedAnswer": {"@type": "Answer", "text": "Für eine bestehende Rechnungsfunktion meist ein bis zwei Tage: Rechnungsdaten auf das JSON-Format abbilden, Datei abrufen, speichern bzw. versenden."}}, {"@type": "Question", "name": "Muss ich XRechnung und ZUGFeRD anbieten?", "acceptedAnswer": {"@type": "Answer", "text": "Für Behörden ist XRechnung üblich, oft mit Leitweg-ID. Für Unternehmen ist ZUGFeRD praktisch, weil es zugleich ein lesbares PDF ist. Viele Hersteller bieten beides an."}}, {"@type": "Question", "name": "Wie prüfe ich, ob meine E-Rechnungen gültig sind?", "acceptedAnswer": {"@type": "Answer", "text": "Mit dem offiziellen KoSIT-Validator für XRechnung und die XML-Daten in ZUGFeRD, und mit einem PDF/A-Prüfprogramm wie veraPDF für das PDF."}}]}
+</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://einvoicers.de/"},{"@type":"ListItem","position":2,"name":"Für Softwarehersteller","item":"https://einvoicers.de/de/e-rechnung-softwarehersteller.html"}]}</script>
 </head>
 <body>
@@ -101,7 +100,7 @@
 
 </div></section>
 <section class="block"><div class="wrap" style="max-width:820px">
-<div class="card"><h2>Die Einvoicer-API</h2><p>Ein REST-Aufruf mit Rechnungsdaten als JSON, zurück kommt die fertige ZUGFeRD-PDF oder XRechnung (UBL/CII). Jede Ausgabe wird gegen den KoSIT-Validator und veraPDF getestet. Beispiele für PHP, Python, Node und curl.</p><ul><li>Kostenlos testen ohne Anmeldung (50 Dokumente/Monat)</li><li>Starter 19 €, Pro 49 €, Business 149 € pro Monat</li><li>Keine Speicherung von Rechnungsdaten</li></ul><p><a class="btn primary" href="e-rechnung-api.html">API ansehen</a> <a class="btn" href="e-rechnung-programmieren.html">Code-Beispiele</a></p></div>
+<div class="card"><h2>Die Einvoicer-API</h2><p>Ein REST-Aufruf mit Rechnungsdaten als JSON liefert eine fertige ZUGFeRD-PDF-Datei oder XRechnung (UBL/CII) zurück. Jede Ausgabe wird gegen den KoSIT-Validator und veraPDF getestet. Beispiele für PHP, Python, Node.js und curl.</p><ul><li>Kostenlos testen ohne Anmeldung (50 Dokumente/Monat)</li><li>Starter 19 €, Pro 49 €, Business 149 € pro Monat</li><li>Keine Speicherung von Rechnungsdaten</li></ul><p><a class="btn primary" href="e-rechnung-api.html">API ansehen</a> <a class="btn" href="e-rechnung-programmieren.html">Code-Beispiele</a></p></div>
 </div></section>
 <section class="block faq"><div class="wrap" style="max-width:820px">
   <h2>Häufige Fragen</h2>

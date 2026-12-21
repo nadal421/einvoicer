@@ -4,25 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy / Datenschutz | Einvoicer</title>
+<meta name="description" content="How Einvoicer processes browser and API invoices, handles payments through Mollie and checks Pro licence keys with Lemon Squeezy.">
 <link rel="canonical" href="https://einvoicers.de/privacy.html">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://einvoicers.de/privacy.html">
-<meta property="og:title" content="Datenschutz – Einvoicer">
-<meta property="og:description" content="Datenschutzerklärung von Einvoicer. Keine Cookies, keine Analytics, kein Tracking. Ihre Daten bleiben auf Ihrem Gerät.">
+<meta property="og:title" content="Privacy policy / Datenschutz | Einvoicer">
+<meta property="og:description" content="How Einvoicer processes browser and API invoices, handles payments through Mollie and checks Pro licence keys with Lemon Squeezy.">
 <meta property="og:image" content="https://einvoicers.de/og-default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Einvoicer">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Datenschutz – Einvoicer">
-<meta name="twitter:description" content="Datenschutzerklärung von Einvoicer. Keine Cookies, keine Analytics, kein Tracking. Ihre Daten bleiben auf Ihrem Gerät.">
+<meta name="twitter:title" content="Privacy policy / Datenschutz | Einvoicer">
+<meta name="twitter:description" content="How Einvoicer processes browser and API invoices, handles payments through Mollie and checks Pro licence keys with Lemon Squeezy.">
 <meta name="twitter:image" content="https://einvoicers.de/og-default.png">
 
 
 <link rel="alternate" hreflang="en" href="https://einvoicers.de/privacy.html">
-<link rel="alternate" hreflang="de" href="https://einvoicers.de/de/">
-<link rel="alternate" hreflang="fr" href="https://einvoicers.de/fr/">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -35,7 +34,9 @@
   <p>The operator named in the <a href="imprint.html">legal notice</a>.</p>
 
   <h2>2. Your invoice data stays on your device</h2>
-  <p>Invoices are created entirely in your browser. Invoice contents, your business details, customer details and uploaded e-invoices are <strong>not transmitted to us</strong> or to anyone else. If you choose "remember", they are stored only in your browser's local storage, which you can clear at any time in your browser settings.</p>
+  <p>The web generator creates invoices entirely in your browser. Invoice contents, your business details, customer details and uploaded e-invoices are <strong>not transmitted to us</strong> or to anyone else. If you choose "remember", they are stored only in your browser's local storage, which you can clear at any time in your browser settings.</p>
+
+  <p>Following a link to KiteLedger does not transfer your invoice. Conversion there requires a separate upload. For API processing, see section 5a.</p>
 
   <h2>3. Hosting</h2>
   <p>The website is served by our hosting provider. When you open a page, the provider processes technical data (IP address, date and time, page requested, browser type) to deliver the site and protect it against abuse. Legal basis: Art. 6(1)(f) GDPR (legitimate interest in operating a secure website). We do not use these logs to identify you.</p>
@@ -44,7 +45,7 @@
   <p>We do not use cookies, analytics or advertising trackers. Fonts and scripts are served from our own site, not from third parties.</p>
 
   <h2>5. Purchases and licence check</h2>
-  <p>If you buy Pro, the purchase is handled by our reseller and merchant of record, Lemon Squeezy (Lemon Squeezy LLC, USA), which processes your name, email address, billing address and payment details under its own privacy policy. When you activate a licence key, your browser sends only the key to Lemon Squeezy's licence API to check that it is valid. Legal basis: Art. 6(1)(b) GDPR (contract). Transfers to the USA rely on the EU Standard Contractual Clauses or the EU–US Data Privacy Framework.</p>
+  <p>The Pro checkout opens Mollie B.V. to process the payment. Licence validation is separate. When you select Activate, your browser sends the licence key to the Lemon Squeezy licence API (USA). The validation request does not include your invoice contents. Legal basis: Art. 6(1)(b) GDPR (contract). Transfers to the USA rely on the EU Standard Contractual Clauses or the EU–US Data Privacy Framework.</p>
 
   <h2>5a. E-invoice API (for developers)</h2>
   <p>If you call our API, the invoice data you send is processed only in memory on Cloudflare's network (Cloudflare, Inc., USA, data processing agreement with EU Standard Contractual Clauses) to create or read the requested file, and is returned to you immediately. We do not store invoice content. We store only a usage counter per API key (or, without a key, per IP address for at most two days) to enforce plan limits. Legal basis: Art. 6(1)(b) GDPR (contract) and Art. 6(1)(f) GDPR (preventing abuse).</p>
@@ -58,19 +59,19 @@
   <p>You have the right to access, rectification, erasure, restriction of processing, data portability and objection (Art. 15–21 GDPR), and the right to lodge a complaint with a data protection supervisory authority.</p>
 
   <hr style="margin:40px 0; border:none; border-top:1px solid var(--line)">
-  <h1 lang="de">Datenschutzerklärung (Kurzfassung)</h1>
+  <h2 lang="de">Datenschutzerklärung (Kurzfassung)</h2>
   <div lang="de">
   <p><strong>Rechnungsdaten bleiben auf Ihrem Gerät.</strong> Rechnungen werden vollständig in Ihrem Browser erzeugt. Inhalte, Firmen- und Kundendaten sowie hochgeladene E-Rechnungen werden nicht an uns übertragen. Wenn Sie „merken" wählen, werden sie nur im lokalen Speicher Ihres Browsers abgelegt.</p>
   <p><strong>Hosting:</strong> Beim Aufruf der Seite verarbeitet unser Hosting-Anbieter technische Daten (IP-Adresse, Zeitpunkt, aufgerufene Seite, Browsertyp) zur Auslieferung und Absicherung der Website (Art. 6 Abs. 1 lit. f DSGVO).</p>
   <p><strong>Keine Cookies, kein Tracking.</strong></p>
-  <p><strong>Kauf und Lizenzprüfung:</strong> Käufe wickelt Lemon Squeezy (USA) als Händler ab (Art. 6 Abs. 1 lit. b DSGVO). Bei der Aktivierung sendet Ihr Browser nur den Lizenzschlüssel an Lemon Squeezy.</p>
+  <p><strong>Kauf und Lizenzprüfung:</strong> Die Zahlung für die Pro-Version erfolgt über Mollie B.V. (Art. 6 Abs. 1 lit. b DSGVO). Bei der Aktivierung sendet Ihr Browser den Lizenzschlüssel zur Prüfung an Lemon Squeezy (USA). Die Prüfung übermittelt keine Rechnungsinhalte. Ein Link zu KiteLedger überträgt keine Rechnung. Für die Konvertierung laden Sie die Datei dort separat hoch.</p>
   <p><strong>E-Rechnungs-API:</strong> An die API gesendete Rechnungsdaten werden nur im Arbeitsspeicher bei Cloudflare (USA, EU-Standardvertragsklauseln) verarbeitet und sofort zurückgegeben, nicht gespeichert. Gespeichert wird nur ein Nutzungszähler pro API-Schlüssel bzw. ohne Schlüssel pro IP-Adresse für höchstens zwei Tage (Art. 6 Abs. 1 lit. b und f DSGVO).</p>
   <p><strong>Zahlungen für API-Tarife:</strong> über Mollie B.V., Amsterdam (Name, E-Mail, Zahlungsdaten; Art. 6 Abs. 1 lit. b und c DSGVO).</p>
   <p><strong>Ihre Rechte:</strong> Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerspruch (Art. 15–21 DSGVO) sowie Beschwerde bei einer Datenschutz-Aufsichtsbehörde.</p>
   </div>
 
-  <h1 lang="fr">Confidentialité (résumé)</h1>
-  <p lang="fr">Les factures sont créées dans votre navigateur ; leurs données ne nous sont jamais transmises. Pas de cookies ni de suivi. Les achats sont traités par Lemon Squeezy (États-Unis). Vous disposez des droits prévus aux articles 15 à 21 du RGPD.</p>
+  <h2 lang="fr">Confidentialité (résumé)</h2>
+  <p lang="fr">Les factures sont créées dans votre navigateur ; leurs données ne nous sont jamais transmises. Pas de cookies ni de suivi. Mollie B.V. traite les paiements des offres Pro et API. Lors de l’activation de Pro, le navigateur envoie la clé de licence à Lemon Squeezy (États-Unis) pour vérification, sans le contenu des factures. Vous disposez des droits prévus aux articles 15 à 21 du RGPD.</p>
 </main>
 </body>
 </html>

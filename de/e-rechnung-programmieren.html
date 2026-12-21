@@ -3,24 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>E-Rechnung programmieren: ZUGFeRD und XRechnung mit PHP, Python und Node.js erzeugen | Einvoicer</title>
+<title>E-Rechnung programmieren: ZUGFeRD &amp; XRechnung | Einvoicer</title>
 <link rel="canonical" href="https://einvoicers.de/de/e-rechnung-programmieren.html">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://einvoicers.de/de/e-rechnung-programmieren.html">
-<meta property="og:title" content="E-Rechnung programmieren – Entwickler-Anleitung | Einvoicer">
-<meta property="og:description" content="E-Rechnung programmieren: ZUGFeRD und XRechnung erstellen mit der Einvoicer API. Code-Beispiele und Integrations-Anleitung für Entwickler.">
+<meta property="og:title" content="E-Rechnung programmieren: ZUGFeRD &amp; XRechnung | Einvoicer">
+<meta property="og:description" content="E-Rechnung nach EN 16931 aus eigener Software erzeugen: getestete Codebeispiele für PHP, Python, Node.js und curl – inklusive häufiger Fehler.">
 <meta property="og:image" content="https://einvoicers.de/og-default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="de_DE">
 <meta property="og:site_name" content="Einvoicer">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="E-Rechnung programmieren – Entwickler-Anleitung | Einvoicer">
-<meta name="twitter:description" content="E-Rechnung programmieren: ZUGFeRD und XRechnung erstellen mit der Einvoicer API. Code-Beispiele und Integrations-Anleitung für Entwickler.">
+<meta name="twitter:title" content="E-Rechnung programmieren: ZUGFeRD &amp; XRechnung | Einvoicer">
+<meta name="twitter:description" content="E-Rechnung nach EN 16931 aus eigener Software erzeugen: getestete Codebeispiele für PHP, Python, Node.js und curl – inklusive häufiger Fehler.">
 <meta name="twitter:image" content="https://einvoicers.de/og-default.png">
 
-<meta name="description" content="So erzeugt Ihre Software ZUGFeRD-PDFs und XRechnungen nach EN 16931: getestete Codebeispiele für PHP, Python, Node.js und curl, typische Validierungsfehler und wie man sie vermeidet.">
-<link rel="alternate" hreflang="de" href="https://einvoicers.de/e-rechnung-programmieren.html">
+<meta name="description" content="E-Rechnung nach EN 16931 aus eigener Software erzeugen: getestete Codebeispiele für PHP, Python, Node.js und curl – inklusive häufiger Fehler.">
+<link rel="alternate" hreflang="de" href="https://einvoicers.de/de/e-rechnung-programmieren.html">
 <link rel="alternate" hreflang="en" href="https://einvoicers.de/e-invoice-code-examples.html">
 <link rel="stylesheet" href="../styles.css">
 <style>pre{background:#0f172a;color:#e2e8f0;padding:16px;border-radius:8px;overflow:auto;font-size:13px;line-height:1.5}pre code{background:none;color:inherit;padding:0}</style>
@@ -162,12 +162,20 @@ else fs.writeFileSync('RE-1001.xml', await res.text());</code></pre>
   <p>Mit <code>POST /v1/validate</code> prüfen Sie Rechnungsdaten kostenlos gegen genau diese Regeln, bevor Sie etwas erzeugen.</p>
   <p><a class="btn primary" href="e-rechnung-api.html#preise">Preise und API-Schlüssel</a> <a class="btn" href="../developers.html#reference">Vollständige Referenz</a></p>
 </div></section>
+
+<section class="block faq"><div class="wrap" style="max-width:820px">
+  <h2>Häufige Fragen</h2>
+  <details><summary>Wie erzeuge ich eine XRechnung mit PHP?</summary><p>Entweder Sie bauen das UBL- oder CII-XML selbst nach EN 16931 und prüfen es mit dem KoSIT-Validator, oder Sie senden die Rechnungsdaten als JSON an eine E-Rechnungs-API, die eine geprüfte XRechnung zurückgibt.</p></details>
+  <details><summary>Was ist der Unterschied zwischen ZUGFeRD und XRechnung für Entwickler?</summary><p>ZUGFeRD ist eine PDF/A-3-Datei mit eingebettetem CII-XML, XRechnung ist reines XML (UBL oder CII) mit zusätzlichen deutschen Regeln wie Leitweg-ID und Kontaktdaten des Verkäufers.</p></details>
+  <details><summary>Welche Fehler führen am häufigsten zur Ablehnung einer XRechnung?</summary><p>Fehlende Käuferreferenz (BR-DE-15), fehlende Kontaktdaten des Verkäufers (BR-DE-2/5/6/7), fehlende elektronische Adresse, falsche Rundung der Summen und fehlende Befreiungsgründe bei Steuerkategorie E oder AE.</p></details>
+  <p class="note">Allgemeine Informationen ohne Gewähr, keine Steuerberatung.</p>
+</div></section>
 </main>
 
 <footer class="bottom"><div class="wrap">
   © Einvoicer · <a href="index.html">Web-App</a> · <a href="e-rechnung-api.html">API</a> · <a href="../imprint.html">Impressum</a> · <a href="../privacy.html">Datenschutz</a>
 </div></footer>
-<script type="module" src="../js/landing.js">
+<script type="module" src="../js/landing.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://einvoicers.de/"},{"@type":"ListItem","position":2,"name":"E-Rechnung programmieren","item":"https://einvoicers.de/de/e-rechnung-programmieren.html"}]}</script>
 </body>
 </html>
