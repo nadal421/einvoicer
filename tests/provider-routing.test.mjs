@@ -16,8 +16,8 @@ test('all four purchase links go to Mollie, validation remains separate', () => 
 
 test('English, German and French distinguish checkout from licence activation', () => {
   for (const pattern of [
-    /The Pro checkout opens Mollie[^<]+licence key to the Lemon Squeezy/,
-    /Zahlung für die Pro-Version erfolgt über Mollie[^<]+Lizenzschlüssel zur Prüfung an Lemon Squeezy/,
+    /Mollie B.V. processes API plan payments[^<]+licence key to the Lemon Squeezy/,
+    /Zahlung für API-Tarife[^<]+erfolgt über Mollie[^<]+Lizenzschlüssel zur Prüfung an Lemon Squeezy/,
     /Mollie B.V. traite les paiements[^<]+clé de licence à Lemon Squeezy/,
   ]) assert.match(privacy, pattern);
   assert.doesNotMatch(privacy, /merchant of record, Lemon|Käufe wickelt Lemon|achats sont traités par Lemon/i);
