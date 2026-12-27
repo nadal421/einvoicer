@@ -27,7 +27,7 @@ def ai_audit(text, model_id):
     payload = {"model": model_id, "messages":[{"role":"user","content":prompt}]}
     try:
         req = urllib.request.Request(f"{LOCAL_AI_URL}/chat/completions", data=json.dumps(payload).encode(), headers={"Content-Type":"application/json"})
-        with urllib.request.urlopen(req, timeout=120) as r:
+        with urllib.request.urlopen(req, timeout=25) as r:
             content = json.loads(r.read())["choices"][0]["message"]["content"]
         content = content.strip()
         if content.startswith("```"):
