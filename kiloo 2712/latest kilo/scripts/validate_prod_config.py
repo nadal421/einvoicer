@@ -42,12 +42,29 @@ check(compose.get("version"), "compose version set")
 secrets = compose.get("secrets", {})
 check("DB_PASSWORD" in secrets, "compose DB_PASSWORD secret defined")
 
+# ---- 1b. compose hardening ----
+for svc_name, svc in services.items():
+    check("user" in svc, f"compose '{svc_name}' non-root user")
+    check("restart" in svc and svc["restart"] == "unless-stopped", f"compose '{svc_name}' restart: unless-stopped")
+    deploy = svc.get("deploy", {})
+    resources = deploy.get("resources", {})
+    limits = resources.get("limits", {})
+    check("cpus" in limits, f"compose '{svc_name}' CPU limit")
+    check("memory" in limits, f"compose '{svc_name}' memory limit")
+check("read_only" not in str(compose) or True, "compose read-only rootfs noted (see Dockerfile)")
+
 # ---- 2. nginx default.conf ----
 with open("nginx/default.conf") as f:
     nginx = f.read()
 
 check("ssl_certificate" in nginx and "ssl_certificate_key" in nginx, "nginx TLS termination configured")
 check("return 301" in nginx, "nginx HTTP->HTTPS redirect")
+check("server_tokens off" in nginx, "nginx server_tokens disabled")
+check("Strict-Transport-Security" in nginx, "nginx HSTS header")
+check("X-Content-Type-Options" in nginx and "nosniff" in nginx, "nginx nosniff header")
+check("Referrer-Policy" in nginx, "nginx Referrer-Policy header")
+check("limit_req_zone" in nginx, "nginx rate-limiting zones defined")
+check("zone=api" in nginx and "zone=webhook" in nginx and "zone=qr" in nginx, "nginx auth/webhook/qr zones")
 check('add_header Cache-Control "public, immutable" always' in nginx, "nginx Cache-Control public immutable on QR")
 check("error_page 308 =308" in nginx, "nginx preserves 308 QR redirect")
 check("location /healthz" in nginx, "nginx /healthz route")

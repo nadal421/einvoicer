@@ -2,6 +2,7 @@ version: "3.9"
 services:
   db:
     image: postgres:15-alpine
+    user: "999:999"
     environment:
       POSTGRES_DB: vault
       POSTGRES_USER: vault
@@ -13,12 +14,19 @@ services:
       interval: 10s
       timeout: 5s
       retries: 5
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 2G
     secrets:
       - DB_PASSWORD
   api:
     build:
       context: ./apps/api
       dockerfile: Dockerfile.prod
+    user: "1000:1000"
     ports:
       - "8000:8000"
     environment:
@@ -46,12 +54,19 @@ services:
       interval: 15s
       timeout: 5s
       retries: 3
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 1G
     secrets:
       - DB_PASSWORD
   web:
     build:
       context: ./apps/web
       dockerfile: Dockerfile.prod
+    user: "1000:1000"
     ports:
       - "3000:3000"
     environment:
@@ -66,10 +81,17 @@ services:
       interval: 15s
       timeout: 5s
       retries: 3
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 512M
   worker:
     build:
       context: ./apps/api
       dockerfile: Dockerfile.prod
+    user: "1000:1000"
     command: ["python", "-m", "worker. auditor"]
     environment:
       DATABASE_URL: postgresql://vault:${DB_PASSWORD}@db:5432/vault
@@ -82,10 +104,17 @@ services:
     depends_on:
       db:
         condition: service_healthy
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 512M
     secrets:
       - DB_PASSWORD
   ingress:
     image: nginx:alpine
+    user: "101:101"
     ports:
       - "443:443"
       - "80:80"
@@ -97,6 +126,12 @@ services:
         condition: service_healthy
       web:
         condition: service_healthy
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 256M
 volumes:
   pgdata:
 secrets:

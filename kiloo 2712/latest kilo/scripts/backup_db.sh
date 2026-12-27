@@ -1,7 +1,14 @@
 #!/usr/bin/env bash
 # Encrypted off-site DB + manifest backup with restore verification.
 # Fails closed on missing .env.prod vars or insufficient disk space.
+#   --check-only   validate env vars + disk space without creating an archive
 set -euo pipefail
+
+CHECK_ONLY=0
+if [ "${1:-}" = "--check-only" ]; then
+  CHECK_ONLY=1
+  shift
+fi
 
 BACKUP_DIR="${BACKUP_DIR:-/backups}"
 ENCRYPTION_KEY="${ENCRYPTION_KEY:?ENCRYPTION_KEY required (set in .env.prod)}"
@@ -23,6 +30,11 @@ fi
 if [ ! -f "$DB_PATH" ]; then
   echo "BACKUP_FAIL database not found: $DB_PATH" >&2
   exit 1
+fi
+
+if [ "$CHECK_ONLY" -eq 1 ]; then
+  echo "BACKUP_CHECK_OK env + disk validated for $DB_PATH -> $BACKUP_DIR"
+  exit 0
 fi
 
 TIMESTAMP=$(date -u +%Y%m%dT%H%M%SZ)
