@@ -29,7 +29,7 @@ class ObjectLockStorage:
             return False
         return datetime.now(timezone.utc) < datetime.fromisoformat(ru)
 
-    def put_object(self, key, data: bytes, retention_days=3650):
+    def put_object(self, key, data: bytes, retention_days=3650, rule_version=None):
         if not data.startswith(b"%PDF"):
             raise ValueError("bad pdf magic")
         if ".." in key or key.startswith("/") or "\\" in key:
@@ -40,6 +40,7 @@ class ObjectLockStorage:
         manifest = {
             "key": key,
             "sha256": digest,
+            "rule_version": rule_version,
             "size": len(data),
             "provider": self.provider,
             "bucket": self.bucket,

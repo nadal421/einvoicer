@@ -1,4 +1,4 @@
-import sys, os
+import sys, os, hashlib
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 from object_lock import ObjectLockStorage
 from datetime import datetime, timezone, timedelta
@@ -57,3 +57,13 @@ def test_object_lock_disabled_allows_overwrite_delete():
     m2 = s.put_object("vault/1/m/v1/en/manual.pdf", b"%PDF-1.4\nnew")
     assert m2["sha256"] != m1["sha256"]
     assert s.delete_object("vault/1/m/v1/en/manual.pdf", m2) is True
+
+
+def test_records_immutable_metadata():
+    s = ObjectLockStorage(provider="r2", bucket="b", object_lock_enabled=True)
+    data = b"%PDF-1.4\n" + b"x"*10
+    m = s.put_object("vault/1/m/v1/en/manual.pdf", data, rule_version="rv-2023-1230")
+    assert m["sha256"] == hashlib.sha256(data).hexdigest()
+    assert m["retention_until"]
+    assert m["rule_version"] == "rv-2023-1230"
+    assert m["object_lock_enabled"] is True

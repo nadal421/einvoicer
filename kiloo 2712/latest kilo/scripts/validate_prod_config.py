@@ -85,8 +85,9 @@ st, body = create_paper_request({"org":"Acme","address":"1 Main St","sku":"M-100
 sys.path.insert(0, os.path.join(ROOT, "packages", "gap", "src"))
 from attestation import AttestationLock
 lock = AttestationLock(admin_key="k")
-assert lock.attest("k") is True
-ok, msg = lock.require_attested("DRAFT - REQUIRES HUMAN SIGN-OFF: text")
+token = lock.attest("k", "rel-1", "sha256:abc", "v1")
+assert token is not None
+ok, msg = lock.require_attested("DRAFT - REQUIRES HUMAN SIGN-OFF: text", token=token, release_id="rel-1", artifact_sha256="sha256:abc", rule_version="v1")
 check(ok is True, "attestation lock allows DRAFT after attestation")
 lock2 = AttestationLock(admin_key="k")
 ok2, _ = lock2.require_attested("DRAFT - REQUIRES HUMAN SIGN-OFF: text")
