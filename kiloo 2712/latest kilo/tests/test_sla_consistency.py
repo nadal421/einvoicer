@@ -1,5 +1,5 @@
 import sys, os, re, tempfile, sqlite3
-from datetime import datetime, timedelta
+from datetime import timezone, datetime, timedelta
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "packages", "api", "src"))
 import sla
@@ -29,7 +29,7 @@ def test_sql_schema_plus_30_days():
     fd, path = tempfile.mkstemp(suffix=".db"); os.close(fd)
     conn = sqlite3.connect(path)
     conn.execute("CREATE TABLE paper_requests(id INTEGER PRIMARY KEY, requested_at TEXT, paper_request_due_at TEXT)")
-    requested = datetime.utcnow()
+    requested = datetime.now(timezone.utc).replace(tzinfo=None)
     due = requested + timedelta(days=sla.SLA_DAYS)
     conn.execute("INSERT INTO paper_requests(requested_at,paper_request_due_at) VALUES (?,?)",
                  (requested.isoformat(), due.isoformat()))

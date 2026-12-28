@@ -1,5 +1,5 @@
 import sys, os, sqlite3, tempfile
-from datetime import datetime, timedelta
+from datetime import timezone, datetime, timedelta
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "packages", "api", "src"))
 import sla
 
@@ -9,7 +9,7 @@ def _make_conn(due_offset_days):
     fd, path = tempfile.mkstemp(suffix=".db"); os.close(fd)
     conn = sqlite3.connect(path); conn.row_factory = sqlite3.Row
     conn.execute("CREATE TABLE paper_requests(id INTEGER PRIMARY KEY, machine_id INTEGER, locale TEXT, requested_at TEXT, status TEXT, paper_request_due_at TEXT)")
-    now = datetime.utcnow()
+    now = datetime.now(timezone.utc).replace(tzinfo=None)
     # Add 1-second buffer so check_overdue's later utcnow() call doesn't
     # truncate boundary days (e.g. 6 days - epsilon -> .days == 5).
     due = now + timedelta(days=due_offset_days, seconds=1)
@@ -62,7 +62,7 @@ def test_day_30_overdue():
     """Due now or earlier (day 30): overdue."""
     conn = _make_conn(0)
     conn.execute("UPDATE paper_requests SET paper_request_due_at = ?",
-                 ((datetime.utcnow() - timedelta(seconds=1)).isoformat(),))
+                 ((datetime.now(timezone.utc).replace(tzinfo=None) - timedelta(seconds=1)).isoformat(),))
     conn.commit()
     overdue, approaching = sla.check_overdue(conn)
     assert len(overdue) == 1
@@ -100,7 +100,7 @@ def test_boundary_due_1_second_past():
     """Due 1 second ago: overdue."""
     conn = _make_conn(0)
     conn.execute("UPDATE paper_requests SET paper_request_due_at = ?",
-                 ((datetime.utcnow() - timedelta(seconds=1)).isoformat(),))
+                 ((datetime.now(timezone.utc).replace(tzinfo=None) - timedelta(seconds=1)).isoformat(),))
     conn.commit()
     overdue, approaching = sla.check_overdue(conn)
     assert len(overdue) == 1
@@ -112,7 +112,7 @@ def test_boundary_due_1_second_future():
     """Due 1 second in future: not overdue, approaching (days=0 <= 5)."""
     conn = _make_conn(0)
     conn.execute("UPDATE paper_requests SET paper_request_due_at = ?",
-                 ((datetime.utcnow() + timedelta(seconds=1)).isoformat(),))
+                 ((datetime.now(timezone.utc).replace(tzinfo=None) + timedelta(seconds=1)).isoformat(),))
     conn.commit()
     overdue, approaching = sla.check_overdue(conn)
     assert len(overdue) == 0

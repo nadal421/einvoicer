@@ -9,7 +9,7 @@ def _conn():
     fd, path = tempfile.mkstemp(suffix=".db"); os.close(fd)
     conn = sqlite3.connect(path); conn.row_factory = sqlite3.Row
     conn.execute("CREATE TABLE paper_requests(id INTEGER PRIMARY KEY, machine_id INTEGER, locale TEXT, requested_at TEXT, status TEXT, paper_request_due_at TEXT)")
-    requested = datetime.utcnow() - timedelta(days=31)
+    requested = datetime.now(timezone.utc).replace(tzinfo=None) - timedelta(days=31)
     due = requested + timedelta(days=sla.SLA_DAYS)
     conn.execute("INSERT INTO paper_requests(machine_id,locale,requested_at,status,paper_request_due_at) VALUES (1,'en',?,?,?)",
                  (requested.isoformat(), "OPEN", due.isoformat()))
