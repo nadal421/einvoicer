@@ -1,4 +1,15 @@
-import os, json, hmac, hashlib, time
+import os, json, hmac, hashlib, time, sys, importlib.util
+
+# Load shared_py structured logging directly from file to avoid stdlib 'logging' collision
+_logging_path = os.path.join(os.path.dirname(__file__), "..", "..", "shared_py", "src", "logging.py")
+_spec = importlib.util.spec_from_file_location("vault_logging", _logging_path)
+_mod = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(_mod)
+_slog = _mod.log
+
+def _log(component, event, level="info", correlation_id=None, **fields):
+    if _slog:
+        _slog(component, event, level=level, correlation_id=correlation_id, **fields)
 
 
 def _now_ts():
@@ -30,6 +41,7 @@ class AttestationLock:
         }
         token = _sign(self.admin_key, payload)
         self._attestations[token] = payload
+        _log("attestation", "attested", release_id=release_id, rule_version=rule_version, timestamp=timestamp)
         return token
 
     def verify(self, token, release_id, artifact_sha256, rule_version, timestamp=None):
@@ -63,6 +75,7 @@ class AttestationLock:
         """
         if "DRAFT - REQUIRES HUMAN SIGN-OFF" in release_text:
             if not self.verify(token, release_id, artifact_sha256, rule_version, timestamp):
+                _log("attestation", "draft_blocked", level="warn", release_id=release_id, rule_version=rule_version)
                 return False, "human sign-off required before publishing DRAFT remediation"
         return True, None
 

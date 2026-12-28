@@ -1,19 +1,51 @@
-import json, time, hmac, hashlib, re, os, sqlite3
+import json, time, hmac, hashlib, re, os, sqlite3, sys, importlib.util, unicodedata
 from collections import defaultdict, deque
 from urllib.parse import unquote
 
+# Load shared_py structured logging directly from file to avoid stdlib 'logging' collision
+_logging_path = os.path.join(os.path.dirname(__file__), "..", "..", "shared_py", "src", "logging.py")
+_spec = importlib.util.spec_from_file_location("vault_logging_r", _logging_path)
+_mod = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(_mod)
+_slog = _mod.log
+
+def _log(component, event, level="info", correlation_id=None, **fields):
+    if _slog:
+        _slog(component, event, level=level, correlation_id=correlation_id, **fields)
+
 _RATE_LIMITS = defaultdict(deque)
 
+# SSRF: private IP ranges + loopback + link-local + IPv4-mapped IPv6
 _SSRF_PRIVATE_RE = re.compile(
-    r"(127\.|10\.|192\.168\.|172\.(1[6-9]|2[0-9]|3[01])\.|169\.254\.|\[::1\]|\[fe80:|localhost)",
+    r"(127\.|10\.|192\.168\.|172\.(1[6-9]|2[0-9]|3[01])\.|169\.254\.|\[::1\]|\[fe80:|localhost"
+    r"|::ffff:127\.|::ffff:10\.|::ffff:192\.168\.|::ffff:172\.(1[6-9]|2[0-9]|3[01])\.)",
     re.I,
 )
+
+# Unicode homoglyphs that look like ASCII characters used in schemes/hosts
+_HOMOGLYPH_MAP = str.maketrans({
+    "\u0430": "a", "\u0435": "e", "\u043e": "o", "\u0440": "p", "\u0441": "c",
+    "\u0445": "x", "\u0456": "i", "\u0458": "j", "\u04bb": "h", "\u0501": "d",
+})
+
+
+def _normalize_slug(slug):
+    """Normalize slug: decode (up to 3x), normalize Unicode, map homoglyphs."""
+    decoded = slug
+    for _ in range(3):
+        prev = decoded
+        decoded = unquote(decoded)
+        if decoded == prev:
+            break
+    decoded = unicodedata.normalize("NFKC", decoded)
+    decoded = decoded.translate(_HOMOGLYPH_MAP)
+    return decoded
 
 
 def _is_ssrf_dangerous(slug):
     if not slug:
         return False
-    decoded = unquote(slug)
+    decoded = _normalize_slug(slug)
     low = decoded.lower()
     # Original prefix checks + URL-decoded scheme checks
     if slug.startswith("http") or slug.startswith("//"):
@@ -22,6 +54,9 @@ def _is_ssrf_dangerous(slug):
         return True
     # Private IP / loopback / link-local in URL form
     if _SSRF_PRIVATE_RE.search(decoded):
+        return True
+    # DNS rebinding: check for numeric IP patterns in host-like strings
+    if re.search(r"\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}", decoded):
         return True
     return False
 
@@ -80,6 +115,7 @@ def resolve_redirect(slug, serial=None, client_ip=None):
         return (400, {"error":"invalid slug"})
     # SSRF guard: only internal manual paths, no external URLs or private IPs
     if _is_ssrf_dangerous(slug):
+        _log("api", "ssrf_blocked", level="warn", slug=slug)
         return (400, {"error":"external slug not allowed"})
     loc = f"/manual/{slug}" + (f"/{serial}" if serial else "")
     return (308, loc)

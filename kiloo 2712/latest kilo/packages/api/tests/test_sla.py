@@ -1,5 +1,5 @@
 import sys, os, sqlite3, tempfile
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 import sla
 
@@ -7,7 +7,7 @@ def _conn_with_request(days_ago, status="OPEN"):
     fd, path = tempfile.mkstemp(suffix=".db"); os.close(fd)
     conn = sqlite3.connect(path); conn.row_factory = sqlite3.Row
     conn.execute("CREATE TABLE paper_requests(id INTEGER PRIMARY KEY, machine_id INTEGER, locale TEXT, requested_at TEXT, status TEXT, paper_request_due_at TEXT)")
-    requested = datetime.utcnow() - timedelta(days=days_ago)
+    requested = (datetime.now(timezone.utc) - timedelta(days=days_ago)).replace(tzinfo=None)
     due = requested + timedelta(days=sla.SLA_DAYS)
     conn.execute("INSERT INTO paper_requests(machine_id,locale,requested_at,status,paper_request_due_at) VALUES (1,'en',?,?,?)",
                  (requested.isoformat(), status, due.isoformat()))

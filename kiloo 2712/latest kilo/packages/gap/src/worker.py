@@ -1,19 +1,33 @@
-import json, time, hashlib, urllib.request, os, threading, sqlite3
+import json, time, hashlib, urllib.request, os, threading, sqlite3, sys, importlib.util
+
+# Load shared_py structured logging directly from file to avoid stdlib 'logging' collision
+_logging_path = os.path.join(os.path.dirname(__file__), "..", "..", "shared_py", "src", "logging.py")
+_spec = importlib.util.spec_from_file_location("vault_logging_w", _logging_path)
+_mod = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(_mod)
+_slog = _mod.log
+
+def _log(component, event, level="info", correlation_id=None, **fields):
+    if _slog:
+        _slog(component, event, level=level, correlation_id=correlation_id, **fields)
+
+
 from collections import deque
 
 LOCAL_AI_URL = os.environ.get("LOCAL_AI_URL", "http://127.0.0.1:1235/v1")
-
-
 class AuditQueue:
-    def __init__(self, model_id=None, timeout=60, max_retries=3, db_path=None):
+    def __init__(self, model_id=None, timeout=60, max_retries=3, db_path=None, max_queue=1000):
         self.model_id = model_id
         self.timeout = timeout
         self.max_retries = max_retries
         self.cache = {}
         self.queue = deque()
+        self.dead_letter = deque()
         self.results = {}
         self.lock = threading.Lock()
         self.db_path = db_path
+        self.max_queue = max_queue
+        self._backpressure = False
 
     def _cache_key(self, content_sha256, rule_version, model_id, correlation_id=None):
         base = f"{content_sha256}:{rule_version}:{model_id}"
@@ -25,10 +39,16 @@ class AuditQueue:
         key = self._cache_key(content_sha256, rule_version, self.model_id, correlation_id)
         with self.lock:
             if key in self.cache:
+                _log("worker", "cache_hit", correlation_id=correlation_id, key=key)
                 return ("cached", self.cache[key], correlation_id)
+            if len(self.queue) >= self.max_queue:
+                self._backpressure = True
+                _log("worker", "backpressure", level="warn", correlation_id=correlation_id, key=key, queue_depth=len(self.queue))
+                return ("backpressure", None, correlation_id)
             job = {"key": key, "text": text, "attempts": 0,
-                   "correlation_id": correlation_id}
+                   "correlation_id": correlation_id, "idempotency_key": key}
             self.queue.append(job)
+            _log("worker", "queued", correlation_id=correlation_id, key=key)
             return ("queued", key, correlation_id)
 
     def _call_ai(self, text):
@@ -73,14 +93,20 @@ class AuditQueue:
             return result
         except (KeyboardInterrupt, SystemExit):
             # Graceful shutdown: requeue in-flight job at front, no partial commit
+            _log("worker", "graceful_shutdown_requeue", level="warn", correlation_id=job.get("correlation_id"), key=job["key"])
             with self.lock:
                 self.queue.appendleft(job)
             raise
-        except Exception:
+        except Exception as e:
+            err = str(e)
             with self.lock:
                 if job["attempts"] < self.max_retries:
                     self.queue.append(job)
-                self.results[job["key"]] = {"error": str(job.get("last_error","failed"))}
+                else:
+                    self.dead_letter.append(job)
+                    _log("worker", "dead_letter", level="error", correlation_id=job.get("correlation_id"), key=job["key"])
+                self.results[job["key"]] = {"error": err}
+            _log("worker", "process_error", level="error", correlation_id=job.get("correlation_id"), key=job["key"], error=err, attempts=job["attempts"])
             return None
 
     def _record_audit(self, event_type, payload):

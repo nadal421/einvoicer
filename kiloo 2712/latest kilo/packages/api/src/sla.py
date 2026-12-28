@@ -1,16 +1,34 @@
-import sqlite3, os, time
-from datetime import datetime, timedelta
+import sqlite3, os, time, sys, importlib.util
+from datetime import datetime, timedelta, timezone
+
+# Load shared_py structured logging directly from file to avoid stdlib 'logging' collision
+_logging_path = os.path.join(os.path.dirname(__file__), "..", "..", "shared_py", "src", "logging.py")
+_spec = importlib.util.spec_from_file_location("vault_logging_s", _logging_path)
+_mod = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(_mod)
+_slog = _mod.log
+
+def _log(component, event, level="info", correlation_id=None, **fields):
+    if _slog:
+        _slog(component, event, level=level, correlation_id=correlation_id, **fields)
 
 SLA_DAYS = int(os.environ.get("SLA_DAYS", "30"))
 
+def _parse_due(due_str):
+    """Parse due timestamp; normalize naive to UTC-aware."""
+    dt = datetime.fromisoformat(due_str)
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt
+
 def check_overdue(conn):
     """Return list of paper requests past due, and those approaching day-25."""
-    now = datetime.utcnow()
+    now = datetime.now(timezone.utc)
     overdue = []
     approaching = []
     rows = conn.execute("SELECT id, machine_id, locale, requested_at, status, paper_request_due_at FROM paper_requests WHERE status='OPEN'").fetchall()
     for r in rows:
-        due = datetime.fromisoformat(r["paper_request_due_at"])
+        due = _parse_due(r["paper_request_due_at"])
         if due < now:
             overdue.append(dict(r))
         elif (due - now).days <= 5:

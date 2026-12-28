@@ -1,0 +1,255 @@
+name: p24-compliance-gates
+
+on:
+  pull_request:
+    branches: [main, release/**]
+  workflow_dispatch:
+    inputs:
+      ref_target:
+        description: "Candidate tag or commit SHA for provenance binding"
+        required: false
+        default: ""
+  schedule:
+    # Daily read-only audit run at 03:00 UTC
+    - cron: "0 3 * * *"
+
+permissions:
+  contents: read
+  id-token: write        # Required for OIDC / SLSA provenance signing if enabled
+  attestations: write    # Required for GitHub artifact attestations
+
+concurrency:
+  group: p24-compliance-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  ARTIFACTS_DIR: .artifacts
+  LEDGER_PATH: .artifacts/run_ledger.jsonl
+  RELEASE_STAGE: p24-compliance-automation
+
+jobs:
+  compliance-and-provenance-gates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    outputs:
+      candidate_digest: ${{ steps.digest.outputs.sha256 }}
+      ledger_tail_digest: ${{ steps.ledger_bind.outputs.tail_digest }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Prepare artifacts directory
+        run: |
+          mkdir -p "${ARTIFACTS_DIR}"
+          chmod 700 "${ARTIFACTS_DIR}"
+
+      # Step 163: EU 2023/1230 artifacts, legal checksums, retention headers & license policy
+      - name: Verify EU 2023/1230 compliance artifacts and legal checksums (Step 163)
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib, json, pathlib, sys
+
+          required = [
+              pathlib.Path("legal/IMPRINT.md"),
+              pathlib.Path("legal/PRIVACY.md"),
+              pathlib.Path("docs/INDEX.md"),
+          ]
+          missing = [str(p) for p in required if not p.exists()]
+          if missing:
+              print(f"ERROR: Missing compliance files: {missing}", file=sys.stderr)
+              sys.exit(1)
+
+          manifest = {}
+          for p in required:
+              manifest[str(p)] = hashlib.sha256(p.read_bytes()).hexdigest()
+
+          out = pathlib.Path(".artifacts/p24_eu_2023_1230.json")
+          out.write_text(json.dumps({"status": "pass", "files": manifest}, indent=2))
+          PY
+          if [ -f scripts/check_compliance_eu.py ]; then
+            python3 scripts/check_compliance_eu.py --output "${ARTIFACTS_DIR}/p24_eu_checks.json"
+          fi
+
+      # Step 164: Object Lock retention & WORM bucket policy drift detection
+      - name: Verify Object Lock retention and WORM drift (Step 164)
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.COMPLIANCE_S3_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.COMPLIANCE_S3_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: ${{ vars.COMPLIANCE_S3_REGION || 'eu-central-1' }}
+          COMPLIANCE_BUCKET: ${{ vars.COMPLIANCE_LOCK_BUCKET }}
+          MIN_RETENTION_DAYS: ${{ vars.COMPLIANCE_RETENTION_DAYS || '365' }}
+        run: |
+          set -euo pipefail
+          if [ -z "${COMPLIANCE_BUCKET:-}" ] || [ -z "${AWS_ACCESS_KEY_ID:-}" ]; then
+            echo '{"status":"skipped","reason":"no_live_bucket_creds_in_ci"}' > "${ARTIFACTS_DIR}/p24_object_lock.json"
+            echo "Object Lock check skipped (no CI bucket credentials configured)."
+            exit 0
+          fi
+          python3 scripts/verify_object_lock.py \
+            --bucket "${COMPLIANCE_BUCKET}" \
+            --min-retention-days "${MIN_RETENTION_DAYS}" \
+            --mode COMPLIANCE \
+            --output "${ARTIFACTS_DIR}/p24_object_lock.json"
+
+      # Step 165: Schema migration lint gate (blocks destructive drops & non-idempotent rollbacks)
+      - name: Lint database migrations for destructive operations (Step 165)
+        run: |
+          set -euo pipefail
+          if [ -d migrations ]; then
+            python3 - <<'PY'
+            import pathlib, re, sys
+
+            forbidden = [
+                r"\bDROP\s+TABLE\b",
+                r"\bDROP\s+DATABASE\b",
+                r"\bTRUNCATE\b",
+                r"\bALTER\s+TABLE\s+\S+\s+DROP\s+COLUMN\b",
+            ]
+            pattern = re.compile("|".join(forbidden), re.IGNORECASE)
+            violations = []
+
+            for path in sorted(pathlib.Path("migrations").rglob("*.sql")):
+                text = path.read_text(encoding="utf-8", errors="replace")
+                for idx, line in enumerate(text.splitlines(), start=1):
+                    if "-- allow-destructive" in line:
+                        continue
+                    if pattern.search(line):
+                        violations.append(f"{path}:{idx}: {line.strip()}")
+
+            if violations:
+                print("ERROR: Destructive migration patterns detected:", file=sys.stderr)
+                print("\n".join(violations), file=sys.stderr)
+                sys.exit(1)
+            print("Migration lint passed with zero blocking violations.")
+            PY
+          fi
+
+      # Step 166: Scheduled read-only audit chain & production config validation
+      - name: Run read-only audit chain and config validation (Step 166)
+        run: |
+          set -euo pipefail
+          python3 scripts/verify_audit_chain.py \
+            --ledger "${LEDGER_PATH}" \
+            --read-only \
+            --json-out "${ARTIFACTS_DIR}/p24_audit_chain.json"
+          python3 scripts/validate_prod_config.py \
+            --strict \
+            --json-out "${ARTIFACTS_DIR}/p24_prod_config.json"
+
+      # Compute candidate build/source digest for SBOM and ledger binding
+      - name: Compute deterministic candidate digest
+        id: digest
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib, pathlib
+
+          roots = ["src", "config", "migrations", "scripts", "docs", "legal"]
+          h = hashlib.sha256()
+          for root in roots:
+              p = pathlib.Path(root)
+              if not p.exists():
+                  continue
+              for f in sorted(p.rglob("*")):
+                  if f.is_file() and ".artifacts" not in f.parts and "__pycache__" not in f.parts:
+                      h.update(str(f).encode())
+                      h.update(b"\0")
+                      h.update(hashlib.sha256(f.read_bytes()).digest())
+          digest = h.hexdigest()
+          print(digest)
+          with open(pathlib.Path.environ["GITHUB_OUTPUT"], "a") as fh:
+              fh.write(f"sha256={digest}\n")
+          PY
+
+      # Step 167: Deterministic SBOM generation + provenance attestation
+      - name: Generate deterministic CycloneDX SBOM (Step 167)
+        run: |
+          set -euo pipefail
+          if command -v syft >/dev/null 2>&1; then
+            syft dir:. -o cyclonedx-json="${ARTIFACTS_DIR}/p24_sbom.cdx.json"
+          else
+            python3 - <<'PY'
+            import hashlib, json, pathlib, subprocess
+
+            pkgs = subprocess.check_output(
+                ["python3", "-m", "pip", "list", "--format=json"], text=True
+            )
+            components = [
+                {
+                    "type": "library",
+                    "name": item["name"],
+                    "version": item["version"],
+                }
+                for item in json.loads(pkgs)
+            ]
+            sbom = {
+                "bomFormat": "CycloneDX",
+                "specVersion": "1.5",
+                "version": 1,
+                "metadata": {
+                    "timestamp": "1970-01-01T00:00:00Z",
+                    "properties": [
+                        {"name": "git_sha", "value": pathlib.Path.environ.get("GITHUB_SHA", "")}
+                    ],
+                },
+                "components": components,
+            }
+            pathlib.Path(".artifacts/p24_sbom.cdx.json").write_text(json.dumps(sbom, indent=2))
+            PY
+          fi
+          sha256sum "${ARTIFACTS_DIR}/p24_sbom.cdx.json" > "${ARTIFACTS_DIR}/p24_sbom.cdx.json.sha256"
+
+      - name: Attest SBOM and compliance digest with SLSA/GitHub provenance (Step 167)
+        if: github.event_name != 'pull_request'
+        uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: ${{ env.ARTIFACTS_DIR }}/p24_sbom.cdx.json
+          subject-checksum: ${{ steps.digest.outputs.sha256 }}
+
+      # Verify ledger digest binding (read-only check; ledger mutations stay gated)
+      - name: Verify ledger digest binding (Step 167)
+        id: ledger_bind
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib, json, pathlib, sys
+
+          ledger = pathlib.Path("run_ledger.jsonl")
+          if not ledger.exists():
+              print("ERROR: run_ledger.jsonl missing", file=sys.stderr)
+              sys.exit(1)
+
+          lines = [ln for ln in ledger.read_text().splitlines() if ln.strip()]
+          tail = json.loads(lines[-1])
+          tail_digest = hashlib.sha256(lines[-1].encode()).hexdigest()
+
+          report = {
+              "line_count": len(lines),
+              "last_stage": tail.get("stage"),
+              "tail_sha256": tail_digest,
+              "candidate_digest": pathlib.Path.environ["GITHUB_SHA"],
+          }
+          pathlib.Path(".artifacts/p24_provenance_binding.json").write_text(json.dumps(report, indent=2))
+          with open(pathlib.Path.environ["GITHUB_OUTPUT"], "a") as fh:
+              fh.write(f"tail_digest={tail_digest}\n")
+          PY
+
+      - name: Upload sanitized compliance evidence bundle
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p24-compliance-evidence-${{ github.run_id }}
+          path: |
+            ${{ env.ARTIFACTS_DIR }}/p24_*.json
+            ${{ env.ARTIFACTS_DIR }}/p24_*.sha256
+          retention-days: 90
